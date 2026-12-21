@@ -75,6 +75,34 @@ try {
   }
   await sup.p.locator('.entry').first().click()
   await sup.p.getByText(/1 unanswered/).waitFor()
+  // Exercise the real server clock. No simulated time or direct database updates.
+  await click(b.p, 'Practice')
+  await click(b.p, 'Timed test')
+  await b.p.locator('input[type=number]').first().fill('1')
+  await b.p.getByLabel('Training clock').selectOption('Each')
+  await b.p.getByLabel('Seconds per question').fill('4')
+  const start = b.p.waitForResponse(
+    (r) =>
+      r.url().endsWith('/rpc/g1') &&
+      r.request().postDataJSON().p.action === 'start',
+  )
+  await click(b.p, 'Start 1 question')
+  const timed = (await (await start).json()).sessions[0]
+  assert.equal(timed.deadline - timed.started, 4000)
+  await b.p.getByText(/Time expired/).waitFor()
+  await b.p.getByText(/1 unanswered/).waitFor()
+  const reload = sup.p.waitForResponse(
+    (r) =>
+      r.url().endsWith('/rpc/g1') &&
+      r.request().postDataJSON().p.student === b.state.student,
+  )
+  await sup.p.getByLabel('Learner').selectOption(b.state.student)
+  const expired = (await (await reload).json()).sessions[0]
+  assert.equal(expired.id, timed.id)
+  assert.equal(expired.ended, timed.deadline)
+  assert.equal(expired.score.missing, 1)
+  assert.equal(expired.score.total, 0)
+  console.log('Live automatic expiry and supervisor confirmation passed.')
   console.log(
     'Live authentication, save, recovery, second device, learner isolation and supervisor report passed.',
   )
