@@ -1,0 +1,122 @@
+{
+  "full-stop": {
+    "category": "Road signs",
+    "subcategory": "Stop signs",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Signs"
+  },
+  "give-way": {
+    "category": "Road signs",
+    "subcategory": "Yield signs",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Signs"
+  },
+  "school": {
+    "category": "Road signs",
+    "subcategory": "School zones",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Signs"
+  },
+  "rail": {
+    "category": "Road signs",
+    "subcategory": "Railway signs",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Signs"
+  },
+  "regulatory": {
+    "category": "Road signs",
+    "subcategory": "Regulatory symbols",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "curb": {
+    "category": "Road signs",
+    "subcategory": "Curb restrictions",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "hazards": {
+    "category": "Road signs",
+    "subcategory": "Warning signs",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Warning signs"
+  },
+  "work": {
+    "category": "Road signs",
+    "subcategory": "Temporary conditions",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Temporary condition signs"
+  },
+  "amber": {
+    "category": "Signals & markings",
+    "subcategory": "Amber lights",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights",
+    "reference": "Yellow light"
+  },
+  "flash": {
+    "category": "Signals & markings",
+    "subcategory": "Flashing signals",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights",
+    "reference": "Flashing red and flashing yellow"
+  },
+  "lines": {
+    "category": "Lanes & passing",
+    "subcategory": "Passing lines",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/pavement-markings",
+    "reference": "Solid and broken lines"
+  },
+  "priority": {
+    "category": "Intersections",
+    "subcategory": "Arrival order",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-through-intersections",
+    "reference": "Yielding the right-of-way"
+  },
+  "turns": {
+    "category": "Intersections",
+    "subcategory": "Turning conflicts",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-through-intersections",
+    "reference": "Yielding the right-of-way"
+  },
+  "hill": {
+    "category": "Parking",
+    "subcategory": "Hill parking",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/parking-along-roadways",
+    "reference": "Parking on a hill"
+  },
+  "g1": {
+    "category": "G1 licensing",
+    "subcategory": "G1 conditions",
+    "source": "https://www.ontario.ca/page/get-g-drivers-licence-new-drivers",
+    "reference": "G1 licence"
+  },
+  "mentor": {
+    "category": "G1 licensing",
+    "subcategory": "Accompanying drivers",
+    "source": "https://www.ontario.ca/page/get-g-drivers-licence-new-drivers",
+    "reference": "G1 licence"
+  },
+  "phone": {
+    "category": "Penalties",
+    "subcategory": "Distracted driving",
+    "source": "https://www.ontario.ca/page/distracted-driving",
+    "reference": "Novice drivers"
+  },
+  "space": {
+    "category": "Defensive driving",
+    "subcategory": "Following distance",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-along",
+    "reference": "Keep a safe following distance"
+  },
+  "blind": {
+    "category": "Defensive driving",
+    "subcategory": "Blind spots",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-along",
+    "reference": "Look around you"
+  },
+  "buses": {
+    "category": "Sharing the road",
+    "subcategory": "School buses",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/stopping",
+    "reference": "Stopping for school buses"
+  }
+}
