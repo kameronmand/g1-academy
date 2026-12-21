@@ -1,0 +1,49 @@
+import {test} from 'node:test'
+import assert from 'node:assert/strict'
+import {day,local,grade,lookup,mastery,analyse,blank,pool,bank,key,config} from '../src/engine.ts'
+const time=Date.now()
+function score(a,b){
+ const s=local(blank(),{action:'start',mode:'Mock',id:'x'}).sessions[0]
+ assert.equal(s.ids.length,40)
+ assert.equal(new Set(s.ids).size,40)
+ s.ids.forEach((k,i)=>{if(i<20?i<a:i-20<b)s.answers[k]={choice:lookup[k].correct}})
+ grade(s,time)
+ return s
+}
+test('independent section boundaries and blanks',()=>{
+ assert(!score(20,15).score.passed);assert(!score(15,20).score.passed)
+ assert(score(16,16).score.passed);assert.equal(score(16,16).score.missing,8)
+})
+test('expiry on reload and stale commands',()=>{
+ let state=local(blank(),{action:'start',mode:'Timed',id:'1',clock:'Each',seconds:10,ids:bank.slice(0,2).map(key)},time)
+ const late={action:'save',id:'1',q:key(bank[0]),rev:0,choice:'a'}
+ state=local(state,late,time+10001)
+ assert.equal(state.sessions[0].idx,1)
+ assert.deepEqual(state.sessions[0].answers,{})
+ state=local(state,{action:'load'},time+90000)
+ assert.equal(state.sessions[0].ended,time+20000)
+ assert.equal(state.sessions[0].score.missing,2)
+})
+test('distinguish guesses, repetition, novel retrieval and overdue concepts',()=>{
+ const row=(i,d,ok=true,confidence='Confident',mode='Practice')=>({k:key(bank[i]),q:bank[i],ok,a:{confidence},s:{mode},at:time+d*day})
+ assert.equal(mastery([row(0,0),row(0,2)],time+2*day).status,'Developing')
+ assert.equal(mastery([row(0,0),row(1,.5)],time+day).status,'Review due')
+ assert.equal(mastery([row(0,0),row(1,2)],time+2*day).status,'Mastered')
+ assert.equal(mastery([row(0,0),row(1,2,true,'Guessed')],time+2*day).status,'Review due')
+ assert(mastery([row(0,0,false),row(1,.1)],time+day).unresolved)
+ assert(!mastery([row(0,0,false),row(1,1)],time+day).unresolved)
+ assert.equal(mastery([row(0,0),row(1,1,true,'Confident','Learn')],time+day).status,'Developing')
+})
+test('weak pool favours alternatives, incomplete bank cannot certify readiness',()=>{
+ const s=score(20,20)
+ const k=s.ids[0];s.answers[k].ok=false
+ for(const a of Object.values(s.answers))a.at=time
+ const state={...blank(),sessions:[s]}
+ const [other]=pool(state,'Weak & due')
+ assert.notEqual(other,k);assert.equal(lookup[k].concept,lookup[other].concept)
+ assert(!analyse(state).checks.every(x=>x[1]))
+ const full={...blank(),sessions:Array.from({length:5},()=>score(20,20))}
+ assert.equal(analyse(full).passes,5)
+ assert.equal(analyse(full).checks[5][1],true)
+ assert.equal(config.fullCurriculum,false)
+})

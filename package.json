@@ -5,8 +5,9 @@
   "scripts": {
     "test": "node --test tests/*.test.mjs",
     "dev": "vite",
-    "build": "npm run validate && tsc --noEmit && vite build --base=./",
-    "validate": "node scripts/validate.mjs"
+    "build": "npm run validate && tsc --noEmit && vite build --base=./ && node scripts/sw.mjs",
+    "validate": "node scripts/validate.mjs",
+    "e2e": "npm run build && node tests/browser.mjs"
   },
   "repository": {
     "type": "git",
