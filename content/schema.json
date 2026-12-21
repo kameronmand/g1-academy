@@ -1,2 +1,46 @@
-{"type":"object","additionalProperties":false,"required":["id","version","section","category","subcategory","concept","prompt","options","correct","explanation","difficulty","asset","source","reference","status","verified"],"definitions":{"text":{"type":"string","pattern":"\\S"}},"properties":{
-"id":{"type":"string","pattern":"^on-[0-9]{3,}$"},"version":{"type":"integer","minimum":1},"section":{"enum":["signs","rules"]},"category":{"$ref":"#/definitions/text"},"subcategory":{"$ref":"#/definitions/text"},"concept":{"$ref":"#/definitions/text"},"prompt":{"$ref":"#/definitions/text"},"options":{"type":"object","required":["a","b","c","d"],"additionalProperties":{"$ref":"#/definitions/text"},"maxProperties":4},"correct":{"enum":["a","b","c","d"]},"explanation":{"$ref":"#/definitions/text"},"difficulty":{"enum":[1,2,3]},"asset":{"type":["string","null"],"pattern":"^[a-z-]+$"},"source":{"type":"string","pattern":"^https://www\\.ontario\\.ca/"},"reference":{"$ref":"#/definitions/text"},"status":{"enum":["verified","pending"]},"verified":{"type":"string","pattern":"^[0-9]{4}-[0-9]{2}-[0-9]{2}$"}}}
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "version",
+    "section",
+    "category",
+    "subcategory",
+    "concept",
+    "prompt",
+    "options",
+    "correct",
+    "explanation",
+    "difficulty",
+    "asset",
+    "source",
+    "reference",
+    "status",
+    "verified"
+  ],
+  "definitions": { "text": { "type": "string", "pattern": "\\S" } },
+  "properties": {
+    "id": { "type": "string", "pattern": "^on-[0-9]{3,}$" },
+    "version": { "type": "integer", "minimum": 1 },
+    "section": { "enum": ["signs", "rules"] },
+    "category": { "$ref": "#/definitions/text" },
+    "subcategory": { "$ref": "#/definitions/text" },
+    "concept": { "$ref": "#/definitions/text" },
+    "prompt": { "$ref": "#/definitions/text" },
+    "options": {
+      "type": "object",
+      "required": ["a", "b", "c", "d"],
+      "additionalProperties": { "$ref": "#/definitions/text" },
+      "maxProperties": 4
+    },
+    "correct": { "enum": ["a", "b", "c", "d"] },
+    "explanation": { "$ref": "#/definitions/text" },
+    "difficulty": { "enum": [1, 2, 3] },
+    "asset": { "type": ["string", "null"], "pattern": "^[a-z-]+$" },
+    "source": { "type": "string", "pattern": "^https://www\\.ontario\\.ca/" },
+    "reference": { "$ref": "#/definitions/text" },
+    "status": { "enum": ["verified", "pending"] },
+    "verified": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" }
+  }
+}

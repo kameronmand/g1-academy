@@ -1,13 +1,15 @@
 {
   "name": "g1-academy",
   "version": "1.0.0",
-  "description": "",
+  "description": "Ontario G1 knowledge practice with adaptive revision and family supervision",
   "scripts": {
     "test": "node --test tests/*.test.mjs",
     "dev": "vite",
     "build": "npm run validate && tsc --noEmit && vite build --base=./ && node scripts/sw.mjs",
     "validate": "node scripts/validate.mjs",
-    "e2e": "npm run build && node tests/browser.mjs"
+    "e2e": "npm run validate && tsc --noEmit && VITE_SUPABASE_URL=https://fixture.supabase.co VITE_SUPABASE_PUBLISHABLE_KEY=sb_publishable_fixture vite build --base=./ --outDir test-results/app && node scripts/sw.mjs test-results/app && node tests/browser.mjs",
+    "live": "npm run build && node tests/live.mjs",
+    "preview": "vite preview"
   },
   "repository": {
     "type": "git",

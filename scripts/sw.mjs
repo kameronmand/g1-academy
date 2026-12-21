@@ -1,7 +1,12 @@
-import {readdirSync,writeFileSync} from 'node:fs'
-import {randomUUID} from 'node:crypto'
-const files=readdirSync('dist',{recursive:true,withFileTypes:true}).filter(x=>x.isFile()&&x.name!=='sw.js').map(x=>'./'+(x.parentPath+'/'+x.name).split('dist/').pop())
-writeFileSync('dist/sw.js',`
+import { readdirSync, writeFileSync } from 'node:fs'
+import { randomUUID } from 'node:crypto'
+const dir = process.argv[2] || 'dist'
+const files = readdirSync(dir, { recursive: true, withFileTypes: true })
+  .filter((x) => x.isFile() && x.name !== 'sw.js')
+  .map((x) => './' + (x.parentPath + '/' + x.name).split(dir + '/').pop())
+writeFileSync(
+  dir + '/sw.js',
+  `
 const cacheName='g1-static-${randomUUID()}'
 const files=${JSON.stringify(files)}
 self.addEventListener('install',e=>e.waitUntil(caches.open(cacheName).then(c=>c.addAll(files))))
@@ -12,4 +17,5 @@ self.addEventListener('fetch',e=>{
  const target=e.request.mode==='navigate'?'./index.html':e.request
  e.respondWith(caches.open(cacheName).then(async c=>(await c.match(target,{ignoreVary:true}))||fetch(e.request)))
 })
-`)
+`,
+)

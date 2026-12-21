@@ -7,3 +7,4 @@ supabase/.temp/
 *.log
 playwright-report/
 test-results/
+*.zip
