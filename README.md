@@ -5,6 +5,8 @@ Independent Ontario G1 study tool. This is a training aid, unaffiliated with the
 
 ## Content handoff
 
+[QUESTION_BANK_HANDOVER.json](QUESTION_BANK_HANDOVER.json) contains the exact schema, current questions, taxonomy, coverage, source mappings, SVG artwork, alt text and import instructions in one file. Share this reference with ChatGPT. Return only new or revised records as a batch. Regenerate the reference with `npm run handoff` after any content change. `npm test` checks for drift with `npm run handoff:check`.
+
 [Authoring, review and staging instructions](content/HANDOFF.md) · [question schema](content/schema.json) · [current bank](content/questions.json) · [taxonomy](content/concepts.json)
 
 Run `npm run handoff` with Node 24 and Python 3 to create a ChatGPT-ready JSON and ZIP in test-results/handoff/. Use `npm run validate:batch -- DIR` to check proposals without importing them. Use `npm run stage:batch -- DIR NEW_OUTPUT` only for reviewed content. No draft, test fixture, learner record, secret or database connection belongs in a handoff. Use `npm run test:published` to exercise the public guest URL with Chromium.

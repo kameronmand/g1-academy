@@ -3,7 +3,8 @@
   "version": "1.0.0",
   "description": "Ontario G1 knowledge practice with adaptive revision and family supervision",
   "scripts": {
-    "test": "node --test tests/*.test.mjs",
+    "handoff:check": "python3 scripts/handoff.py --check",
+    "test": "npm run handoff:check && node --test tests/*.test.mjs",
     "dev": "vite",
     "build": "npm run validate && tsc --noEmit && vite build --base=./ && node scripts/sw.mjs",
     "validate": "node scripts/validate.mjs",
