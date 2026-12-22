@@ -31,6 +31,8 @@ import {
 import {
   analyse,
   bank,
+  categories,
+  sectionSizes,
   blank,
   duration,
   key,
@@ -111,6 +113,7 @@ function App() {
     [failed, retry] = useState<Packet>()
   const [mode, change] = useState<Mode>('Learn'),
     [filter, choose] = useState('Mixed'),
+    [startCategory, preselect] = useState(''),
     [detail, view] = useState(''),
     [offset, adjust] = useState(0)
   const lock = useRef(false),
@@ -236,14 +239,21 @@ function App() {
       }
     }
   }
-  function setup(m: Mode, f = 'Mixed') {
+  function setup(m: Mode, f = 'Mixed', category = '') {
+    preselect(category)
     change(m)
     choose(f)
     go('Practice')
   }
   function quick() {
     const weak = stats.focus.length > 0
-    const ids = pool(state, weak ? 'Weak & due' : 'Mixed').slice(0, 5)
+    const ids = pool(
+      state,
+      weak ? 'Weak & due' : 'Mixed',
+      '',
+      '',
+      Date.now() + offset,
+    ).slice(0, 5)
     send({
       action: 'start',
       mode: weak ? 'Practice' : 'Learn',
@@ -448,7 +458,8 @@ function App() {
             )}
             {at === 'Practice' && (
               <Setup
-                key={mode + filter}
+                key={mode + filter + startCategory}
+                startCategory={startCategory}
                 mode={mode}
                 setup={setup}
                 filter={filter}
@@ -473,6 +484,7 @@ function App() {
                 key={state.student + at}
                 state={state}
                 history={at === 'History'}
+                study={(category, f) => setup('Learn', f, category)}
                 revise={() => setup('Practice', 'Weak & due')}
                 open={(id) => {
                   view(id)
@@ -606,6 +618,7 @@ function Login({ close }: { close: () => void }) {
   )
 }
 function Setup({
+  startCategory,
   mode,
   setup,
   filter,
@@ -613,6 +626,7 @@ function Setup({
   send,
   disabled,
 }: {
+  startCategory: string
   mode: Mode
   setup: (m: Mode) => void
   filter: string
@@ -620,13 +634,19 @@ function Setup({
   send: Send
   disabled: boolean
 }) {
-  const [category, cat] = useState(''),
+  const [category, cat] = useState(startCategory),
     [topic, concept] = useState(''),
     [f, select] = useState(filter),
     [count, num] = useState(10),
     [each, per] = useState(false),
     [limit, time] = useState(10)
-  const options = pool(state, f, category, topic),
+  const options = pool(
+      state,
+      f,
+      category,
+      topic,
+      state.student ? state.now : Date.now(),
+    ),
     n = Math.min(count, options.length),
     mock = mode === 'Mock',
     timed = mode === 'Timed'
@@ -663,7 +683,10 @@ function Setup({
         <h2>{label(mode)}</h2>
         <p>
           {mock
-            ? '20 road signs and 20 road rules, untimed. Our training rule requires at least 16 correct in each section. The starter bank repeats all 20 signs.'
+            ? '20 road signs and 20 road rules, untimed. Our training rule requires at least 16 correct in each section.' +
+              (sectionSizes.signs === 20
+                ? ' Each mock includes all 20 available sign questions.'
+                : '')
             : mode === 'Learn'
               ? 'Check each answer as you go. Your first choice is final.'
               : 'Review answers and explanations after submission.'}
@@ -681,8 +704,10 @@ function Setup({
                   }}
                 >
                   <option value="">All topics</option>
-                  {[...new Set(bank.map((q) => q.category))].map((c) => (
-                    <option key={c}>{c}</option>
+                  {categories.map((c) => (
+                    <option key={c} value={c}>
+                      {c} ({bank.filter((q) => q.category === c).length})
+                    </option>
                   ))}
                 </select>
               </label>
@@ -1074,17 +1099,12 @@ const alt: Record<string, string> = descriptions
 const sum = (s: Session) =>
   Object.values(s.answers).reduce((n, a) => n + (a.ms || 0), 0)
 function Summary({ state }: { state: State }) {
-  const { rows, active, first } = analyse(state)
+  const { rows, active, seen } = analyse(state)
   return (
     <div className="summary panel">
       {(
         [
-          [
-            Layers,
-            'Questions seen',
-            first.length + ' / ' + bank.length,
-            'mint',
-          ],
+          [Layers, 'Questions seen', seen + ' / ' + bank.length, 'mint'],
           [Target, 'Accuracy', accuracy(rows), 'violet'],
           [Clock3, 'Study time', duration(active), 'orange'],
           [
@@ -1109,6 +1129,7 @@ function Summary({ state }: { state: State }) {
   )
 }
 function Progress({
+  study,
   state,
   history,
   revise,
@@ -1116,12 +1137,14 @@ function Progress({
 }: {
   state: State
   history: boolean
+  study: (category: string, filter: string) => void
   revise: () => void
   open: (id: string) => void
 }) {
   const {
     rows,
     first,
+    topicStats,
     coverage,
     concepts,
     checks,
@@ -1237,6 +1260,47 @@ function Progress({
               ))}
             </div>
           </div>
+          <section className="panel topic-list">
+            <h2>Topic coverage</h2>
+            <p>
+              Each question counts once, even if you answer it several times.
+            </p>
+            {topicStats.map(({ category, total, seen, remaining }) => (
+              <div className="topic" key={category}>
+                <div>
+                  <div className="between">
+                    <b>{category}</b>
+                    <small>
+                      {seen} / {total}
+                    </small>
+                  </div>
+                  <progress
+                    aria-label={category + ' coverage'}
+                    value={seen}
+                    max={total}
+                  />
+                </div>
+                <small>
+                  {accuracy(rows.filter((x) => x.q.category === category))}{' '}
+                  accuracy
+                </small>
+                {!state.supervisor && (
+                  <button
+                    className="outline"
+                    aria-label={
+                      (remaining ? 'Practise unseen · ' : 'Review · ') +
+                      category
+                    }
+                    onClick={() =>
+                      study(category, remaining ? 'Unseen' : 'Mixed')
+                    }
+                  >
+                    {remaining ? 'Try unseen' : 'Review'}
+                  </button>
+                )}
+              </div>
+            ))}
+          </section>
           <div className="panel">
             <div className="between">
               <h2>Revision</h2>
@@ -1297,15 +1361,6 @@ function Progress({
               <b>Previous 10</b>
               {accuracy(rows.slice(-20, -10))}
             </div>
-            <details>
-              <summary>Accuracy by category</summary>
-              {[...new Set(bank.map((q) => q.category))].map((c) => (
-                <div className="line between" key={c}>
-                  {c}
-                  <b>{accuracy(rows.filter((x) => x.q.category === c))}</b>
-                </div>
-              ))}
-            </details>
           </div>
         </>
       )}

@@ -790,3 +790,40 @@ progress::-webkit-progress-value {
   font-size: 0.875rem;
   font-weight: 750;
 }
+.topic {
+  border-top: 1px solid var(--line);
+  display: grid;
+  align-items: center;
+  grid-template-columns: minmax(0, 1fr) 9rem 8rem;
+  gap: 2rem;
+  padding: 14px 0;
+}
+.topic:first-of-type {
+  border: 0;
+}
+.topic .between {
+  gap: 4px;
+  font-size: 0.94rem;
+}
+.topic progress {
+  display: block;
+  height: 7px;
+  margin-top: 9px;
+}
+.topic-list .topic:last-child {
+  padding-bottom: 0;
+}
+@media (max-width: 650px) {
+  .topic {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 8px 15px;
+  }
+  .topic .outline {
+    grid-area: 1 / 2 / 3 / 3;
+    font-size: 0.84rem;
+    padding-inline: 10px;
+  }
+  .topic > small {
+    grid-column: 1;
+  }
+}

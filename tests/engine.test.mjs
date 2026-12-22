@@ -110,3 +110,35 @@ test('weak pool favours alternatives, incomplete bank cannot certify readiness',
   assert.equal(analyse(full).checks[5][1], true)
   assert.equal(config.fullCurriculum, false)
 })
+
+test('new versions of one question are not distinct mastery evidence', () => {
+  const sample = (k, at) => ({
+    k,
+    at,
+    ok: true,
+    a: { confidence: 'Confident' },
+    s: { mode: 'Practice' },
+  })
+  const rows = [sample('on-001@1', time), sample('on-001@2', time + day)]
+  assert.equal(mastery(rows, time + day).status, 'Developing')
+})
+test('topic coverage counts unique items, not repeated answers or blanks', () => {
+  const current = blank()
+  const q = bank[0],
+    id = key(q)
+  current.sessions = ['first', 'second'].map((name, i) => ({
+    id: name,
+    mode: 'Learn',
+    ids: [id, key(bank[1])],
+    answers: { [id]: { ok: true, at: time + i, choice: q.correct } },
+  }))
+  const summary = analyse(current)
+  const topic = summary.topicStats.find((x) => x.category === q.category)
+  assert.equal(summary.seen, 1)
+  assert.equal(topic.seen, 1)
+  assert.equal(topic.remaining, pool(current, 'Unseen', q.category).length)
+  assert.equal(
+    summary.topicStats.reduce((n, t) => n + t.total, 0),
+    bank.length,
+  )
+})

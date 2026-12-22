@@ -1,3 +1,4 @@
+import topics from '../content/topics.json' with { type: 'json' }
 import data from '../content/questions.json' with { type: 'json' }
 import archive from '../content/archive.json' with { type: 'json' }
 export type Question = (typeof data)[number]
@@ -6,6 +7,12 @@ export const bank = data.filter((q) => q.status === 'verified')
 export const lookup: Record<string, Question> = Object.fromEntries(
   [...data, ...archive].map((q) => [key(q), q]),
 )
+const currentKeys = new Set(bank.map(key))
+export const categories = Object.keys(topics)
+export const sectionSizes = {
+  signs: bank.filter((q) => q.section === 'signs').length,
+  rules: bank.filter((q) => q.section === 'rules').length,
+}
 export type Mode = 'Learn' | 'Practice' | 'Timed' | 'Mock'
 export type Answer = {
   choice?: string
@@ -229,9 +236,10 @@ export function mastery(rows: Attempt[], now: number) {
       continue
     }
     if (at - lastWrong < config.retest || at - lastGood < day) continue
-    if (lastGood && at >= due && s.mode !== 'Learn' && !successes.has(k))
+    const variant = k.split('@')[0]
+    if (lastGood && at >= due && s.mode !== 'Learn' && !successes.has(variant))
       delayed = true
-    successes.add(k)
+    successes.add(variant)
     lastGood = at
     if (at >= due) step = Math.min(step + 1, config.intervals.length)
     due = at + config.intervals[Math.max(0, step - 1)] * day
@@ -295,7 +303,13 @@ export function analyse(state: State, now = state.now) {
     return i < 0 ? mocks.length : i
   }
   const recent = mocks.slice(0, config.streak)
-  const coverage = first.filter((x) => bank.includes(x.q)).length / bank.length,
+  const current = first.filter((x) => currentKeys.has(x.k))
+  const topicStats = categories.map((category) => {
+    const total = bank.filter((q) => q.category === category).length
+    const seen = current.filter((x) => x.q.category === category).length
+    return { category, total, seen, remaining: total - seen }
+  })
+  const coverage = current.length / bank.length,
     concepts = byConcept.filter((c) => c.list.length).length / byConcept.length
   const high = streak(
     (s) => s.score!.signs >= config.section && s.score!.rules >= config.section,
@@ -338,6 +352,8 @@ export function analyse(state: State, now = state.now) {
   return {
     rows,
     byConcept,
+    topicStats,
+    seen: current.length,
     first,
     mocks,
     passes: streak((s) => !!s.score!.passed),
@@ -352,8 +368,14 @@ export function analyse(state: State, now = state.now) {
     ),
   }
 }
-export function pool(state: State, filter: string, category = '', topic = '') {
-  const { rows, focus } = analyse(state)
+export function pool(
+  state: State,
+  filter: string,
+  category = '',
+  topic = '',
+  now = state.now,
+) {
+  const { rows, focus } = analyse(state, now)
   const available = bank
     .filter(
       (q) =>

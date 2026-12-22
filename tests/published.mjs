@@ -77,6 +77,25 @@ try {
         'Mock exam, delayed feedback, unanswered items and rendered images passed',
       )
     }
+    await p.locator('nav').getByRole('button', { name: 'Progress' }).click()
+    await p.getByText('Topic coverage').waitFor()
+    const meters = await p
+      .locator('.topic progress')
+      .evaluateAll((nodes) => nodes.map((n) => n.value))
+    assert.equal(meters.length, 9)
+    assert.equal(
+      meters.reduce((sum, n) => sum + n, 0),
+      width < 500 ? 5 : 1,
+    )
+    assert(
+      await p.evaluate(
+        () => document.documentElement.scrollWidth <= innerWidth,
+      ),
+    )
+    await click(p, 'Practise unseen · Road signs')
+    assert.equal(await p.getByLabel('Category').inputValue(), 'Road signs')
+    assert.equal(await p.getByLabel('Question pool').inputValue(), 'Unseen')
+    console.log('Topic totals and unseen practice passed', width)
     await p.close()
   }
   assert.deepEqual(errors, [])
