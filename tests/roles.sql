@@ -71,3 +71,23 @@ begin
 end $$;
 reset role;
 select 'RLS with simulated grants passed' as verified;
+
+-- Pausing an account preserves data but blocks reads and actions on an old token.
+update academy.members set enabled=false where id='10000000-0000-4000-8000-000000000001';
+set local role authenticated;
+do $$
+declare
+ a text:='10000000-0000-4000-8000-000000000001';
+ sup text:='10000000-0000-4000-8000-000000000003';
+begin
+ perform set_config('request.jwt.claim.sub',a,true);
+ begin perform public.g1('{"action":"load"}'); raise exception 'Paused account'; exception when raise_exception then if sqlerrm not like 'Ask your administrator%' then raise; end if; end;
+ if exists(select from academy.sessions) or exists(select from academy.members) then raise exception 'Paused member visible'; end if;
+ perform set_config('request.jwt.claim.sub',sup,true);
+ if exists(select from academy.sessions where learner=a::uuid)
+    or exists(select from jsonb_array_elements(public.g1('{"action":"load"}')->'people') x where x->>'id'=a)
+    or public.g1(jsonb_build_object('action','load','student',a))->'sessions' <> '[]'::jsonb
+ then raise exception 'Paused records visible'; end if;
+end $$;
+reset role;
+select 'Paused memberships isolated' as verified;

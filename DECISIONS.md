@@ -24,3 +24,6 @@ ChatGPT owns original content and independent review. Codex owns import validati
 - Access is layered. Direct privileges remain revoked. Read policies constrain accidental table grants independently of the RPC. The role originates in the hashed invitation record. Hosted Auth writes its protected activation metadata on an update, so the membership trigger handles both insertion and the first transition. User metadata cannot claim roles.
 - Count repeated incorrect marked responses by concept, report the number of sessions and show the last mistake. Show mock section results separately. Keep readiness gated by the curriculum review. A released exam score is not an assurance of readiness.
 - Cache the root URL on Sites. The hosting redirect from index.html to the root broke mobile reloads after service-worker activation. The production test now waits for worker control before reload.
+
+### Pausing membership
+Suspension preserves records. The enabled flag is checked when loading the current identity, listing learners, selecting an individual learner and applying read policies. A paused supervisor loses all Academy access even with a valid Supabase token. Keep the test identities suspended. Their old work must remain hidden from the family. Never recycle a synthetic identity as a learner.

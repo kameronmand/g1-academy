@@ -57,7 +57,7 @@ save(
   'initialize.sql',
   `begin;
 do $$begin
-if exists(select from academy.members) or exists(select from academy.invites)
+if exists(select from academy.members where enabled) or exists(select from academy.invites)
 then raise exception 'Only for a new family installation'; end if;
 end$$;
 insert into academy.invites(digest,handle,alias,supervisor,expires_at) values
