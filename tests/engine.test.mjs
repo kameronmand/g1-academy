@@ -142,3 +142,31 @@ test('topic coverage counts unique items, not repeated answers or blanks', () =>
     bank.length,
   )
 })
+test('recurring misses group marked answers by concept, excluding blanks and pending exams', () => {
+  const q = bank[0],
+    k = key(q),
+    wrong = Object.keys(q.options).find((v) => v !== q.correct)
+  const sessions = [false, undefined, null, false].map((ok, i) => ({
+    id: String(i),
+    mode: 'Practice',
+    ids: [k],
+    answers: {
+      [k]: { ok, at: time + i, choice: ok === null ? undefined : wrong },
+    },
+  }))
+  const state = { ...blank(), sessions }
+  const got = analyse(state)
+  assert.equal(got.recurring.length, 1)
+  assert.equal(got.recurring[0].count, 2)
+  assert.equal(got.recurring[0].sessions, 2)
+  assert.equal(got.recurring[0].latest.s.id, '3')
+  assert.equal(got.recurring[0].unresolved, true)
+  assert.equal(
+    got.topicStats.find((x) => x.category === q.category).mastered,
+    0,
+  )
+  assert.equal(
+    analyse({ ...state, sessions: sessions.slice(0, 3) }).recurring.length,
+    0,
+  )
+})

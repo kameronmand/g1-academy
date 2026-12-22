@@ -307,7 +307,20 @@ export function analyse(state: State, now = state.now) {
   const topicStats = categories.map((category) => {
     const total = bank.filter((q) => q.category === category).length
     const seen = current.filter((x) => x.q.category === category).length
-    return { category, total, seen, remaining: total - seen }
+    const ids = new Set(
+      bank.filter((q) => q.category === category).map((q) => q.concept),
+    )
+    const mastered = byConcept.filter(
+      (c) => ids.has(c.id) && c.status === 'Mastered',
+    ).length
+    return {
+      category,
+      total,
+      seen,
+      remaining: total - seen,
+      mastered,
+      objectives: ids.size,
+    }
   })
   const coverage = current.length / bank.length,
     concepts = byConcept.filter((c) => c.list.length).length / byConcept.length
@@ -346,12 +359,36 @@ export function analyse(state: State, now = state.now) {
       rows.length > 0 && !byConcept.some((c) => c.unresolved),
     ],
   ]
+  const recurring = byConcept
+    .flatMap((c) => {
+      const misses = c.list.filter((x) => !x.ok)
+      return misses.length < 2
+        ? []
+        : [
+            {
+              id: c.id,
+              name: c.name,
+              status: c.status,
+              unresolved: c.unresolved,
+              count: misses.length,
+              latest: misses.at(-1)!,
+              sessions: new Set(misses.map((x) => x.s.id)).size,
+            },
+          ]
+    })
+    .sort(
+      (a, b) =>
+        Number(b.unresolved) - Number(a.unresolved) ||
+        b.count - a.count ||
+        b.latest.at - a.latest.at,
+    )
   const focus = byConcept.filter(
     (c) => c.status === 'Weak' || c.status === 'Review due',
   )
   return {
     rows,
     byConcept,
+    recurring,
     topicStats,
     seen: current.length,
     first,

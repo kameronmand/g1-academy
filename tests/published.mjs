@@ -25,6 +25,9 @@ try {
     })
     assert.equal((await p.goto(url)).status(), 200)
     await p.waitForSelector('.hero')
+    await p.waitForFunction(() => !!navigator.serviceWorker?.controller)
+    assert.equal((await p.reload()).status(), 200)
+    await p.waitForSelector('.hero')
     assert.equal(await p.getByText('Sign in', { exact: true }).count(), 0)
     assert(
       await p.evaluate(

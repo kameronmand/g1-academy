@@ -1,6 +1,8 @@
 # G1 Academy
 Independent Ontario G1 study tool. This is a training aid, unaffiliated with the province or DriveTest. See [status](PROJECT_STATUS.md), [requirements](PROJECT_SPEC.md) and [decisions](DECISIONS.md).
 
+[Family sign-in](https://g1-academy-family.kameron-m.chatgpt.site) is a separate account-only build. Use **Use a setup code** with an individual invitation card on first use. Choose a password of at least six characters and save the username from the card. The **Supervisor dashboard** is the administrator view. It covers all learners in this one family. Review [deployment and access](FAMILY.md) before operating the service.
+
 [Try the public prototype](https://g1-academy-demo.kameron-m.chatgpt.site) with **Start quick practice**. The guest demo keeps answers in this tab and never connects to the family database. Run `npm run demo` to generate dist-demo/ independently of the account-enabled build. The demo is published manually.
 
 ## Content handoff
@@ -15,9 +17,9 @@ Run `npm run handoff` with Node 24 and Python 3 to create a ChatGPT-ready JSON a
 
 Use Node 24, npm and a recent Chromium. Run `npm ci`, then `npm run dev`. Without local configuration, only guest practice is available. Progress stays in the current tab. Select **Start quick practice** or choose a study mode. Use keys 1–4 to answer and left/right to navigate when permitted. Use **Progress** for past results, topic breakdown and revision.
 
-For a release build run `npm run build` followed by `npm run preview`. Serve the contents of dist/ over HTTPS or localhost, including sw.js and app.webmanifest. Relative asset paths work under a repository subdirectory. Opening index.html with file:// is unsupported. Install from your browser's install or Add to Home Screen command. After the first successful online load, guest practice can run offline. Sign out before sharing a device.
+For a combined local test build run `npm run build` followed by `npm run preview`. Serve the contents of dist/ over HTTPS or localhost, including sw.js and app.webmanifest. Relative asset paths work under a repository subdirectory. Opening index.html with file:// is unsupported. Install from your browser's install or Add to Home Screen command. After the first successful online load, guest practice can run offline. Sign out before sharing a device.
 
-## Administrator setup
+## Manual setup for a separate test environment
 
 1. The existing project already has the migration and starter keys. For a **new isolated test database only**, apply the migrations in order and run the output of `node scripts/seed.mjs` in one transaction against Supabase. The academy schema must remain private. Expose only the public RPC through the Data API.
 2. Copy .env.example to .env.local. Supply the project URL and the **publishable** browser key. Never put a secret, service-role key, database password or user credential in a VITE_ variable. Rebuild after changing configuration.

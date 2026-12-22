@@ -1,3 +1,4 @@
+import { FamilyLogin } from './FamilyLogin.tsx'
 import descriptions from '../content/alt.json'
 import React, { useEffect, useRef, useState } from 'react'
 import { createRoot } from 'react-dom/client'
@@ -53,6 +54,7 @@ import '@fontsource-variable/manrope/index.css'
 import './styles.css'
 
 const env = import.meta.env
+const family = import.meta.env.MODE === 'family'
 const demo = import.meta.env.MODE === 'demo'
 const api =
   !demo && env.VITE_SUPABASE_URL && env.VITE_SUPABASE_PUBLISHABLE_KEY
@@ -107,7 +109,7 @@ function App() {
   const [page, go] = useState('Overview'),
     [dark, theme] = useState(localStorage.theme === 'dark'),
     [login, show] = useState(false)
-  const [state, set] = useState<State>(guest),
+  const [state, set] = useState<State>(family ? blank : guest),
     [problem, error] = useState(''),
     [busy, wait] = useState(false),
     [failed, retry] = useState<Packet>()
@@ -136,7 +138,9 @@ function App() {
       if (user.current === next) return
       user.current = next
       setUid(next)
-      set(next ? blank() : guest())
+      set(next || family ? blank() : guest())
+      view('')
+      if (family) sessionStorage.removeItem('pending-session')
       go('Overview')
       retry(undefined)
       error('')
@@ -188,6 +192,10 @@ function App() {
       if (user.current !== uid) return
       if (next.sessions.some((s) => s.ids.some((k) => !lookup[k])))
         throw Error('Refresh to get the latest questions.')
+      if (next.supervisor && state.student && state.student !== next.student) {
+        view('')
+        if (page === 'Report') go('Progress')
+      }
       set(next)
       adjust(next.now - Date.now())
       retry(undefined)
@@ -291,6 +299,12 @@ function App() {
     )
     return () => clearTimeout(timeout)
   }, [active, offset, page, failed, busy])
+  if (family && !uid)
+    return uid === undefined ? (
+      <main className="wrap">Restoring your session…</main>
+    ) : (
+      <FamilyLogin api={api} />
+    )
   const locked = page === 'Session' && active && !state.supervisor
   const at = state.supervisor && page === 'Overview' ? 'Progress' : page
   return (
@@ -355,10 +369,11 @@ function App() {
         )}
         {state.supervisor && (
           <div className="between">
-            <h2>Supervisor</h2>
+            <h2>Supervisor dashboard</h2>
             {state.student && (
               <select
                 aria-label="Learner"
+                disabled={busy}
                 value={state.student}
                 onChange={(e) =>
                   send({ action: 'load', student: e.target.value })
@@ -1145,6 +1160,7 @@ function Progress({
     rows,
     first,
     topicStats,
+    recurring,
     coverage,
     concepts,
     checks,
@@ -1260,46 +1276,124 @@ function Progress({
               ))}
             </div>
           </div>
+          {state.supervisor && (
+            <div className="split">
+              <section className="panel exams">
+                <h2>Mock exam history</h2>
+                {mocks.length === 0 && <p>No completed mock exams yet.</p>}
+                {mocks.map((s) => (
+                  <button
+                    key={s.id}
+                    className="between entry"
+                    onClick={() => open(s.id)}
+                  >
+                    <span>
+                      {date(s.ended!)}
+                      <small>
+                        Signs {s.score!.signs}/20 · Rules {s.score!.rules}/20
+                      </small>
+                    </span>
+                    <b>
+                      {s.score!.passed ? 'Pass' : 'Fail'} · {s.score!.total}/40
+                    </b>
+                    <ChevronRight size={18} />
+                  </button>
+                ))}
+              </section>
+              <section className="panel recurring">
+                <h2>Recurring mistakes</h2>
+                <p>
+                  {recurring.length
+                    ? 'Two or more incorrect answers on a concept. Outstanding retests appear first.'
+                    : 'No concepts missed twice yet.'}
+                </p>
+                {recurring.map(
+                  ({
+                    id,
+                    name,
+                    status,
+                    count,
+                    latest,
+                    sessions,
+                    unresolved,
+                  }) => {
+                    const options: Record<string, string> = latest.q.options
+                    return (
+                      <details key={id}>
+                        <summary>
+                          {name} · {count} misses
+                          <small>
+                            {status} · {sessions}{' '}
+                            {sessions === 1 ? 'session' : 'sessions'}
+                            {unresolved ? ' · Retest needed' : ''}
+                          </small>
+                        </summary>
+                        <p>Last missed {date(latest.at)}</p>
+                        <strong>{latest.q.prompt}</strong>
+                        <p>Selected · {options[latest.a.choice!]}</p>
+                        <b>Correct · {options[latest.q.correct]}</b>
+                        {latest.s.score && (
+                          <button
+                            className="link"
+                            onClick={() => open(latest.s.id)}
+                          >
+                            Review session <ChevronRight size={16} />
+                          </button>
+                        )}
+                      </details>
+                    )
+                  },
+                )}
+              </section>
+            </div>
+          )}
           <section className="panel topic-list">
             <h2>Topic coverage</h2>
             <p>
               Each question counts once, even if you answer it several times.
             </p>
-            {topicStats.map(({ category, total, seen, remaining }) => (
-              <div className="topic" key={category}>
-                <div>
-                  <div className="between">
-                    <b>{category}</b>
-                    <small>
-                      {seen} / {total}
-                    </small>
+            {topicStats.map(
+              ({ category, total, seen, remaining, mastered, objectives }) => (
+                <div className="topic" key={category}>
+                  <div>
+                    <div className="between">
+                      <b>{category}</b>
+                      <small>
+                        {seen} / {total}
+                      </small>
+                    </div>
+                    <progress
+                      aria-label={category + ' coverage'}
+                      value={seen}
+                      max={total}
+                    />
                   </div>
-                  <progress
-                    aria-label={category + ' coverage'}
-                    value={seen}
-                    max={total}
-                  />
+                  <small>
+                    {accuracy(rows.filter((x) => x.q.category === category))}{' '}
+                    accuracy
+                  </small>
+                  {state.supervisor && (
+                    <small>
+                      {mastered} / {objectives} concepts mastered
+                    </small>
+                  )}
+                  {!state.supervisor && (
+                    <button
+                      className="outline"
+                      aria-label={
+                        (remaining ? 'Practise unseen · ' : 'Review · ') +
+                        category
+                      }
+                      onClick={() =>
+                        study(category, remaining ? 'Unseen' : 'Mixed')
+                      }
+                    >
+                      {remaining ? 'Try unseen' : 'Review'}
+                    </button>
+                  )}
                 </div>
-                <small>
-                  {accuracy(rows.filter((x) => x.q.category === category))}{' '}
-                  accuracy
-                </small>
-                {!state.supervisor && (
-                  <button
-                    className="outline"
-                    aria-label={
-                      (remaining ? 'Practise unseen · ' : 'Review · ') +
-                      category
-                    }
-                    onClick={() =>
-                      study(category, remaining ? 'Unseen' : 'Mixed')
-                    }
-                  >
-                    {remaining ? 'Try unseen' : 'Review'}
-                  </button>
-                )}
-              </div>
-            ))}
+              ),
+            )}
           </section>
           <div className="panel">
             <div className="between">

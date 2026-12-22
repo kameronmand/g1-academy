@@ -6,7 +6,11 @@ import { database } from './db.mjs'
 test('RLS, roles, marking, timers and atomic answer-key sync', async () => {
   const db = await database()
   try {
-    for (const file of ['tests/roles.sql', 'tests/timers.sql'])
+    for (const file of [
+      'tests/roles.sql',
+      'tests/timers.sql',
+      'tests/invites.sql',
+    ])
       await db.exec('begin;' + readFileSync(file, 'utf8') + 'rollback;')
     const seed = execFileSync('node', ['scripts/seed.mjs']).toString()
     await db.exec(seed)

@@ -827,3 +827,76 @@ progress::-webkit-progress-value {
     grid-column: 1;
   }
 }
+
+.family {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(340px, 1fr);
+  align-items: center;
+  gap: 5%;
+  min-height: 100svh;
+}
+.family .hero {
+  margin-top: 25px;
+  padding: 35px 30px 280px;
+  background-position: bottom right;
+  background-size: 100% auto;
+}
+.family .panel {
+  margin: 0;
+}
+.family .primary,
+.family .link {
+  width: 100%;
+}
+.family .link {
+  margin: 6px 0 14px;
+}
+.family form > small {
+  border-top: 1px solid var(--line);
+  padding-top: 16px;
+}
+.family label small {
+  font-weight: 550;
+}
+@media (max-width: 850px) {
+  .family {
+    display: block;
+    max-width: 480px;
+    padding: 20px 0;
+  }
+  .family .hero {
+    padding: 22px 18px 110px;
+    margin: 18px 0;
+    background-size: auto 58%;
+    min-height: 0;
+  }
+  .family .hero h1 {
+    font-size: 1.85rem;
+  }
+  .family .hero p {
+    margin: 0;
+    font-size: 0.94rem;
+  }
+}
+.recurring .link {
+  display: flex;
+  margin-top: 10px;
+}
+.recurring summary small {
+  margin-top: 4px;
+}
+.recurring details {
+  overflow-wrap: anywhere;
+}
+h1 {
+  overflow-wrap: anywhere;
+}
+@media (min-width: 851px) {
+  .family .hero {
+    background-image:
+      linear-gradient(#e0f5f1 0%, #e0f5f1 35%, transparent 60%), url(/drive.svg);
+    background-size:
+      100% 100%,
+      115% 70%;
+  }
+}

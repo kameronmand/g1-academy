@@ -17,3 +17,10 @@
 
 ## Content and software releases · 22 December 2026
 ChatGPT owns original content and independent review. Codex owns import validation, integration, releases and tests. Pending items carry a null date in isolated batch directories. Published questions require a real date. The checker verifies metadata and file structure but cannot certify the explanation, the diagram or the reviewer. Keep original revisions and images available for saved reports. Count only current versions for question coverage. Revisions of a single ID cannot establish distinct-variant mastery.
+
+## Single-family deployment · 22 December 2026
+- Keep the signed-out demo and the sign-in portal on separate persistent Sites origins. Only the family build uses Supabase. The public sign-in route exposes no household records. The family installation supports one household with two learners and one read-only supervisor.
+- The owner chose self-setup by private invitation and simple passwords. Use a generated username and a one-use card for each person. Six characters passed the real Auth boundary. One and five failed. There are no extra composition rules. Do not email or store plaintext codes or passwords in the app. See FAMILY.md.
+- Access is layered. Direct privileges remain revoked. Read policies constrain accidental table grants independently of the RPC. The role originates in the hashed invitation record. Hosted Auth writes its protected activation metadata on an update, so the membership trigger handles both insertion and the first transition. User metadata cannot claim roles.
+- Count repeated incorrect marked responses by concept, report the number of sessions and show the last mistake. Show mock section results separately. Keep readiness gated by the curriculum review. A released exam score is not an assurance of readiness.
+- Cache the root URL on Sites. The hosting redirect from index.html to the root broke mobile reloads after service-worker activation. The production test now waits for worker control before reload.

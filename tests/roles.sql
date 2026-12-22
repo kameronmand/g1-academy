@@ -38,3 +38,36 @@ begin
 end $$;
 reset role;
 select 'isolation, role checks, replay, 20+15 fail' as verified;
+
+-- Simulate inadvertent privileges in this rollback-only transaction.
+grant select on all tables in schema academy to authenticated;
+grant update on academy.members, academy.sessions to authenticated;
+insert into academy.sessions (id,learner,mode,ids,clock,seconds,settings,started)
+values (gen_random_uuid(),'10000000-0000-4000-8000-000000000002','Learn','{on-001@1}','Off',0,'',1);
+set local role authenticated;
+do $$
+declare
+ a uuid:='10000000-0000-4000-8000-000000000001';
+ b uuid:='10000000-0000-4000-8000-000000000002';
+ sup uuid:='10000000-0000-4000-8000-000000000003';
+ person uuid;
+begin
+ foreach person in array array[a,b] loop
+   perform set_config('request.jwt.claim.sub',person::text,true);
+   if (select count(*) from academy.members) <> 1 or not exists(select from academy.members where id=person)
+      or (select count(*) from academy.sessions) <> 1 or exists(select from academy.sessions where learner<>person)
+      or exists(select from academy.bank) then raise exception 'Learner RLS'; end if;
+   update academy.members set supervisor=true;
+   if found then raise exception 'Role escalation'; end if;
+ end loop;
+ perform set_config('request.jwt.claim.sub',sup::text,true);
+ if (select count(*) from academy.members where id in(a,b)) <> 2
+    or (select count(distinct learner) from academy.sessions where learner in(a,b)) <> 2
+    or exists(select from academy.bank) then raise exception 'Admin RLS'; end if;
+ update academy.sessions set rev=rev+1;
+ if found then raise exception 'Admin write'; end if;
+ perform set_config('request.jwt.claim.sub','10000000-0000-4000-8000-000000000004',true);
+ if exists(select from academy.members) or exists(select from academy.sessions) then raise exception 'Unenrolled read'; end if;
+end $$;
+reset role;
+select 'RLS with simulated grants passed' as verified;
