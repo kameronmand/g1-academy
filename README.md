@@ -3,6 +3,12 @@ Independent Ontario G1 study tool. This is a training aid, unaffiliated with the
 
 [Try the public prototype](https://g1-academy-demo.kameron-m.chatgpt.site) with **Start quick practice**. The guest demo keeps answers in this tab and never connects to the family database. Run `npm run demo` to generate dist-demo/ independently of the account-enabled build. The demo is published manually.
 
+## Content handoff
+
+[Authoring, review and staging instructions](content/HANDOFF.md) · [question schema](content/schema.json) · [current bank](content/questions.json) · [taxonomy](content/concepts.json)
+
+Run `npm run handoff` with Node 24 and Python 3 to create a ChatGPT-ready JSON and ZIP in test-results/handoff/. Use `npm run validate:batch -- DIR` to check proposals without importing them. Use `npm run stage:batch -- DIR NEW_OUTPUT` only for reviewed content. No draft, test fixture, learner record, secret or database connection belongs in a handoff. Use `npm run test:published` to exercise the public guest URL with Chromium.
+
 ## Try it locally
 
 Use Node 24, npm and a recent Chromium. Run `npm ci`, then `npm run dev`. Without local configuration, only guest practice is available. Progress stays in the current tab. Select **Start quick practice** or choose a study mode. Use keys 1–4 to answer and left/right to navigate when permitted. Use **Progress** for past results, topic breakdown and revision.

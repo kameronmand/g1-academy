@@ -1,0 +1,16 @@
+{
+  "name": "g1-bank-checker",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "validate:batch": "node scripts/validate.mjs --batch",
+    "stage:batch": "node scripts/stage.mjs"
+  },
+  "dependencies": {
+    "ajv": "8.20.0",
+    "jsonc-parser": "3.3.1",
+    "saxes": "6.0.0"
+  }
+}

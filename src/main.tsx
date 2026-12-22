@@ -1,3 +1,4 @@
+import descriptions from '../content/alt.json'
 import React, { useEffect, useRef, useState } from 'react'
 import { createRoot } from 'react-dom/client'
 import { createClient } from '@supabase/supabase-js'
@@ -1069,12 +1070,7 @@ function Quiz({
     </section>
   )
 }
-const alt: Record<string, string> = {
-  stop: 'Red octagon with white STOP lettering',
-  yield: 'White inverted triangle with red border',
-  rail: 'White X with red border',
-  junction: 'You are heading up. A blue car is approaching from your right.',
-}
+const alt: Record<string, string> = descriptions
 const sum = (s: Session) =>
   Object.values(s.answers).reduce((n, a) => n + (a.ms || 0), 0)
 function Summary({ state }: { state: State }) {
