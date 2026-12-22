@@ -8,3 +8,5 @@ supabase/.temp/
 playwright-report/
 test-results/
 *.zip
+
+dist-demo/

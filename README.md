@@ -1,6 +1,8 @@
 # G1 Academy
 Independent Ontario G1 study tool. This is a training aid, unaffiliated with the province or DriveTest. See [status](PROJECT_STATUS.md), [requirements](PROJECT_SPEC.md) and [decisions](DECISIONS.md).
 
+[Try the public prototype](https://g1-academy-demo.kameron-m.chatgpt.site) with **Start quick practice**. The guest demo keeps answers in this tab and never connects to the family database. Run `npm run demo` to generate dist-demo/ independently of the account-enabled build. The demo is published manually.
+
 ## Try it locally
 
 Use Node 24, npm and a recent Chromium. Run `npm ci`, then `npm run dev`. Without local configuration, only guest practice is available. Progress stays in the current tab. Select **Start quick practice** or choose a study mode. Use keys 1–4 to answer and left/right to navigate when permitted. Use **Progress** for past results, topic breakdown and revision.
@@ -25,4 +27,4 @@ values ('<confirmed Auth UUID>'::uuid, '<pseudonym>', false);
 - `npm test` runs the deterministic engine tests and a transient PGlite database. The SQL tests use synthetic identities and roll back. Only run them against a hosted database within a transaction that ends in ROLLBACK.
 - `npm run e2e` on Linux uses Chromium at /usr/bin/chromium (or set CHROMIUM). It builds a separate test app under test-results/, uses a fixture Auth transport and executes the actual database code in PGlite. It never needs a hosted key.
 - `npm run live` builds the configured application and drives a real browser without interception. Use a clean test setup and three disposable synthetic accounts with addresses matching g1-smoke-…@example.invalid. Give the two learners the aliases Smoke A and Smoke B. Assign the third the supervisor role. Set G1_A_EMAIL, G1_A_PASSWORD, G1_B_EMAIL, G1_B_PASSWORD, G1_SUP_EMAIL and G1_SUP_PASSWORD in the ignored .env.local, never in chat or version control. The test creates a timed session for Smoke A, checks saved work after reload, submits it, signs in again separately and checks learner isolation and supervisor visibility. It also lets a one-question session expire for Smoke B and checks the deadline and score through the supervisor account. It leaves the synthetic results for inspection until the administrator removes the temporary accounts. Do not use real student credentials.
-- When the live gate passes, exercise installation and recovery on actual Android and iOS devices. Before release, review Auth settings, the curriculum audit and unresolved items in PROJECT_STATUS.md. No hosting or automatic deployment is enabled by this repository.
+- When the live gate passes, exercise installation and recovery on actual Android and iOS devices. Before release, review Auth settings, the curriculum audit and unresolved items in PROJECT_STATUS.md. Repository pushes do not trigger deployment.

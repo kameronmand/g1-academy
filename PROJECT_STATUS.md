@@ -7,9 +7,11 @@ Phase 3 database. Applied academy migration via connector, loaded 46 answer keys
 
 Phase 3 browser and Phase 4 engine. Built student and supervisor PWA. Chromium production test with local Auth/HTTP fixtures and actual migrations in PGlite passed guest offline reload, learner retry, timed refresh, expiry report, separate learner history, supervisor inspection and CSV. Tested layouts at phone, tablet and desktop widths. Engine tests include alternative variants, guesses and independent mock thresholds. Live Auth and physical iOS/Android verification remain open. Next harden synchronization and provide the real-account smoke test.
 
-## Current handover · 21 December 2026 · live Auth passed
+## Current handover · 22 December 2026 · public guest prototype
 
-**Stage** — working starter build on the work branch. Database installed on the owner-confirmed project. Frontend is not deployed. No learner accounts provisioned. The initial 46 questions cover 20 concepts across nine categories. Training mocks work with 20 signs and 20 rules. All sign items necessarily recur.
+**Stage** — working starter build on the work branch. Database installed on the owner-confirmed project. The [guest prototype](https://g1-academy-demo.kameron-m.chatgpt.site) is public for anyone with the link. The account-enabled frontend remains undeployed. No learner accounts provisioned. The initial 46 questions cover 20 concepts across nine categories. Training mocks work with 20 signs and 20 rules. All sign items necessarily recur.
+
+**Prototype verification** — Sites reported a successful deployment and confirmed the public audience, active state and exact URL. The demo build passed structural validation and type checking, and the five tests passed. Checked the bundle for the prototype label and absence of the live project ID, publishable key and login controls. The managed preview relay timed out, so browser QA of this published version is pending. Use npm run demo to reproduce the separate guest build. Keep the account-enabled build off this demo URL.
 
 **Evidence** — npm test (5 tests), npm run validate, production build and npm run e2e passed. Chromium captures at 390, 800, 1024 and 1360 px via tests/screens.mjs. In live Postgres, tests/roles.sql and tests/timers.sql ran under synthetic authenticated identities and rolled back. Verified 20/20 plus 15/20 fails, independent access, blocked escalation, duplicate submissions, early feedback suppression, slot expiry, late answer rejection and feedback lock. Confirmed zero users and sessions after tests. These checks do not exercise the live password or HTTP layers.
 

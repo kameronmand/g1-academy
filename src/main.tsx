@@ -50,8 +50,9 @@ import '@fontsource-variable/manrope/index.css'
 import './styles.css'
 
 const env = import.meta.env
+const demo = import.meta.env.MODE === 'demo'
 const api =
-  env.VITE_SUPABASE_URL && env.VITE_SUPABASE_PUBLISHABLE_KEY
+  !demo && env.VITE_SUPABASE_URL && env.VITE_SUPABASE_PUBLISHABLE_KEY
     ? createClient(env.VITE_SUPABASE_URL, env.VITE_SUPABASE_PUBLISHABLE_KEY)
     : null
 const modes = [
@@ -311,7 +312,9 @@ function App() {
             >
               {dark ? <Sun /> : <Moon />}
             </button>
-            {uid ? (
+            {demo ? (
+              <span className="demo-badge">Prototype</span>
+            ) : uid ? (
               <button
                 className="outline"
                 onClick={() => api?.auth.signOut({ scope: 'local' })}
@@ -524,7 +527,7 @@ function App() {
                     ' · Your supervisor can see your sessions and answers.'
                 : 'Guest practice · Progress stays in this tab.'}
             </span>
-            {!uid && (
+            {!demo && !uid && (
               <button className="link" onClick={() => show(true)}>
                 Sign in to sync
               </button>
@@ -543,7 +546,7 @@ function App() {
         )}
       </main>
       <dialog ref={dialog} onClose={() => show(false)}>
-        {login && <Login close={() => show(false)} />}
+        {!demo && login && <Login close={() => show(false)} />}
       </dialog>
     </>
   )

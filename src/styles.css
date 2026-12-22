@@ -781,3 +781,12 @@ progress::-webkit-progress-value {
     padding-inline: 5px;
   }
 }
+
+.demo-badge {
+  padding: 0.4rem 0.75rem;
+  border-radius: 10px;
+  background: var(--tint);
+  color: var(--teal);
+  font-size: 0.875rem;
+  font-weight: 750;
+}
