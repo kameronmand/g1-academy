@@ -1,0 +1,14 @@
+{
+  "sign-a-red-octagon": "full-stop",
+  "sign-an-inverted-white-triangle-edged-in-red": "give-way",
+  "sign-a-white-x-outlined-in-red": "rail",
+  "sign-a-fluorescent-yellow-green-pentagon-with-children": "school",
+  "on-flashing-signals": "flash",
+  "on-uncontrolled-intersections": "priority",
+  "on-all-way-stops": "priority",
+  "on-turning-conflicts": "turns",
+  "on-hill-parking": "hill",
+  "on-supervising-driver": "mentor",
+  "on-school-bus-approaches": "buses",
+  "on-following-time": "space"
+}

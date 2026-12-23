@@ -47,3 +47,14 @@ Next action for the owner is to activate the administrator card and privately gi
 ## Invitation update · 23 December 2026
 
 The deployed family page already normalizes usernames to lowercase. Users cannot rename themselves. The new migration accepts five-character invitation handles. The local database tests exercised activation, invalid lengths, permission checks, replay, marking and isolation. Rotated only the two unclaimed learner invitations and confirmed both previous codes no longer resolve. The administrator invitation is unchanged. No learner accounts were activated. Keep the replacement cards private. The reported 600-item submission is awaiting transfer. Continue on a separate review branch and do not send unreviewed content to either deployment or the live database.
+
+## Pending intake branch · 23 December 2026
+
+Branch review/g1-600-pending is based on work. See review/INTEGRATION.md. The source ZIP is missing. Synthetic scale checks passed using 600 temporary additions in PGlite and two Chromium mobile profiles. The branch includes a proposed mock rotation migration. It has not been deployed. Next inspect the actual submission, keep all additions pending and update the draft PR with the real results. Neither production bank has changed.
+
+## Actual package received · 23 December 2026
+The earlier missing-archive entry is superseded. PR #2 now tracks all 600 pending records and 29 new SVGs under review/pending. See review/INTEGRATION.md for the manifest, schema difference, reversible draft-date normalization, tests, coverage and outstanding decisions. The 46-item production bank, deployments and learner data remain unchanged. Actual 646-item client and PGlite validation, SQL-backed browser tests, mobile Chromium emulation, both release builds and the synthetic regression passed. Next collect independent factual and image decisions, including the 12 provisional grouping aliases and the text-only sign coverage gap. Keep the PR in draft and leave the proposed mock migration unapplied to live Supabase.
+
+## Independent Batch 1 cross-check · 2026-12-22 Toronto
+
+See [Batch 1 handoff](review/independent-audit/batch-01/second-pass/REVIEW_LOG.md). The separate candidate for on-047 through on-146 passed structural validation alongside the unchanged 46. Compare it with the earlier Batch 1 decisions before any staging. Do not combine overlapping arrays. There are 47 sign concepts in this batch still lacking sign faces. No publishing or database changes. Keep the draft and readiness gates in place. Resume at the first unreviewed row in the [shared tracker](review/independent-audit/REVIEW_PROGRESS.json).

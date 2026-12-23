@@ -1,3 +1,4 @@
+import groups from './study-groups.json' with { type: 'json' }
 import topics from '../content/topics.json' with { type: 'json' }
 import data from '../content/questions.json' with { type: 'json' }
 import archive from '../content/archive.json' with { type: 'json' }
@@ -7,6 +8,27 @@ export const bank = data.filter((q) => q.status === 'verified')
 export const lookup: Record<string, Question> = Object.fromEntries(
   [...data, ...archive].map((q) => [key(q), q]),
 )
+// Alias equivalent knowledge objectives without changing a stored attempt or ID.
+export const groupOf = (q: Question) =>
+  Object.hasOwn(groups, q.concept)
+    ? (groups as Record<string, string>)[q.concept]
+    : q.concept
+export const groupNames = new Map<string, string>()
+for (const q of bank) {
+  const id = groupOf(q)
+  if (groupNames.has(id)) continue
+  const ambiguous = bank.some(
+    (other) => other.subcategory === q.subcategory && groupOf(other) !== id,
+  )
+  groupNames.set(
+    id,
+    ambiguous
+      ? q.subcategory +
+          ' · ' +
+          id.replace(/^(sign|on)-/, '').replaceAll('-', ' ')
+      : q.subcategory,
+  )
+}
 const currentKeys = new Set(bank.map(key))
 export const categories = Object.keys(topics)
 export const sectionSizes = {
@@ -124,12 +146,35 @@ export function local(old: State, p: Packet, now = Date.now()) {
     const { mode, seconds = 0, clock = 'Off', settings = '' } = p
     let ids = p.ids!
     if (mode === 'Mock') {
-      const prev = state.sessions.find((x) => x.mode === 'Mock')?.ids ?? []
-      ids = ['signs', 'rules'].flatMap((section) =>
-        shuffle(bank.filter((q) => q.section === section).map(key))
-          .sort((a, b) => Number(prev.includes(a)) - Number(prev.includes(b)))
-          .slice(0, 20),
-      )
+      const lastSeen = new Map<string, number>()
+      for (const session of state.sessions) {
+        if (session.mode !== 'Mock') continue
+        for (const id of session.ids)
+          lastSeen.set(id, Math.max(lastSeen.get(id) ?? 0, session.started))
+      }
+      ids = ['signs', 'rules'].flatMap((section) => {
+        const age = (k: string) => lastSeen.get(k) ?? 0
+        const candidates = shuffle(
+          bank.filter((q) => q.section === section).map(key),
+        ).sort((a, b) => age(a) - age(b))
+        const buckets = Object.groupBy(candidates, (k) => groupOf(lookup[k]))
+        // Small starter pools need repeats. Larger pools get a single
+        // variant from each group, prioritizing groups with more unseen keys.
+        if (Object.keys(buckets).length < 20)
+          return shuffle(candidates.slice(0, 20))
+        const choices = Object.values(buckets).map((items) => ({
+          key: items![0],
+          unseen: items!.filter((k) => !lastSeen.has(k)).length,
+          recent: age(items!.at(-1)!),
+        }))
+        choices.sort(
+          (a, b) =>
+            b.unseen - a.unseen ||
+            age(a.key) - age(b.key) ||
+            a.recent - b.recent,
+        )
+        return shuffle(choices.slice(0, 20).map((x) => x.key))
+      })
     }
     state.sessions.unshift({
       id: p.id!,
@@ -278,12 +323,12 @@ export function mastery(rows: Attempt[], now: number) {
 }
 export function analyse(state: State, now = state.now) {
   const rows = attempts(state.sessions),
-    byConcept = [...new Set(bank.map((q) => q.concept))]
+    byConcept = [...groupNames.keys()]
       .map((id) => {
-        const list = rows.filter((x) => x.q.concept === id)
+        const list = rows.filter((x) => groupOf(x.q) === id)
         return {
           id,
-          name: bank.find((q) => q.concept === id)!.subcategory,
+          name: groupNames.get(id)!,
           list,
           ...mastery(list, now),
         }
@@ -308,7 +353,7 @@ export function analyse(state: State, now = state.now) {
     const total = bank.filter((q) => q.category === category).length
     const seen = current.filter((x) => x.q.category === category).length
     const ids = new Set(
-      bank.filter((q) => q.category === category).map((q) => q.concept),
+      bank.filter((q) => q.category === category).map(groupOf),
     )
     const mastered = byConcept.filter(
       (c) => ids.has(c.id) && c.status === 'Mastered',
@@ -417,7 +462,7 @@ export function pool(
     .filter(
       (q) =>
         (!category || q.category === category) &&
-        (!topic || topic === q.concept),
+        (!topic || topic === groupOf(q)),
     )
     .map(key)
   const seen = new Set(rows.map((x) => x.k))
@@ -430,12 +475,12 @@ export function pool(
         : filter === 'Bookmarks'
           ? state.bookmarks.includes(k)
           : filter === 'Weak & due'
-            ? weak.includes(lookup[k].concept)
+            ? weak.includes(groupOf(lookup[k]))
             : true,
   )
   if (filter === 'Weak & due') {
     const rank = (k: string) => {
-      const i = weak.indexOf(lookup[k].concept)
+      const i = weak.indexOf(groupOf(lookup[k]))
       return i + (seen.has(k) ? 100 : 0) + (focus[i].last === k ? 500 : 0)
     }
     eligible.sort((a, b) => rank(a) - rank(b))

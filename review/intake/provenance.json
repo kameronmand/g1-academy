@@ -1,0 +1,13 @@
+{
+  "archive": "G1-Academy-600.zip",
+  "sha256": "1c791369ddf58081fb1d7d02d955a411b189c01f533fc90b47f9cd5dbc405e3e",
+  "baselineQuestionsGitBlob": "4a337f536784fc58e94f84ce80266d450b2ea1de",
+  "firstId": "on-047",
+  "lastId": "on-646",
+  "version": 1,
+  "count": 600,
+  "draftSourcePassDate": "2026-12-22",
+  "originalField": "verified",
+  "independentReview": "pending",
+  "independentReviewDate": null
+}

@@ -17,7 +17,9 @@
     "test:published": "node tests/published.mjs",
     "validate:batch": "node scripts/validate.mjs --batch",
     "stage:batch": "node scripts/stage.mjs",
-    "handoff": "python3 scripts/handoff.py"
+    "handoff": "python3 scripts/handoff.py",
+    "review:600": "node tests/review600.mjs",
+    "test:scale": "node tests/review600.mjs --synthetic"
   },
   "repository": {
     "type": "git",

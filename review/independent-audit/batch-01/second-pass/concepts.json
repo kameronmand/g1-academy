@@ -1,0 +1,302 @@
+{
+  "sign-a-red-octagon": {
+    "category": "Road signs",
+    "subcategory": "Control signs",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Signs"
+  },
+  "sign-an-inverted-white-triangle-edged-in-red": {
+    "category": "Road signs",
+    "subcategory": "Control signs",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Signs"
+  },
+  "sign-a-white-x-outlined-in-red": {
+    "category": "Road signs",
+    "subcategory": "Control signs",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Signs"
+  },
+  "sign-a-fluorescent-yellow-green-pentagon-with-children": {
+    "category": "Road signs",
+    "subcategory": "Control signs",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Signs"
+  },
+  "sign-a-left-arrow-crossed-by-a-red-slash": {
+    "category": "Road signs",
+    "subcategory": "Restricted movements",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "sign-a-crossed-out-arrow-pointing-straight-ahead": {
+    "category": "Road signs",
+    "subcategory": "Restricted movements",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "sign-a-red-slash-through-an-arrow-curving-back-on-itself": {
+    "category": "Road signs",
+    "subcategory": "Restricted movements",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "sign-a-crossed-out-right-arrow-beside-a-red-traffic-light-s": {
+    "category": "Road signs",
+    "subcategory": "Restricted movements",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "sign-a-red-disc-with-a-white-horizontal-bar": {
+    "category": "Road signs",
+    "subcategory": "Direction and lane use",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "sign-a-black-and-white-one-way-arrow-pointing-left": {
+    "category": "Road signs",
+    "subcategory": "Direction and lane use",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "sign-a-keep-right-arrow-angled-past-an-island-symbol": {
+    "category": "Road signs",
+    "subcategory": "Direction and lane use",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "sign-two-opposing-left-turn-arrows-over-a-centre-lane": {
+    "category": "Road signs",
+    "subcategory": "Direction and lane use",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "sign-a-crossed-out-p": {
+    "category": "Road signs",
+    "subcategory": "Curb use",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "sign-a-no-standing-sign": {
+    "category": "Road signs",
+    "subcategory": "Curb use",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "sign-a-no-stopping-sign": {
+    "category": "Road signs",
+    "subcategory": "Curb use",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "sign-a-green-circled-p-with-hours-below": {
+    "category": "Road signs",
+    "subcategory": "Curb use",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "sign-a-bicycle-inside-a-red-prohibition-circle": {
+    "category": "Road signs",
+    "subcategory": "Special users",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "sign-a-walking-figure-under-a-red-slash": {
+    "category": "Road signs",
+    "subcategory": "Special users",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "sign-a-green-circled-snowmobile": {
+    "category": "Road signs",
+    "subcategory": "Special users",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "sign-an-accessible-parking-permit-sign-over-a-marked-space": {
+    "category": "Road signs",
+    "subcategory": "Special users",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "sign-a-slower-traffic-keep-right-sign": {
+    "category": "Road signs",
+    "subcategory": "Speed and passing controls",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "sign-a-do-not-pass-sign": {
+    "category": "Road signs",
+    "subcategory": "Speed and passing controls",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "sign-a-notice-of-a-new-maximum-speed-ahead": {
+    "category": "Road signs",
+    "subcategory": "Speed and passing controls",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "sign-a-school-speed-sign-marked-when-flashing": {
+    "category": "Road signs",
+    "subcategory": "Speed and passing controls",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "sign-a-single-left-turn-arrow-above-your-lane-on-a-mandator": {
+    "category": "Road signs",
+    "subcategory": "Lane restrictions",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "sign-a-combined-straight-and-right-arrow-on-a-lane-use-sign": {
+    "category": "Road signs",
+    "subcategory": "Lane restrictions",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "sign-a-lane-sign-with-a-diamond-and-bus-symbol-only": {
+    "category": "Road signs",
+    "subcategory": "Lane restrictions",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "sign-a-sign-with-a-diamond-and-a-car-marked-3": {
+    "category": "Road signs",
+    "subcategory": "Lane restrictions",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "sign-a-community-safety-zone-sign": {
+    "category": "Road signs",
+    "subcategory": "Special zones",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "sign-a-school-bus-loading-zone-sign": {
+    "category": "Road signs",
+    "subcategory": "Special zones",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "sign-a-yield-reminder-on-the-rear-of-a-transit-bus": {
+    "category": "Road signs",
+    "subcategory": "Special zones",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "sign-a-pedestrian-crossover-sign": {
+    "category": "Road signs",
+    "subcategory": "Special zones",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "sign-a-yellow-diamond-depicting-a-narrow-bridge": {
+    "category": "Road signs",
+    "subcategory": "Road width and surface",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Warning signs"
+  },
+  "sign-a-yellow-warning-with-both-road-edges-converging": {
+    "category": "Road signs",
+    "subcategory": "Road width and surface",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Warning signs"
+  },
+  "sign-a-pavement-ends-warning": {
+    "category": "Road signs",
+    "subcategory": "Road width and surface",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Warning signs"
+  },
+  "sign-a-yellow-diamond-with-a-raised-hump": {
+    "category": "Road signs",
+    "subcategory": "Road width and surface",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Warning signs"
+  },
+  "sign-a-single-gently-curving-arrow-on-yellow": {
+    "category": "Road signs",
+    "subcategory": "Curves and turns",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Warning signs"
+  },
+  "sign-a-single-sharply-bent-arrow-on-yellow": {
+    "category": "Road signs",
+    "subcategory": "Curves and turns",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Warning signs"
+  },
+  "sign-a-winding-arrow-bending-repeatedly": {
+    "category": "Road signs",
+    "subcategory": "Curves and turns",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Warning signs"
+  },
+  "sign-a-row-of-black-chevrons-on-yellow-boards": {
+    "category": "Road signs",
+    "subcategory": "Curves and turns",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Warning signs"
+  },
+  "sign-a-yellow-diamond-showing-a-red-octagon": {
+    "category": "Road signs",
+    "subcategory": "Traffic controls ahead",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Warning signs"
+  },
+  "sign-a-yellow-diamond-showing-red-amber-and-green-lamps": {
+    "category": "Road signs",
+    "subcategory": "Traffic controls ahead",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Warning signs"
+  },
+  "sign-three-curved-arrows-circulating-counter-clockwise-in-a": {
+    "category": "Road signs",
+    "subcategory": "Traffic controls ahead",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Warning signs"
+  },
+  "sign-a-yellow-diamond-with-a-side-line-joining-the-main-ver": {
+    "category": "Road signs",
+    "subcategory": "Traffic controls ahead",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Warning signs"
+  },
+  "sign-opposing-arrows-separating-around-the-start-of-a-divid": {
+    "category": "Road signs",
+    "subcategory": "Changes in traffic flow",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Warning signs"
+  },
+  "sign-opposing-arrows-coming-together-beyond-the-end-of-a-di": {
+    "category": "Road signs",
+    "subcategory": "Changes in traffic flow",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Warning signs"
+  },
+  "sign-two-arrows-pointing-opposite-ways-side-by-side-on-yell": {
+    "category": "Road signs",
+    "subcategory": "Changes in traffic flow",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Warning signs"
+  },
+  "sign-two-same-direction-paths-joining-in-a-single-arrow": {
+    "category": "Road signs",
+    "subcategory": "Changes in traffic flow",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Warning signs"
+  },
+  "sign-a-truck-descending-a-steep-slope-in-a-diamond": {
+    "category": "Road signs",
+    "subcategory": "Roadside hazards",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Warning signs"
+  },
+  "sign-a-clearance-measurement-between-vertical-arrows": {
+    "category": "Road signs",
+    "subcategory": "Roadside hazards",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Warning signs"
+  }
+}

@@ -31,6 +31,8 @@ import {
 } from 'lucide-react'
 import {
   analyse,
+  groupOf,
+  groupNames,
   bank,
   categories,
   sectionSizes,
@@ -734,7 +736,7 @@ function Setup({
                     ...new Map(
                       bank
                         .filter((q) => !category || q.category === category)
-                        .map((q) => [q.concept, q.subcategory]),
+                        .map((q) => [groupOf(q), groupNames.get(groupOf(q))]),
                     ),
                   ].map(([v, name]) => (
                     <option key={v} value={v}>
