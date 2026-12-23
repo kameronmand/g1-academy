@@ -17,3 +17,4 @@ The existing stop artwork comes from this project. Its origin as an original sch
 - on-052 shows rails, with no sign face or vehicle queue. The question explicitly supplies both details. An overhead track sketch alone does not demonstrate railway signage.
 - on-066 shows leftward traffic at a T. The white arrow represents motion. The sign itself should be added to the companion recognition item on-065.
 - on-110 shows a stylized Type A crossover. The X markings are much closer to the double bars than the regulatory layout. The post is not a readable sign and the pedestrian is described in the text. Retain only for the scenario. For recognition add the actual signs and associated lights, and keep markings in scale. Do not imply that every crossover has this layout.
+- on-122 and on-134 use the original sharp left bend and right side road. Alternatives now test the direction shown. Neither diagram establishes a traffic control.

@@ -1798,5 +1798,550 @@
       "explanation": "At a pedestrian crossover, wait for the pedestrian to clear the entire roadway. The X marks and paired lines illustrate one crossover layout."
     },
     "visual": "qa-pedestrian • Paired bars and X markings match Type A in principle. Spacing compressed, roadside sign faces and lights not depicted. Use only as a schematic."
+  },
+  {
+    "id": "on-111",
+    "decision": "Corrected",
+    "review_date": "2026-12-22",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "locator": "S · Warning signs / narrow bridge · W Wa-24 p. 56",
+    "key": "b",
+    "rationale": "The inward projections indicate reduced side clearance. Height, a lifting span and a dead end are different hazards.",
+    "issue_and_reason": "The phrase narrow bridge supplied the answer. Describe the actual symbol.",
+    "changed_fields": [
+      "prompt",
+      "explanation"
+    ],
+    "original": {
+      "prompt": "What does a yellow diamond depicting a narrow bridge mean on an Ontario road?",
+      "explanation": "A narrow bridge can leave little side clearance between vehicles and railings."
+    },
+    "revised": {
+      "prompt": "Near a bridge, a yellow diamond shows two solid black shapes projecting inward from opposite sides, leaving a narrow gap. What does it warn of?",
+      "explanation": "The bridge has less side clearance. Reduce speed as needed and allow room for oncoming traffic and the bridge sides."
+    },
+    "visual": null
+  },
+  {
+    "id": "on-112",
+    "decision": "Corrected",
+    "review_date": "2026-12-22",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "locator": "S · Warning signs / narrow bridge · W Wa-24 and Wa-28",
+    "key": "a",
+    "rationale": "The solid side shapes identify a narrow structure. Converging lines alone warn of roadway narrowing. A bump and an end to pavement say nothing about bridge clearance.",
+    "issue_and_reason": "General narrowing also fits the draft scenario. Require the specific bridge symbol and distinguish it from two converging lines.",
+    "changed_fields": [
+      "prompt",
+      "options",
+      "explanation"
+    ],
+    "original": {
+      "prompt": "You are towing a wide trailer and need to plan for less sideways room over a river. Which warning fits?",
+      "options": {
+        "a": "A yellow diamond depicting a narrow bridge",
+        "b": "A yellow warning with both road edges converging",
+        "c": "A yellow diamond with a raised hump",
+        "d": "A pavement-ends warning"
+      },
+      "explanation": "A narrow bridge can leave little side clearance between vehicles and railings."
+    },
+    "revised": {
+      "prompt": "You are towing a wide trailer. Which yellow warning symbol specifically identifies a narrow structure such as a bridge?",
+      "options": {
+        "a": "Two solid side shapes pinching the space between them",
+        "b": "Two thin road-edge lines that gradually move closer together",
+        "c": "A single raised bump",
+        "d": "A paved strip breaking into scattered dots"
+      },
+      "explanation": "The narrow-structure symbol shows the sides closing in on the vehicle’s path. The two plain lines warn of a narrower road without identifying a structure."
+    },
+    "visual": null
+  },
+  {
+    "id": "on-113",
+    "decision": "Corrected",
+    "review_date": "2026-12-22",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "locator": "S · Warning signs / pavement narrows · W Wa-28 p. 62",
+    "key": "a",
+    "rationale": "Converging lines mean a narrower roadway. Solid side shapes suggest a structure, a broken surface indicates a pavement change and a hump indicates a bump.",
+    "issue_and_reason": "Make the graphic distinction from the narrow-structure warning explicit.",
+    "changed_fields": [
+      "prompt"
+    ],
+    "original": {
+      "prompt": "You see a yellow warning with both road edges converging. Which message does it convey?"
+    },
+    "revised": {
+      "prompt": "A yellow diamond shows two thin road-edge lines bending inward and continuing closer together. What should you expect?"
+    },
+    "visual": null
+  },
+  {
+    "id": "on-114",
+    "decision": "Approved",
+    "review_date": "2026-12-22",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "locator": "S · Warning signs / pavement narrows · W Wa-28",
+    "key": "a",
+    "rationale": "Only the narrowing warning describes less paved width without a bridge. Ending pavement concerns surface, and a hump warns of an elevation change.",
+    "issue_and_reason": null,
+    "changed_fields": [],
+    "original": {},
+    "revised": {},
+    "visual": null
+  },
+  {
+    "id": "on-115",
+    "decision": "Corrected",
+    "review_date": "2026-12-22",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "locator": "S · Warning signs / paved surface ends · W Wa-25 p. 70",
+    "key": "c",
+    "rationale": "The solid surface changes to an unpaved one. The other choices involve a bump, a reduction in width or a structure.",
+    "issue_and_reason": "The prompt gave the name of the sign. Test the solid-to-dotted surface symbol.",
+    "changed_fields": [
+      "prompt",
+      "explanation"
+    ],
+    "original": {
+      "prompt": "How should a driver interpret a pavement-ends warning?",
+      "explanation": "The surface may offer different grip once the pavement ends."
+    },
+    "revised": {
+      "prompt": "A yellow diamond shows a solid black road strip at the bottom that breaks into scattered dots at the top. What change does it announce?",
+      "explanation": "The paved surface ends ahead. Be prepared for a different surface and less grip."
+    },
+    "visual": null
+  },
+  {
+    "id": "on-116",
+    "decision": "Approved",
+    "review_date": "2026-12-22",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "locator": "S · Warning signs / paved surface ends · W Wa-25",
+    "key": "a",
+    "rationale": "A surface change from asphalt to gravel matches pavement ending. Width restrictions and an isolated bump do not predict this transition.",
+    "issue_and_reason": null,
+    "changed_fields": [],
+    "original": {},
+    "revised": {},
+    "visual": null
+  },
+  {
+    "id": "on-117",
+    "decision": "Approved",
+    "review_date": "2026-12-22",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "locator": "S · Warning signs / bump or uneven surface · W Wa-22",
+    "key": "c",
+    "rationale": "A hump signals a vertical change. Neither general narrowing, a narrow bridge nor the end of a paved surface is its message.",
+    "issue_and_reason": null,
+    "changed_fields": [],
+    "original": {},
+    "revised": {},
+    "visual": null
+  },
+  {
+    "id": "on-118",
+    "decision": "Corrected",
+    "review_date": "2026-12-22",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "locator": "S · Warning signs / bump · W Wa-22",
+    "key": "a",
+    "rationale": "Only slowing before the bump follows the warning. Extra speed, hard late braking and moving into the opposite lane create avoidable risk.",
+    "issue_and_reason": "The original relied on indirect vocabulary about suspension and allowed several rough-surface interpretations. Test the response to the symbol.",
+    "changed_fields": [
+      "prompt",
+      "options",
+      "explanation"
+    ],
+    "original": {
+      "prompt": "Which symbol suggests reducing speed to avoid a sudden vertical jolt to the suspension?",
+      "options": {
+        "a": "A yellow diamond with a raised hump",
+        "b": "A pavement-ends warning",
+        "c": "A yellow diamond depicting a narrow bridge",
+        "d": "A yellow warning with both road edges converging"
+      },
+      "explanation": "A hump represents an abrupt change in surface level. Slow down before reaching it."
+    },
+    "revised": {
+      "prompt": "You see a yellow diamond with a single black hump. What should you do as you approach it?",
+      "options": {
+        "a": "Slow before the bump and keep control",
+        "b": "Accelerate to get across it faster",
+        "c": "Wait until the wheels reach it to brake hard",
+        "d": "Cross the centre line to avoid it"
+      },
+      "explanation": "A bump can upset the vehicle. Adjust your speed before you reach the uneven surface."
+    },
+    "visual": null
+  },
+  {
+    "id": "on-119",
+    "decision": "Approved",
+    "review_date": "2026-12-22",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "locator": "S · Warning signs / slight curve · W Wa-3",
+    "key": "c",
+    "rationale": "One gently curved arrow identifies a gradual bend. A sharp corner, series of curves or repeated alignment boards have different shapes.",
+    "issue_and_reason": null,
+    "changed_fields": [],
+    "original": {},
+    "revised": {},
+    "visual": null
+  },
+  {
+    "id": "on-120",
+    "decision": "Corrected",
+    "review_date": "2026-12-22",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "locator": "S · Warning signs / slight curve · W Wa-3 · C curve",
+    "key": "b",
+    "rationale": "A gradual reduction before entry allows a steady speed in the curve. Waiting, accelerating or relying on an unrelated speed limit can leave too little room.",
+    "issue_and_reason": "The word smooth simply echoed the keyed choice. Apply the warning to a bend with limited visibility.",
+    "changed_fields": [
+      "prompt",
+      "options",
+      "explanation"
+    ],
+    "original": {
+      "prompt": "Which sign depicts a smooth change of direction without a second bend or abrupt corner?",
+      "options": {
+        "a": "A single sharply bent arrow on yellow",
+        "b": "A single gently curving arrow on yellow",
+        "c": "A winding arrow bending repeatedly",
+        "d": "A row of black chevrons on yellow boards"
+      },
+      "explanation": "A smooth curve warns of a bend in the existing road."
+    },
+    "revised": {
+      "prompt": "A gently curving arrow warns of a bend. You cannot see all the way around it. How should you manage your speed?",
+      "options": {
+        "a": "Wait until halfway around to slow sharply",
+        "b": "Slow before entering and hold a safe, steady speed",
+        "c": "Accelerate into the bend to shorten the time in it",
+        "d": "Maintain the posted maximum regardless of visibility"
+      },
+      "explanation": "The bend may tighten or conceal a hazard. Choose a safe speed before entering so you can steer smoothly."
+    },
+    "visual": null
+  },
+  {
+    "id": "on-121",
+    "decision": "Approved",
+    "review_date": "2026-12-22",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "locator": "S · Warning signs / sharp turn · W Wa-1",
+    "key": "c",
+    "rationale": "The abrupt single bend shows a sharp change in direction. It is distinct from alignment boards, a winding series or a gentle curve.",
+    "issue_and_reason": null,
+    "changed_fields": [],
+    "original": {},
+    "revised": {},
+    "visual": null
+  },
+  {
+    "id": "on-122",
+    "decision": "Corrected",
+    "review_date": "2026-12-22",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "locator": "S · Warning signs / sharp turn · W Wa-1",
+    "key": "b",
+    "rationale": "The sharp left arrow matches the diagram. A right turn reverses direction, a gentle curve understates the bend and a winding arrow adds bends.",
+    "issue_and_reason": "Use the direction and tightness shown in the scene. The original text alone identified the answer.",
+    "changed_fields": [
+      "prompt",
+      "options",
+      "explanation"
+    ],
+    "original": {
+      "prompt": "Which single arrow warns of one tight turn rather than a gentle bend or a winding road?",
+      "options": {
+        "a": "A row of black chevrons on yellow boards",
+        "b": "A single sharply bent arrow on yellow",
+        "c": "A single gently curving arrow on yellow",
+        "d": "A winding arrow bending repeatedly"
+      },
+      "explanation": "The abrupt bend in the arrow indicates a sharp change of course."
+    },
+    "revised": {
+      "prompt": "From the position of your car in the diagram, which warning arrow best matches the road ahead?",
+      "options": {
+        "a": "An arrow turning sharply right",
+        "b": "An arrow turning sharply left",
+        "c": "An arrow curving gently left",
+        "d": "An arrow winding first left and then right"
+      },
+      "explanation": "The road bends sharply left as you approach from below. The warning arrow should match both its direction and its sharpness."
+    },
+    "visual": "qa-curve • The green car approaches a single sharp left from below. The alt text supplies equivalent geometry without selecting an option."
+  },
+  {
+    "id": "on-123",
+    "decision": "Approved",
+    "review_date": "2026-12-22",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "locator": "S · Warning signs / winding road · W Wa-6",
+    "key": "d",
+    "rationale": "A repeated back-and-forth arrow indicates multiple bends. It is neither a single corner, a single gradual bend nor a row of separate chevrons.",
+    "issue_and_reason": null,
+    "changed_fields": [],
+    "original": {},
+    "revised": {},
+    "visual": null
+  },
+  {
+    "id": "on-124",
+    "decision": "Approved",
+    "review_date": "2026-12-22",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "locator": "S · Warning signs / winding road · W Wa-6",
+    "key": "a",
+    "rationale": "The winding symbol promises successive direction changes. A single gentle or sharp arrow describes one curve and chevrons can trace just one bend.",
+    "issue_and_reason": null,
+    "changed_fields": [],
+    "original": {},
+    "revised": {},
+    "visual": null
+  },
+  {
+    "id": "on-125",
+    "decision": "Corrected",
+    "review_date": "2026-12-22",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "locator": "S · Warning signs / chevrons · W Wa-9",
+    "key": "a",
+    "rationale": "The row guides drivers along a bend. It does not mean a separate bend per board, a lane merge or a compulsory turn at a junction.",
+    "issue_and_reason": "Expect a sharp turn was also defensible. Ask what the sequence communicates and remove the overlapping choice.",
+    "changed_fields": [
+      "prompt",
+      "options",
+      "explanation"
+    ],
+    "original": {
+      "prompt": "What does a row of black chevrons on yellow boards mean on an Ontario road?",
+      "options": {
+        "a": "Use the boards to trace a sharp curve",
+        "b": "Several curves follow one another",
+        "c": "Expect a sharp turn in the indicated direction",
+        "d": "A gradual bend is ahead"
+      },
+      "explanation": "Chevron boards are placed in a series so you can follow the changing direction."
+    },
+    "revised": {
+      "prompt": "What does a series of black chevrons on yellow boards along the outside of a curve show?",
+      "options": {
+        "a": "The path to follow around the curve",
+        "b": "A separate bend for each board",
+        "c": "A lane ending at the first board",
+        "d": "A compulsory turn at the next intersection"
+      },
+      "explanation": "Each chevron points along the bend. Together they help you follow its changing direction."
+    },
+    "visual": null
+  },
+  {
+    "id": "on-126",
+    "decision": "Approved",
+    "review_date": "2026-12-22",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "locator": "S · Warning signs / chevron alignment · W Wa-9 placement",
+    "key": "b",
+    "rationale": "Repeated chevrons trace the outside of a curve. Each other option is a single advance sign, even when it depicts several bends.",
+    "issue_and_reason": null,
+    "changed_fields": [],
+    "original": {},
+    "revised": {},
+    "visual": null
+  },
+  {
+    "id": "on-127",
+    "decision": "Approved",
+    "review_date": "2026-12-22",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "locator": "S · Warning signs / stop ahead · W Wb-1",
+    "key": "d",
+    "rationale": "The octagon warns of an upcoming stop. Roundabout arrows, a side branch or a signal head would convey the other events.",
+    "issue_and_reason": null,
+    "changed_fields": [],
+    "original": {},
+    "revised": {},
+    "visual": null
+  },
+  {
+    "id": "on-128",
+    "decision": "Corrected",
+    "review_date": "2026-12-22",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "locator": "S · Warning signs / stop ahead · W Wb-1 · S stop · H 136",
+    "key": "c",
+    "rationale": "The warning and stop have different locations. Stopping at the diamond alone, rolling through or waiting for traffic to appear misses the actual duty.",
+    "issue_and_reason": "The draft repeated recognition. Test where the driver must stop when two signs appear in sequence.",
+    "changed_fields": [
+      "prompt",
+      "options",
+      "explanation"
+    ],
+    "original": {
+      "prompt": "You cannot see the mandatory stop beyond a crest yet. Which warning gives early notice of it?",
+      "options": {
+        "a": "A yellow diamond showing red, amber and green lamps",
+        "b": "Three curved arrows circulating counter-clockwise in a yellow diamond",
+        "c": "A yellow diamond showing a red octagon",
+        "d": "A yellow diamond with a side line joining the main vertical line"
+      },
+      "explanation": "The octagon inside a diamond announces a stop farther ahead. The actual stop is made at the control."
+    },
+    "revised": {
+      "prompt": "A yellow diamond with a red octagon appears before a crest. Beyond it is a stop sign with a marked stop line. If the road is clear, what should you do?",
+      "options": {
+        "a": "Stop only beside the yellow diamond",
+        "b": "Slow at both signs and roll through",
+        "c": "Slow at the warning and stop fully at the marked line",
+        "d": "Stop at the line only if another vehicle appears"
+      },
+      "explanation": "The diamond gives advance warning. The red stop sign requires a full stop at the line even when no one else is present."
+    },
+    "visual": null
+  },
+  {
+    "id": "on-129",
+    "decision": "Corrected",
+    "review_date": "2026-12-22",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "locator": "S · Warning signs / traffic lights ahead · W Wb-2",
+    "key": "d",
+    "rationale": "The three lamps warn of traffic signals. A side road, stop sign or roundabout needs a different symbol.",
+    "issue_and_reason": "Signals can control more than an intersection. Identify the control without inferring a junction.",
+    "changed_fields": [
+      "options",
+      "explanation"
+    ],
+    "original": {
+      "options": {
+        "a": "Expect a side road joining ahead",
+        "b": "Prepare to stop at an upcoming stop sign",
+        "c": "Slow for a roundabout",
+        "d": "Expect a signal-controlled junction"
+      },
+      "explanation": "A picture of a traffic signal warns that the upcoming junction uses lights."
+    },
+    "revised": {
+      "options": {
+        "a": "Expect a side road joining ahead",
+        "b": "Prepare to stop at an upcoming stop sign",
+        "c": "Slow for a roundabout",
+        "d": "Expect traffic lights ahead"
+      },
+      "explanation": "Slow down and look for traffic signals and vehicles that may already be stopped ahead."
+    },
+    "visual": null
+  },
+  {
+    "id": "on-130",
+    "decision": "Corrected",
+    "review_date": "2026-12-22",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "locator": "S · Warning signs / traffic lights ahead · W Wb-2",
+    "key": "b",
+    "rationale": "The three-lamp warning predicts the hidden signals. Roundabout, side road and stop-ahead warnings do not indicate a signal head.",
+    "issue_and_reason": "Make the explanation specific to limited sight distance.",
+    "changed_fields": [
+      "explanation"
+    ],
+    "original": {
+      "explanation": "A picture of a traffic signal warns that the upcoming junction uses lights."
+    },
+    "revised": {
+      "explanation": "The signal warning lets you slow before the bend and watch for vehicles waiting beyond it. Follow the actual light when you reach it."
+    },
+    "visual": null
+  },
+  {
+    "id": "on-131",
+    "decision": "Approved",
+    "review_date": "2026-12-22",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "locator": "S · Warning signs / roundabout ahead · T roundabouts",
+    "key": "a",
+    "rationale": "Circulating arrows indicate counter-clockwise flow. The other signs depict a side branch, stop control or traffic signals.",
+    "issue_and_reason": null,
+    "changed_fields": [],
+    "original": {},
+    "revised": {},
+    "visual": null
+  },
+  {
+    "id": "on-132",
+    "decision": "Corrected",
+    "review_date": "2026-12-22",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "locator": "S · Warning signs / roundabout ahead · T roundabouts",
+    "key": "d",
+    "rationale": "Circulating traffic approaches from the left. A stop symbol, side branch or signal warning would not identify circulation.",
+    "issue_and_reason": "Explain the entry decision that the original feedback omitted.",
+    "changed_fields": [
+      "explanation"
+    ],
+    "original": {
+      "explanation": "The circular arrows show how vehicles travel around a roundabout in Ontario."
+    },
+    "revised": {
+      "explanation": "Slow down before entering. Check for pedestrians and yield to traffic already circulating from your left. Enter only when there is a safe gap."
+    },
+    "visual": null
+  },
+  {
+    "id": "on-133",
+    "decision": "Approved",
+    "review_date": "2026-12-22",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "locator": "S · Warning signs / side road · W intersection warning signs §3",
+    "key": "d",
+    "rationale": "The branch shows another road meeting this one. It gives no information about lights, a roundabout or a mandatory stop.",
+    "issue_and_reason": null,
+    "changed_fields": [],
+    "original": {},
+    "revised": {},
+    "visual": null
+  },
+  {
+    "id": "on-134",
+    "decision": "Corrected",
+    "review_date": "2026-12-22",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "locator": "S · Warning signs / side road · W intersection warning signs §3",
+    "key": "c",
+    "rationale": "The right-hand branch matches the side road. A left branch reverses it, a full crossroad adds a leg and a merge arrow shows converging travel.",
+    "issue_and_reason": "Use the side shown by the diagram. Replace unrelated choices with comparable junction layouts.",
+    "changed_fields": [
+      "prompt",
+      "options",
+      "explanation"
+    ],
+    "original": {
+      "prompt": "You are watching for traffic entering from a single side street. Which diagram predicts that junction?",
+      "options": {
+        "a": "A yellow diamond showing a red octagon",
+        "b": "Three curved arrows circulating counter-clockwise in a yellow diamond",
+        "c": "A yellow diamond with a side line joining the main vertical line",
+        "d": "A yellow diamond showing red, amber and green lamps"
+      },
+      "explanation": "The branch shows where another road meets the road you are following."
+    },
+    "revised": {
+      "prompt": "You are approaching from the bottom of the diagram. Which yellow warning symbol matches this junction?",
+      "options": {
+        "a": "A vertical line with a short branch to the left",
+        "b": "Two lines crossing to form a plus sign",
+        "c": "A vertical line with a short branch to the right",
+        "d": "A forward arrow with a diagonal path merging into it"
+      },
+      "explanation": "A single road joins from your right. Look for entering traffic. The layout alone does not tell you who must stop."
+    },
+    "visual": "qa-side • One right-side road joins at a right angle. No stop or yield control is inferred."
   }
 ]

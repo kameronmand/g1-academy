@@ -576,3 +576,201 @@ The person remains on the roadway. Clearing your path, reaching the centre and m
 
 **Artwork** — qa-pedestrian • Paired bars and X markings match Type A in principle. Spacing compressed, roadside sign faces and lights not depicted. Use only as a schematic.
 
+## on-111@1 · Corrected · Level 1
+
+S · Warning signs / narrow bridge · W Wa-24 p. 56
+
+**B — The bridge deck ahead has reduced width**  
+The inward projections indicate reduced side clearance. Height, a lifting span and a dead end are different hazards.
+
+**Edit** — The phrase narrow bridge supplied the answer. Describe the actual symbol.
+
+## on-112@1 · Corrected · Level 2
+
+S · Warning signs / narrow bridge · W Wa-24 and Wa-28
+
+**A — Two solid side shapes pinching the space between them**  
+The solid side shapes identify a narrow structure. Converging lines alone warn of roadway narrowing. A bump and an end to pavement say nothing about bridge clearance.
+
+**Edit** — General narrowing also fits the draft scenario. Require the specific bridge symbol and distinguish it from two converging lines.
+
+## on-113@1 · Corrected · Level 1
+
+S · Warning signs / pavement narrows · W Wa-28 p. 62
+
+**A — The paved roadway becomes narrower**  
+Converging lines mean a narrower roadway. Solid side shapes suggest a structure, a broken surface indicates a pavement change and a hump indicates a bump.
+
+**Edit** — Make the graphic distinction from the narrow-structure warning explicit.
+
+## on-114@1 · Approved · Level 2
+
+S · Warning signs / pavement narrows · W Wa-28
+
+**A — A yellow warning with both road edges converging**  
+Only the narrowing warning describes less paved width without a bridge. Ending pavement concerns surface, and a hump warns of an elevation change.
+
+## on-115@1 · Corrected · Level 1
+
+S · Warning signs / paved surface ends · W Wa-25 p. 70
+
+**C — The hard-surfaced road is about to give way to an unpaved surface**  
+The solid surface changes to an unpaved one. The other choices involve a bump, a reduction in width or a structure.
+
+**Edit** — The prompt gave the name of the sign. Test the solid-to-dotted surface symbol.
+
+## on-116@1 · Approved · Level 2
+
+S · Warning signs / paved surface ends · W Wa-25
+
+**A — A pavement-ends warning**  
+A surface change from asphalt to gravel matches pavement ending. Width restrictions and an isolated bump do not predict this transition.
+
+## on-117@1 · Approved · Level 1
+
+S · Warning signs / bump or uneven surface · W Wa-22
+
+**C — Expect a bump or uneven surface**  
+A hump signals a vertical change. Neither general narrowing, a narrow bridge nor the end of a paved surface is its message.
+
+## on-118@1 · Corrected · Level 2
+
+S · Warning signs / bump · W Wa-22
+
+**A — Slow before the bump and keep control**  
+Only slowing before the bump follows the warning. Extra speed, hard late braking and moving into the opposite lane create avoidable risk.
+
+**Edit** — The original relied on indirect vocabulary about suspension and allowed several rough-surface interpretations. Test the response to the symbol.
+
+## on-119@1 · Approved · Level 1
+
+S · Warning signs / slight curve · W Wa-3
+
+**C — A gradual bend is ahead**  
+One gently curved arrow identifies a gradual bend. A sharp corner, series of curves or repeated alignment boards have different shapes.
+
+## on-120@1 · Corrected · Level 2
+
+S · Warning signs / slight curve · W Wa-3 · C curve
+
+**B — Slow before entering and hold a safe, steady speed**  
+A gradual reduction before entry allows a steady speed in the curve. Waiting, accelerating or relying on an unrelated speed limit can leave too little room.
+
+**Edit** — The word smooth simply echoed the keyed choice. Apply the warning to a bend with limited visibility.
+
+## on-121@1 · Approved · Level 1
+
+S · Warning signs / sharp turn · W Wa-1
+
+**C — Expect a sharp turn in the indicated direction**  
+The abrupt single bend shows a sharp change in direction. It is distinct from alignment boards, a winding series or a gentle curve.
+
+## on-122@1 · Corrected · Level 2
+
+S · Warning signs / sharp turn · W Wa-1
+
+**B — An arrow turning sharply left**  
+The sharp left arrow matches the diagram. A right turn reverses direction, a gentle curve understates the bend and a winding arrow adds bends.
+
+**Edit** — Use the direction and tightness shown in the scene. The original text alone identified the answer.
+
+**Artwork** — qa-curve • The green car approaches a single sharp left from below. The alt text supplies equivalent geometry without selecting an option.
+
+## on-123@1 · Approved · Level 1
+
+S · Warning signs / winding road · W Wa-6
+
+**D — Several curves follow one another**  
+A repeated back-and-forth arrow indicates multiple bends. It is neither a single corner, a single gradual bend nor a row of separate chevrons.
+
+## on-124@1 · Approved · Level 2
+
+S · Warning signs / winding road · W Wa-6
+
+**A — A winding arrow bending repeatedly**  
+The winding symbol promises successive direction changes. A single gentle or sharp arrow describes one curve and chevrons can trace just one bend.
+
+## on-125@1 · Corrected · Level 1
+
+S · Warning signs / chevrons · W Wa-9
+
+**A — The path to follow around the curve**  
+The row guides drivers along a bend. It does not mean a separate bend per board, a lane merge or a compulsory turn at a junction.
+
+**Edit** — Expect a sharp turn was also defensible. Ask what the sequence communicates and remove the overlapping choice.
+
+## on-126@1 · Approved · Level 2
+
+S · Warning signs / chevron alignment · W Wa-9 placement
+
+**B — A row of black chevrons on yellow boards**  
+Repeated chevrons trace the outside of a curve. Each other option is a single advance sign, even when it depicts several bends.
+
+## on-127@1 · Approved · Level 1
+
+S · Warning signs / stop ahead · W Wb-1
+
+**D — Prepare to stop at an upcoming stop sign**  
+The octagon warns of an upcoming stop. Roundabout arrows, a side branch or a signal head would convey the other events.
+
+## on-128@1 · Corrected · Level 2
+
+S · Warning signs / stop ahead · W Wb-1 · S stop · H 136
+
+**C — Slow at the warning and stop fully at the marked line**  
+The warning and stop have different locations. Stopping at the diamond alone, rolling through or waiting for traffic to appear misses the actual duty.
+
+**Edit** — The draft repeated recognition. Test where the driver must stop when two signs appear in sequence.
+
+## on-129@1 · Corrected · Level 1
+
+S · Warning signs / traffic lights ahead · W Wb-2
+
+**D — Expect traffic lights ahead**  
+The three lamps warn of traffic signals. A side road, stop sign or roundabout needs a different symbol.
+
+**Edit** — Signals can control more than an intersection. Identify the control without inferring a junction.
+
+## on-130@1 · Corrected · Level 2
+
+S · Warning signs / traffic lights ahead · W Wb-2
+
+**B — A yellow diamond showing red, amber and green lamps**  
+The three-lamp warning predicts the hidden signals. Roundabout, side road and stop-ahead warnings do not indicate a signal head.
+
+**Edit** — Make the explanation specific to limited sight distance.
+
+## on-131@1 · Approved · Level 1
+
+S · Warning signs / roundabout ahead · T roundabouts
+
+**A — Slow for a roundabout**  
+Circulating arrows indicate counter-clockwise flow. The other signs depict a side branch, stop control or traffic signals.
+
+## on-132@1 · Corrected · Level 2
+
+S · Warning signs / roundabout ahead · T roundabouts
+
+**D — Three curved arrows circulating counter-clockwise in a yellow diamond**  
+Circulating traffic approaches from the left. A stop symbol, side branch or signal warning would not identify circulation.
+
+**Edit** — Explain the entry decision that the original feedback omitted.
+
+## on-133@1 · Approved · Level 1
+
+S · Warning signs / side road · W intersection warning signs §3
+
+**D — Expect a side road joining ahead**  
+The branch shows another road meeting this one. It gives no information about lights, a roundabout or a mandatory stop.
+
+## on-134@1 · Corrected · Level 2
+
+S · Warning signs / side road · W intersection warning signs §3
+
+**C — A vertical line with a short branch to the right**  
+The right-hand branch matches the side road. A left branch reverses it, a full crossroad adds a leg and a merge arrow shows converging travel.
+
+**Edit** — Use the side shown by the diagram. Replace unrelated choices with comparable junction layouts.
+
+**Artwork** — qa-side • One right-side road joins at a right angle. No stop or yield control is inferred.
+

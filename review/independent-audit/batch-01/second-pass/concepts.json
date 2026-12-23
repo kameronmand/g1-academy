@@ -190,5 +190,77 @@
     "subcategory": "Special zones",
     "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
     "reference": "Regulatory signs"
+  },
+  "sign-a-yellow-diamond-depicting-a-narrow-bridge": {
+    "category": "Road signs",
+    "subcategory": "Road width and surface",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Warning signs"
+  },
+  "sign-a-yellow-warning-with-both-road-edges-converging": {
+    "category": "Road signs",
+    "subcategory": "Road width and surface",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Warning signs"
+  },
+  "sign-a-pavement-ends-warning": {
+    "category": "Road signs",
+    "subcategory": "Road width and surface",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Warning signs"
+  },
+  "sign-a-yellow-diamond-with-a-raised-hump": {
+    "category": "Road signs",
+    "subcategory": "Road width and surface",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Warning signs"
+  },
+  "sign-a-single-gently-curving-arrow-on-yellow": {
+    "category": "Road signs",
+    "subcategory": "Curves and turns",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Warning signs"
+  },
+  "sign-a-single-sharply-bent-arrow-on-yellow": {
+    "category": "Road signs",
+    "subcategory": "Curves and turns",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Warning signs"
+  },
+  "sign-a-winding-arrow-bending-repeatedly": {
+    "category": "Road signs",
+    "subcategory": "Curves and turns",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Warning signs"
+  },
+  "sign-a-row-of-black-chevrons-on-yellow-boards": {
+    "category": "Road signs",
+    "subcategory": "Curves and turns",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Warning signs"
+  },
+  "sign-a-yellow-diamond-showing-a-red-octagon": {
+    "category": "Road signs",
+    "subcategory": "Traffic controls ahead",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Warning signs"
+  },
+  "sign-a-yellow-diamond-showing-red-amber-and-green-lamps": {
+    "category": "Road signs",
+    "subcategory": "Traffic controls ahead",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Warning signs"
+  },
+  "sign-three-curved-arrows-circulating-counter-clockwise-in-a": {
+    "category": "Road signs",
+    "subcategory": "Traffic controls ahead",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Warning signs"
+  },
+  "sign-a-yellow-diamond-with-a-side-line-joining-the-main-ver": {
+    "category": "Road signs",
+    "subcategory": "Traffic controls ahead",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Warning signs"
   }
 }

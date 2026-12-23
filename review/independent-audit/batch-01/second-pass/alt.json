@@ -3,5 +3,7 @@
   "rail-crossbuck": "Two long white bars edged in red form a diagonal X.",
   "qa-rail-crossing": "A railway track crosses both lanes ahead of your car.",
   "qa-oneway": "A blue car on the cross street at the top of a T-junction is beside an arrow pointing left.",
-  "qa-pedestrian": "White stripes span the road between two X markings. A dark post stands on the right."
+  "qa-pedestrian": "White stripes span the road between two X markings. A dark post stands on the right.",
+  "qa-curve": "The road ahead bends tightly to your left.",
+  "qa-side": "A single side road joins your road from the right."
 }

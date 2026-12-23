@@ -7,14 +7,14 @@
   "reviewer": "ChatGPT • independent educational review (AI)",
   "time_zone": "America/Toronto",
   "resume": "Read ../../REVIEW_PROGRESS.json for other batches. Resume this pass only if incomplete.",
-  "reviewed": 64,
-  "next_id": "on-111",
+  "reviewed": 88,
+  "next_id": "on-135",
   "batches": [
     {
       "batch": 1,
       "first": "on-047",
       "last": "on-146",
-      "reviewed": 64
+      "reviewed": 88
     }
   ],
   "questions": [
@@ -789,266 +789,290 @@
     {
       "id": "on-111",
       "batch": 1,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "Corrected",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-22",
+      "outstanding_issues": [],
+      "locator": "S · Warning signs / narrow bridge · W Wa-24 p. 56",
+      "version": 1,
+      "editorial_revision": 2
     },
     {
       "id": "on-112",
       "batch": 1,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "Corrected",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-22",
+      "outstanding_issues": [],
+      "locator": "S · Warning signs / narrow bridge · W Wa-24 and Wa-28",
+      "version": 1,
+      "editorial_revision": 2
     },
     {
       "id": "on-113",
       "batch": 1,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "Corrected",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-22",
+      "outstanding_issues": [],
+      "locator": "S · Warning signs / pavement narrows · W Wa-28 p. 62",
+      "version": 1,
+      "editorial_revision": 2
     },
     {
       "id": "on-114",
       "batch": 1,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "Approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-22",
+      "outstanding_issues": [],
+      "locator": "S · Warning signs / pavement narrows · W Wa-28",
+      "version": 1,
+      "editorial_revision": 1
     },
     {
       "id": "on-115",
       "batch": 1,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "Corrected",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-22",
+      "outstanding_issues": [],
+      "locator": "S · Warning signs / paved surface ends · W Wa-25 p. 70",
+      "version": 1,
+      "editorial_revision": 2
     },
     {
       "id": "on-116",
       "batch": 1,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "Approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-22",
+      "outstanding_issues": [],
+      "locator": "S · Warning signs / paved surface ends · W Wa-25",
+      "version": 1,
+      "editorial_revision": 1
     },
     {
       "id": "on-117",
       "batch": 1,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "Approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-22",
+      "outstanding_issues": [],
+      "locator": "S · Warning signs / bump or uneven surface · W Wa-22",
+      "version": 1,
+      "editorial_revision": 1
     },
     {
       "id": "on-118",
       "batch": 1,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "Corrected",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-22",
+      "outstanding_issues": [],
+      "locator": "S · Warning signs / bump · W Wa-22",
+      "version": 1,
+      "editorial_revision": 2
     },
     {
       "id": "on-119",
       "batch": 1,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "Approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-22",
+      "outstanding_issues": [],
+      "locator": "S · Warning signs / slight curve · W Wa-3",
+      "version": 1,
+      "editorial_revision": 1
     },
     {
       "id": "on-120",
       "batch": 1,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "Corrected",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-22",
+      "outstanding_issues": [],
+      "locator": "S · Warning signs / slight curve · W Wa-3 · C curve",
+      "version": 1,
+      "editorial_revision": 2
     },
     {
       "id": "on-121",
       "batch": 1,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "Approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-22",
+      "outstanding_issues": [],
+      "locator": "S · Warning signs / sharp turn · W Wa-1",
+      "version": 1,
+      "editorial_revision": 1
     },
     {
       "id": "on-122",
       "batch": 1,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "Corrected",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-22",
+      "outstanding_issues": [],
+      "locator": "S · Warning signs / sharp turn · W Wa-1",
+      "version": 1,
+      "editorial_revision": 2
     },
     {
       "id": "on-123",
       "batch": 1,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "Approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-22",
+      "outstanding_issues": [],
+      "locator": "S · Warning signs / winding road · W Wa-6",
+      "version": 1,
+      "editorial_revision": 1
     },
     {
       "id": "on-124",
       "batch": 1,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "Approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-22",
+      "outstanding_issues": [],
+      "locator": "S · Warning signs / winding road · W Wa-6",
+      "version": 1,
+      "editorial_revision": 1
     },
     {
       "id": "on-125",
       "batch": 1,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "Corrected",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-22",
+      "outstanding_issues": [],
+      "locator": "S · Warning signs / chevrons · W Wa-9",
+      "version": 1,
+      "editorial_revision": 2
     },
     {
       "id": "on-126",
       "batch": 1,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "Approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-22",
+      "outstanding_issues": [],
+      "locator": "S · Warning signs / chevron alignment · W Wa-9 placement",
+      "version": 1,
+      "editorial_revision": 1
     },
     {
       "id": "on-127",
       "batch": 1,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "Approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-22",
+      "outstanding_issues": [],
+      "locator": "S · Warning signs / stop ahead · W Wb-1",
+      "version": 1,
+      "editorial_revision": 1
     },
     {
       "id": "on-128",
       "batch": 1,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "Corrected",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-22",
+      "outstanding_issues": [],
+      "locator": "S · Warning signs / stop ahead · W Wb-1 · S stop · H 136",
+      "version": 1,
+      "editorial_revision": 2
     },
     {
       "id": "on-129",
       "batch": 1,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "Corrected",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-22",
+      "outstanding_issues": [],
+      "locator": "S · Warning signs / traffic lights ahead · W Wb-2",
+      "version": 1,
+      "editorial_revision": 2
     },
     {
       "id": "on-130",
       "batch": 1,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "Corrected",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-22",
+      "outstanding_issues": [],
+      "locator": "S · Warning signs / traffic lights ahead · W Wb-2",
+      "version": 1,
+      "editorial_revision": 2
     },
     {
       "id": "on-131",
       "batch": 1,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "Approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-22",
+      "outstanding_issues": [],
+      "locator": "S · Warning signs / roundabout ahead · T roundabouts",
+      "version": 1,
+      "editorial_revision": 1
     },
     {
       "id": "on-132",
       "batch": 1,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "Corrected",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-22",
+      "outstanding_issues": [],
+      "locator": "S · Warning signs / roundabout ahead · T roundabouts",
+      "version": 1,
+      "editorial_revision": 2
     },
     {
       "id": "on-133",
       "batch": 1,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "Approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-22",
+      "outstanding_issues": [],
+      "locator": "S · Warning signs / side road · W intersection warning signs §3",
+      "version": 1,
+      "editorial_revision": 1
     },
     {
       "id": "on-134",
       "batch": 1,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "Corrected",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-22",
+      "outstanding_issues": [],
+      "locator": "S · Warning signs / side road · W intersection warning signs §3",
+      "version": 1,
+      "editorial_revision": 2
     },
     {
       "id": "on-135",
@@ -1184,9 +1208,9 @@
     }
   ],
   "scope": "Independent second pass on on-047 through on-146 only",
-  "share_of_600_percent": 10.67,
+  "share_of_600_percent": 14.67,
   "decision_counts": {
-    "Corrected": 47,
-    "Approved": 17
+    "Corrected": 60,
+    "Approved": 28
   }
 }
