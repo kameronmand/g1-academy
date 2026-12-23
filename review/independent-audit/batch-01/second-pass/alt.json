@@ -5,5 +5,7 @@
   "qa-oneway": "A blue car on the cross street at the top of a T-junction is beside an arrow pointing left.",
   "qa-pedestrian": "White stripes span the road between two X markings. A dark post stands on the right.",
   "qa-curve": "The road ahead bends tightly to your left.",
-  "qa-side": "A single side road joins your road from the right."
+  "qa-side": "A single side road joins your road from the right.",
+  "qa-divided": "A median begins ahead between your car and an oncoming blue car.",
+  "qa-end-divider": "The median beside your car ends ahead and a yellow line continues between you and an oncoming car."
 }

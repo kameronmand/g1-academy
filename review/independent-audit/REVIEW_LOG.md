@@ -14,3 +14,9 @@ Read REVIEW_PROGRESS.json first. Resume at the first unreviewed ID. Work in fixe
 - Batch 6 · on-547 through on-646 · 0 reviewed ·
 
 Next on-247
+
+## Additional Batch 1 review · 22 December 2026, Toronto
+
+[Second pass and technical handoff](batch-01/second-pass/REVIEW_LOG.md) · [Per-ID decisions](batch-01/second-pass/REVIEW_PROGRESS.json) · [Validated candidate](batch-01/second-pass/questions.json) · [Illustrations](batch-01/second-pass/VISUALS.md)
+
+A concurrent review of the original on-047 to on-146 found 28 approved unchanged, 72 corrected, zero rejected and zero unresolved. This includes the 11 corrections identified in the first pass. All stored answer letters agree. Prefer the second-pass candidate for technical evaluation. It includes two new sign stems, checked source locators and application-compatible first versions. Preserve the earlier review for comparison. The additional pass contributes zero new IDs to the shared counts. Continue from the first unreviewed row in the shared tracker.

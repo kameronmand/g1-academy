@@ -107,12 +107,12 @@ The slash cancels the left movement. Straight, U-turn and right-on-red restricti
 
 ## on-056@1 · Corrected · Level 2
 
-S · Regulatory signs / no left turn · V Rb-79R
+S · Regulatory signs / no left turn · V Rb-79R for original distractor
 
 **D — Use another legal route**  
 The left turn is barred now. An empty street, signalling and stopping first do not suspend the timed restriction.
 
-**Edit** — Simple reverse lookup gave away the movement. Test a time-limited ban. The Ontario no-right-on-red symbol is above the red signal illustration. Correct the relative position.
+**Edit** — Simple reverse lookup gave away the movement. Test a time-limited ban and remove the inaccurate side-by-side red signal distractor.
 
 ## on-057@1 · Approved · Level 1
 
@@ -128,7 +128,7 @@ S · Regulatory signs / no straight through · V Rb-79R
 **C — A crossed-out arrow pointing straight ahead**  
 Only the straight arrow rules out continuing directly across. The other symbols constrain U-turns, right on red or left turns.
 
-**Edit** — The Ontario no-right-on-red symbol is above the red signal illustration. Correct the relative position.
+**Edit** — The Ontario sign shows the turn prohibition above the red signal illustration. Correct the relative position.
 
 ## on-059@1 · Approved · Level 1
 
@@ -144,7 +144,7 @@ S · Regulatory signs / no U-turn · V Rb-79R
 **D — A red slash through an arrow curving back on itself**  
 A single turn back along the same road is a U-turn. The other signs depict straight travel, a normal left or a conditional right.
 
-**Edit** — The Ontario no-right-on-red symbol is above the red signal illustration. Correct the relative position.
+**Edit** — The Ontario sign shows the turn prohibition above the red signal illustration. Correct the relative position.
 
 ## on-061@1 · Corrected · Level 1
 
@@ -153,16 +153,16 @@ S · Regulatory signs / no right on red · L red light · V Rb-79R
 **C — A right turn on red is prohibited**  
 The red signal qualifies the right turn. Through travel, left turns and U-turns use different signs.
 
-**Edit** — The Ontario no-right-on-red symbol is above the red signal illustration. Correct the relative position.
+**Edit** — The Ontario sign shows the turn prohibition above the red signal illustration. Correct the relative position.
 
 ## on-062@1 · Corrected · Level 2
 
 S · Regulatory signs / no right on red · L red light · V Rb-79R
 
 **C — Wait for a signal permitting the turn and check again before turning**  
-The symbol forbids turning on red even after stopping. Waiting briefly, yielding or using the signal alone cannot lift it.
+The symbol forbids turning on red even after stopping. Stopping again, yielding or using a turn signal alone cannot lift it.
 
-**Edit** — Looking only to the right is unsafe. Check the whole intersection and ask what to do. The Ontario no-right-on-red symbol is above the red signal illustration. Correct the relative position.
+**Edit** — Looking only to the right is unsafe. Check the whole intersection and ask what to do. The Ontario sign shows the turn prohibition above the red signal illustration. Correct the relative position.
 
 ## on-063@1 · Approved · Level 1
 
@@ -237,7 +237,7 @@ Entering shortly before turning minimizes conflict. The lane cannot be used for 
 S · Regulatory signs / no parking · H 1 definition of park
 
 **A — Stop briefly while actively loading or unloading people or goods**  
-Active transfer of goods or people is the exception. Parking, banning all voluntary stops and allowing only passengers describe different controls.
+Active transfer of goods or people is the exception. Idling is not an exception. An emergency-only rule and a passenger-only rule both exclude authorized loading.
 
 **Edit** — Specify active transfer and distinguish waiting from loading.
 
@@ -561,9 +561,9 @@ A re-entry signal is the trigger. Doors, hazard flashers or a bus merely sitting
 S · Regulatory signs / pedestrian crossover · H 140(1)
 
 **C — Stop before the crossover and wait until the pedestrian is off the roadway**  
-Waiting for the whole roadway is essential. Slowing alone, clearing one lane and waiting for a signal from the pedestrian fall short.
+Stop and wait. A clear lane, low speed or a wave cannot authorize passing the stopped vehicle while a pedestrian crosses.
 
-**Edit** — The original only said to prepare to stop. State the mandatory stop and full-road clearance rule. Difficulty adjusted to application of one rule.
+**Edit** — The original only said to prepare to stop. Apply the stop and no-overtaking duties and distinguish them from the next item about when to move again. Difficulty adjusted to application of one rule.
 
 ## on-110@1 · Corrected · Level 2
 
@@ -688,7 +688,7 @@ A repeated back-and-forth arrow indicates multiple bends. It is neither a single
 S · Warning signs / winding road · W Wa-6
 
 **A — A winding arrow bending repeatedly**  
-The winding symbol promises successive direction changes. A single gentle or sharp arrow describes one curve and chevrons can trace just one bend.
+The winding symbol indicates successive direction changes. A single gentle or sharp arrow describes one curve and chevrons can trace just one bend.
 
 ## on-125@1 · Corrected · Level 1
 
@@ -773,4 +773,116 @@ The right-hand branch matches the side road. A left branch reverses it, a full c
 **Edit** — Use the side shown by the diagram. Replace unrelated choices with comparable junction layouts.
 
 **Artwork** — qa-side • One right-side road joins at a right angle. No stop or yield control is inferred.
+
+## on-135@1 · Corrected · Level 1
+
+S · Warning signs / divided road begins · W Wa-34 p. 83
+
+**C — A divided highway**  
+A median appearing ahead separates opposing traffic. A merge has one flow direction, an ending median reverses the change and a one-way road lacks opposing flow.
+
+**Edit** — Two-way traffic also exists on divided highways. Specify the location of the median and remove the overlapping choice. Difficulty adjusted to direct recognition.
+
+## on-136@1 · Corrected · Level 2
+
+S · Warning signs / divided road begins · W Wa-34 and Wa-35
+
+**C — Opposing arrows with the median shape at the top**  
+The divider appears ahead of your car. The opposite layout ends a divided section, the merge joins same-direction traffic, and plain two-way arrows show no median.
+
+**Edit** — The draft restated the previous answer. Map the road scene to the actual location of the median symbol. Difficulty adjusted to application of one rule.
+
+**Artwork** — qa-divided • A line gives way to a median ahead of the green car, with the blue car on the other roadway.
+
+## on-137@1 · Corrected · Level 1
+
+S · Warning signs / divided road ends · W Wa-35 p. 83
+
+**B — The divided section ends**  
+The bottom median disappears in the direction of travel. The arrows remain opposite, ruling out a one-way road or same-direction merge. A starting median is at the top.
+
+**Edit** — Expect two-way traffic and the median ending were both defensible. Test the single change in separation. Difficulty adjusted to direct recognition.
+
+## on-138@1 · Corrected · Level 2
+
+S · Warning signs / divided road ends · W Wa-35
+
+**A — Stay to the right of the yellow line and watch for oncoming traffic**  
+Remaining right of the centre line accounts for oncoming traffic. Both lanes do not become yours, the blue car is not merging with you and the divider does not continue.
+
+**Edit** — Plain two-way arrows were a possible reading. Use the actual diagram to ask what the end of the median means for lane use. Difficulty adjusted to application of one rule.
+
+**Artwork** — qa-end-divider • The median beside the green car ends ahead. The opposing car stays to the left of the line.
+
+## on-139@1 · Corrected · Level 1
+
+S · Warning signs / oncoming traffic · W Wb-4 p. 100
+
+**A — Expect two-way traffic**  
+Opposite arrows with a broken line indicate two-way travel. Merge arrows join and the divided-road pair include a median.
+
+**Edit** — A generic reference to a divider could include a drawn centre line. Specify the actual broken line and the absence of a median symbol. Difficulty adjusted to direct recognition.
+
+## on-140@1 · Corrected · Level 2
+
+S · Warning signs / oncoming traffic · W Wb-4
+
+**C — Two arrows pointing opposite ways side by side on yellow**  
+The one-way section changes to two-way travel. Neither a starting nor ending median fits, and merging vehicles would travel the same way.
+
+**Edit** — This scenario has a single change of traffic pattern. Difficulty adjusted to application of one rule.
+
+## on-141@1 · Corrected · Level 1
+
+S · Warning signs / merge · W Wa-16
+
+**B — Prepare for two streams of traffic to merge**  
+The joining path feeds the same direction of travel. Divided-road transitions and ordinary two-way traffic involve opposing flows.
+
+**Edit** — A direct symbol question was rated as application. Difficulty adjusted to direct recognition.
+
+## on-142@1 · Corrected · Level 2
+
+S · Warning signs / merge · W Wa-16
+
+**C — Drivers on both roads should look for safe gaps and cooperate**  
+Sharing the task of finding gaps is consistent with the warning. The sign assigns neither stream automatic priority nor a mandatory stop.
+
+**Edit** — The original yielded the answer by matching joining with joining. Test the difference between cooperation and priority. Difficulty adjusted to application of one rule.
+
+## on-143@1 · Corrected · Level 1
+
+S · Warning signs / steep hill · W Wa-21
+
+**D — Prepare for a steep downhill grade**  
+The downhill truck shows a steep descent. Overhead clearance, an object marker and a movable bridge use different symbols.
+
+**Edit** — This is direct recognition. State the direction of the grade. Difficulty adjusted to direct recognition.
+
+## on-144@1 · Corrected · Level 2
+
+S · Warning signs / steep hill · B stopping, downhill technique · W Wa-21
+
+**D — Select an appropriate lower gear before descending**  
+A suitable lower gear helps control speed on the descent. Neutral removes engine braking, and waiting or accelerating increases the braking demand.
+
+**Edit** — The draft repeated the truck description. Test the timing of a gear change. Difficulty adjusted to application of one rule.
+
+## on-145@1 · Corrected · Level 1
+
+S · Warning signs / underpass · W Wa-26
+
+**B — Check the height of your vehicle and load**  
+Inward vertical arrows indicate available height. They do not specify bridge opening, a side for passing or gradient.
+
+**Edit** — Name the unit and arrow orientation in a direct recognition item. Difficulty adjusted to direct recognition.
+
+## on-146@1 · Corrected · Level 3
+
+S · Warning signs / underpass · W Wa-26, low clearance ahead
+
+**C — Use another route because the loaded height is 3.2 m**  
+The total is 3.2 m, above the posted 3.0 m. The vehicle alone, a slower speed and the visible size of the gap cannot establish clearance.
+
+**Edit** — The original tested one symbol despite level 3. Require a loaded-height calculation and a safe route choice.
 

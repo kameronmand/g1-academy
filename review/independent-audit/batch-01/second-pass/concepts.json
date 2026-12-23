@@ -262,5 +262,41 @@
     "subcategory": "Traffic controls ahead",
     "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
     "reference": "Warning signs"
+  },
+  "sign-opposing-arrows-separating-around-the-start-of-a-divid": {
+    "category": "Road signs",
+    "subcategory": "Changes in traffic flow",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Warning signs"
+  },
+  "sign-opposing-arrows-coming-together-beyond-the-end-of-a-di": {
+    "category": "Road signs",
+    "subcategory": "Changes in traffic flow",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Warning signs"
+  },
+  "sign-two-arrows-pointing-opposite-ways-side-by-side-on-yell": {
+    "category": "Road signs",
+    "subcategory": "Changes in traffic flow",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Warning signs"
+  },
+  "sign-two-same-direction-paths-joining-in-a-single-arrow": {
+    "category": "Road signs",
+    "subcategory": "Changes in traffic flow",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Warning signs"
+  },
+  "sign-a-truck-descending-a-steep-slope-in-a-diamond": {
+    "category": "Road signs",
+    "subcategory": "Roadside hazards",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Warning signs"
+  },
+  "sign-a-clearance-measurement-between-vertical-arrows": {
+    "category": "Road signs",
+    "subcategory": "Roadside hazards",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Warning signs"
   }
 }

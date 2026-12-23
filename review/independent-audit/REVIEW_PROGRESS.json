@@ -6256,5 +6256,22 @@
         "Independent review pending"
       ]
     }
+  ],
+  "supplementary_reviews": [
+    {
+      "batch": 1,
+      "path": "batch-01/second-pass",
+      "review_date": "2026-12-22",
+      "time_zone": "America/Toronto",
+      "reviewed": 100,
+      "counts": {
+        "approved": 28,
+        "corrected": 72,
+        "rejected": 0,
+        "unresolved": 0
+      },
+      "progress": "batch-01/second-pass/REVIEW_PROGRESS.json",
+      "note": "Independent cross-check against the original draft. Overlaps all 100 Batch 1 IDs. Compare before integration. Do not add to unique counts or concatenate candidates."
+    }
   ]
 }
