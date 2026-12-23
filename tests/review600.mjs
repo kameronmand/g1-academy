@@ -6,7 +6,7 @@ import { pathToFileURL } from 'node:url'
 import { randomUUID } from 'node:crypto'
 import { build, preview } from 'vite'
 import { chromium, devices } from 'playwright'
-import { readBank, combine, audit } from '../scripts/bank.mjs'
+import { readBank, combine, audit, readJSON } from '../scripts/bank.mjs'
 import { database } from './db.mjs'
 
 const dir = process.argv[2]
@@ -86,6 +86,17 @@ try {
     fs.cpSync(f, path.join(root, f), { recursive: true })
   save('content/questions.json', questions)
   save('content/alt.json', alt)
+  const groupFile = path.join(dir, 'study-groups.json')
+  const aliases =
+    synthetic || !fs.existsSync(groupFile) ? {} : readJSON(groupFile)
+  for (const [id, target] of Object.entries(aliases)) {
+    assert(
+      Object.hasOwn(input.concepts, id) && Object.hasOwn(base.concepts, target),
+    )
+    assert.equal(input.concepts[id].category, base.concepts[target].category)
+    assert(!Object.hasOwn(aliases, target))
+  }
+  save('src/study-groups.json', aliases)
   for (const name of Object.keys(alt)) {
     if (!Object.hasOwn(base.alt, name))
       fs.copyFileSync(
@@ -111,11 +122,11 @@ try {
     "insert into academy.members(id,alias) values($1,'Review fixture')",
     [uid],
   )
-  const send = (p) =>
+  const send = (p, caller = uid) =>
     db.transaction(async (tx) => {
       await tx.exec(
         "set local role authenticated; set local request.jwt.claim.sub='" +
-          uid +
+          caller +
           "'",
       )
       return (await tx.query('select public.g1($1) as result', [p])).rows[0]
@@ -137,10 +148,10 @@ try {
   assert.equal(prior.score.total, 1)
   // Parameterized insert into an in-memory database only. No live SQL is emitted.
   await db.query(
-    `insert into academy.bank(key,section,concept,correct)
- select id||'@'||version,section,concept,correct from jsonb_to_recordset($1::jsonb)
+    `insert into academy.bank(key,section,concept,correct,study_group)
+ select id||'@'||version,section,concept,correct,coalesce($2::jsonb->>concept,concept) from jsonb_to_recordset($1::jsonb)
  as q(id text,version integer,section text,concept text,correct text)`,
-    [JSON.stringify(batch)],
+    [JSON.stringify(batch), JSON.stringify(aliases)],
   )
   const keys = (
     await db.query('select * from academy.bank where current_version')
@@ -150,6 +161,7 @@ try {
     const q = e.lookup[row.key]
     assert.equal(row.correct, q.correct)
     assert.equal(row.concept, q.concept)
+    assert.equal(row.study_group, e.groupOf(q))
     assert.equal(row.section, q.section)
     const s = { ids: [row.key], answers: { [row.key]: { choice: q.correct } } }
     e.grade(s, 1)
@@ -158,6 +170,63 @@ try {
     e.grade(s, 1)
     assert.equal(s.score.total, 0)
   }
+  // Exercise the installed database marker on every key with both answer
+  // outcomes. Keep these fixture sessions out of the simulated learner's history.
+  const other = randomUUID(),
+    admin = randomUUID()
+  await db.query('insert into auth.users(id) values($1),($2)', [other, admin])
+  await db.query(
+    "insert into academy.members(id,alias,supervisor) values ($1,'Second',false),($2,'Admin',true)",
+    [other, admin],
+  )
+  for (let start = 0; start < keys.length; start += 100) {
+    const ids = keys.slice(start, start + 100).map((r) => r.key)
+    for (const ok of [true, false]) {
+      const id = randomUUID()
+      const answers = Object.fromEntries(
+        ids.map((k) => [
+          k,
+          { choice: ok ? e.lookup[k].correct : wrong(e.lookup[k]) },
+        ]),
+      )
+      await db.query(
+        "insert into academy.sessions(id,learner,mode,ids,clock,seconds,settings,started,answers) values($1,$2,'Practice',$3,'Off',0,'',1,$4)",
+        [id, other, ids, JSON.stringify(answers)],
+      )
+      await db.query(
+        'select academy.finish(s,2) from academy.sessions s where s.id=$1',
+        [id],
+      )
+      const marked = (
+        await db.query(
+          'select score,answers from academy.sessions where id=$1',
+          [id],
+        )
+      ).rows[0]
+      assert.equal(marked.score.total, ok ? ids.length : 0)
+      assert.equal(marked.score.missing, 0)
+      for (const key of ids) assert.equal(marked.answers[key].ok, ok)
+    }
+  }
+  await assert.rejects(
+    send({ action: 'load', student: other }),
+    /Access denied/,
+  )
+  await assert.rejects(
+    send({ action: 'load', student: uid }, other),
+    /Access denied/,
+  )
+  await assert.rejects(
+    send({ action: 'start', mode: 'Mock' }, admin),
+    /Read only/,
+  )
+  assert.equal(
+    (await send({ action: 'load', student: other }, admin)).sessions.length,
+    14,
+  )
+  console.log(
+    'Database grading accepted and rejected the expected choices for all keys. Role boundaries passed.',
+  )
   const q = batch[0],
     k = e.key(q)
   const after = await practice(k, wrong(q))
@@ -166,10 +235,20 @@ try {
     prior,
   )
   assert.equal(after.sessions[0].score.total, 0)
+  const viewed = await send({ action: 'load', student: uid }, admin)
+  assert.deepEqual(viewed.sessions, after.sessions)
   const stats = e.analyse(after)
   assert.equal(stats.seen, 2)
-  assert(stats.focus.some((x) => x.id === q.concept))
+  assert(stats.focus.some((x) => x.id === e.groupOf(q)))
   assert(e.pool(after, 'Weak & due').includes(k))
+  if (!synthetic) {
+    assert.equal(e.groupOf(q), e.groupOf(e.lookup[first]))
+    assert(e.pool(after, 'Weak & due').includes(first))
+    assert.equal(
+      stats.byConcept.find((x) => x.id === e.groupOf(q)).list.length,
+      2,
+    )
+  }
   const seen = { sql: new Set(), guest: new Set() }
   let guest = e.blank()
   const rounds = Math.ceil(Math.max(...Object.values(e.sectionSizes)) / 20) + 1
@@ -182,6 +261,11 @@ try {
       ['guest', guest.sessions[0]],
     ]) {
       assert.equal(new Set(s.ids).size, 40)
+      if (!synthetic)
+        assert.equal(
+          new Set(s.ids.map((id) => e.groupOf(e.lookup[id]))).size,
+          40,
+        )
       for (const [i, id] of s.ids.entries()) {
         assert.equal(e.lookup[id].section, i < 20 ? 'signs' : 'rules')
         seen[kind].add(id)

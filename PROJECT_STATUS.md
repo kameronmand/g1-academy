@@ -51,3 +51,6 @@ The deployed family page already normalizes usernames to lowercase. Users cannot
 ## Pending intake branch · 23 December 2026
 
 Branch review/g1-600-pending is based on work. See review/INTEGRATION.md. The source ZIP is missing. Synthetic scale checks passed using 600 temporary additions in PGlite and two Chromium mobile profiles. The branch includes a proposed mock rotation migration. It has not been deployed. Next inspect the actual submission, keep all additions pending and update the draft PR with the real results. Neither production bank has changed.
+
+## Actual package received · 23 December 2026
+The earlier missing-archive entry is superseded. PR #2 now tracks all 600 pending records and 29 new SVGs under review/pending. See review/INTEGRATION.md for the manifest, schema difference, reversible draft-date normalization, tests, coverage and outstanding decisions. The 46-item production bank, deployments and learner data remain unchanged. Actual 646-item client and PGlite validation, SQL-backed browser tests, mobile Chromium emulation, both release builds and the synthetic regression passed. Next collect independent factual and image decisions, including the 12 provisional grouping aliases and the text-only sign coverage gap. Keep the PR in draft and leave the proposed mock migration unapplied to live Supabase.

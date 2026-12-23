@@ -30,3 +30,6 @@ Suspension preserves records. The enabled flag is checked when loading the curre
 
 ## Review-only expansion
 Prioritize questions never drawn in the learner's mocks, then the least recently drawn within each section. Randomize ties and presentation. Use versioned keys, preserve history, and keep the 20 plus 20 split. Exercise the larger pool in an isolated database and disposable test client. Keep the normal release validation and verification gate intact.
+
+## Actual draft intake
+Keep one canonical pending array in review/pending. Retain the shared source-pass date in separate provenance and prove reconstruction by digest. Use the shipped 46 only for regular builds and seeds. The review client loads the pending overlay in a temporary working directory. No production setting enables it. Keep authored concepts and version keys immutable. The review mapping groups overlapping learning objectives for analysis and sampling. Review these groupings before promotion. The selection rule allows one variant per group when there are at least 20 groups in a section.

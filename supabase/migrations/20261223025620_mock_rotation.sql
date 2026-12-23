@@ -1,3 +1,6 @@
+-- The immutable concept stays on each version. Grouping can evolve separately.
+alter table academy.bank add column study_group text;
+
 create or replace function academy.command(p jsonb) returns jsonb
 language plpgsql security definer set search_path='' as $$
 declare
@@ -41,12 +44,23 @@ begin
       select seen.key,max(h.started) as last_seen
       from academy.sessions h cross join lateral unnest(h.ids) as seen(key)
       where h.learner=me.id and h.mode='Mock' group by seen.key
-    ), ranked as (
-      select b.key,b.section,row_number() over (
-        partition by b.section order by e.last_seen nulls first, random()
-      ) as n
+    ), candidates as (
+      select b.key,b.section,coalesce(b.study_group,b.concept) as objective,e.last_seen
       from academy.bank b left join exposure e on e.key=b.key
       where b.current_version
+    ), variants as (
+      select *,row_number() over (w order by last_seen nulls first,random()) as variant,
+        count(*) filter(where last_seen is null) over w as remaining,
+        max(last_seen) over w as recent
+      from candidates window w as (partition by section,objective)
+    ), sizes as (
+      select section,count(distinct objective) as objectives from candidates group by section
+    ), ranked as (
+      select key,section,row_number() over(partition by section order by
+        case when objectives>=20 then remaining end desc,
+        last_seen nulls first,
+        case when objectives>=20 then recent end nulls first,random()) as n
+      from variants join sizes using (section) where objectives<20 or variant=1
     )
     select array_agg(key order by section desc,random()) into keys from ranked where n<=20;
     if cardinality(keys) is distinct from 40 then raise exception 'Mock unavailable'; end if;
