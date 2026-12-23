@@ -70,5 +70,77 @@
     "subcategory": "Direction and lane use",
     "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
     "reference": "Regulatory signs"
+  },
+  "sign-a-crossed-out-p": {
+    "category": "Road signs",
+    "subcategory": "Curb use",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "sign-a-no-standing-sign": {
+    "category": "Road signs",
+    "subcategory": "Curb use",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "sign-a-no-stopping-sign": {
+    "category": "Road signs",
+    "subcategory": "Curb use",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "sign-a-green-circled-p-with-hours-below": {
+    "category": "Road signs",
+    "subcategory": "Curb use",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "sign-a-bicycle-inside-a-red-prohibition-circle": {
+    "category": "Road signs",
+    "subcategory": "Special users",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "sign-a-walking-figure-under-a-red-slash": {
+    "category": "Road signs",
+    "subcategory": "Special users",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "sign-a-green-circled-snowmobile": {
+    "category": "Road signs",
+    "subcategory": "Special users",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "sign-an-accessible-parking-permit-sign-over-a-marked-space": {
+    "category": "Road signs",
+    "subcategory": "Special users",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "sign-a-slower-traffic-keep-right-sign": {
+    "category": "Road signs",
+    "subcategory": "Speed and passing controls",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "sign-a-do-not-pass-sign": {
+    "category": "Road signs",
+    "subcategory": "Speed and passing controls",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "sign-a-notice-of-a-new-maximum-speed-ahead": {
+    "category": "Road signs",
+    "subcategory": "Speed and passing controls",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "sign-a-school-speed-sign-marked-when-flashing": {
+    "category": "Road signs",
+    "subcategory": "Speed and passing controls",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
   }
 }

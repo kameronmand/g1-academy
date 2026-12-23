@@ -220,3 +220,203 @@ Entering shortly before turning minimizes conflict. The lane cannot be used for 
 
 **Edit** — Tests how to use the lane instead of repeating the arrow description or calling a sign a pavement marking.
 
+## on-071@1 · Corrected · Level 2
+
+S · Regulatory signs / no parking · H 1 definition of park
+
+**A — Stop briefly while actively loading or unloading people or goods**  
+Active transfer of goods or people is the exception. Parking, banning all voluntary stops and allowing only passengers describe different controls.
+
+**Edit** — Specify active transfer and distinguish waiting from loading.
+
+## on-072@1 · Corrected · Level 2
+
+S · Regulatory signs / no parking · H 1 definition of park
+
+**D — A crossed-out P**  
+Active unloading is permitted under no parking. No standing excludes goods, no stopping is stricter, and permitted parking would not explain the ban on staying.
+
+**Edit** — The parking-hours choice lacked a time context. Ask for the restriction that separates unloading from waiting. Difficulty adjusted to application of one rule.
+
+## on-073@1 · Corrected · Level 2
+
+S · Regulatory signs / no standing
+
+**A — Let a passenger get out immediately**  
+Only active passenger transfer is allowed. A complete ban, delivery privilege and timed parking apply to other signs.
+
+**Edit** — A double negative and repetitive alternatives made this harder to read. Test actual actions.
+
+## on-074@1 · Corrected · Level 2
+
+S · Regulatory signs / no standing
+
+**C — A NO STANDING sign**  
+Only no standing separates immediate boarding from delivery. No stopping excludes both, while no parking allows both. Permitted parking is less restrictive.
+
+**Edit** — Replace an overclassified reverse lookup with a driver decision requiring two conditions. Difficulty adjusted to application of one rule.
+
+## on-075@1 · Corrected · Level 1
+
+S · Regulatory signs / no stopping
+
+**D — Even a brief voluntary passenger drop-off is forbidden**  
+Even a momentary voluntary stop is barred. Remaining at the wheel, staying with the car or dropping a passenger does not create permission.
+
+**Edit** — The question tests direct recall. Difficulty adjusted to direct recognition.
+
+## on-076@1 · Corrected · Level 2
+
+S · Regulatory signs / no stopping
+
+**B — A NO STOPPING sign**  
+A voluntary drop-off is barred only by no stopping. No parking and no standing allow immediate passenger transfer. A parking permission is not a ban.
+
+**Edit** — The single-step drop-off scenario did not warrant the highest difficulty. Difficulty adjusted to application of one rule.
+
+## on-077@1 · Corrected · Level 1
+
+S · Regulatory signs / permitted parking
+
+**B — Parking is permitted during the indicated hours**  
+The green P permits parking during posted hours. The alternatives correspond to no stopping, no parking and no standing.
+
+**Edit** — The question requires direct interpretation of a single sign. Difficulty adjusted to direct recognition.
+
+## on-078@1 · Corrected · Level 3
+
+S · Regulatory signs / permitted parking
+
+**C — 4 p.m.**  
+From 3:15 to 4 p.m. is 45 minutes. Both the one-hour cap and the end of permission matter. The other choices ignore one of these conditions or misread permission.
+
+**Edit** — The original sign name gave the answer and did not test the timing. Use posted hours plus a duration limit.
+
+## on-079@1 · Approved · Level 1
+
+S · Regulatory signs / bicycles prohibited
+
+**A — Cyclists cannot ride on this road**  
+The slash applies to the bicycle. A pedestrian ban, snowmobile permission and accessible parking each use different symbols.
+
+## on-080@1 · Corrected · Level 2
+
+S · Regulatory signs / bicycles prohibited and bicycle route
+
+**D — A bicycle crossed out in red**  
+The slash on the bicycle excludes riding. A route sign identifies a cycling route, a crossing warns of cyclists and a walking figure restricts pedestrians.
+
+**Edit** — The earlier choices made object matching sufficient. Distinguish three bicycle-related signs.
+
+## on-081@1 · Approved · Level 1
+
+S · Regulatory signs / pedestrians prohibited
+
+**A — Pedestrians are excluded**  
+The red slash rules out pedestrians. Cycling, snowmobile use and accessible parking each have their own symbols.
+
+## on-082@1 · Corrected · Level 2
+
+S · Regulatory signs / pedestrians prohibited
+
+**A — A walking figure under a red slash**  
+A crossed-out walking figure prohibits walking here. A crossover and pedestrian warning are alerts to drivers. The bicycle prohibition is separate.
+
+**Edit** — The original could be answered by spotting the only reference to a person. Contrast warning, crossing and prohibition.
+
+## on-083@1 · Approved · Level 1
+
+S · Regulatory signs / snowmobiles permitted · S warning signs, snowmobile crossing
+
+**D — Snowmobiles are permitted on the road**  
+The green ring permits this vehicle. The alternatives would require bicycle or walking prohibitions or an accessible parking sign.
+
+## on-084@1 · Corrected · Level 2
+
+S · Regulatory signs / snowmobiles permitted · S warning signs, snowmobile crossing
+
+**A — A snowmobile inside a green circle**  
+The green circle gives permission. A yellow warning, a prohibition and a school warning do not authorize use.
+
+**Edit** — The vehicle description gave away the answer. Test permission against a warning about the same vehicle.
+
+## on-085@1 · Corrected · Level 1
+
+S · Regulatory signs / accessible space · P individual permits
+
+**A — A valid accessible parking permit**  
+Only a valid displayed permit addresses use of this space. A health card, receipt or appointment letter cannot replace it.
+
+**Edit** — The original repeated the permit name and omitted who can use an individual permit. Test the display requirement.
+
+## on-086@1 · Corrected · Level 2
+
+S · Regulatory signs / accessible space · P individual permits
+
+**D — No, because the permit holder is not travelling with you**  
+A driver alone cannot use another person’s individual permit. Display, a short stop for shopping or paying for parking does not satisfy the holder requirement.
+
+**Edit** — The original was circular. Apply the holder rule to a borrowed permit.
+
+## on-087@1 · Approved · Level 1
+
+S · Regulatory signs / slow traffic keep right · H 147
+
+**C — Use the right lane when travelling more slowly**  
+Normal slower travel belongs on the right when practicable. Left-lane travel, shoulder passing and keeping right only to pass do not implement this instruction.
+
+## on-088@1 · Corrected · Level 2
+
+S · Regulatory signs / slow traffic keep right · H 147
+
+**D — Move safely into the right lane**  
+Slower through traffic should use the available right lane. Neither the shoulder, delaying until followed nor driving at the maximum changes that.
+
+**Edit** — The original merely repeated the sign. Specify lane availability and exclude the passing and left-turn exceptions.
+
+## on-089@1 · Approved · Level 1
+
+S · Regulatory signs / do not pass
+
+**A — Overtaking is prohibited**  
+Clear sight lines, a particular vehicle class and choosing the right side do not grant general permission to overtake under the sign.
+
+## on-090@1 · Approved · Level 2
+
+S · Regulatory signs / do not pass
+
+**B — A DO NOT PASS sign**  
+The prohibition addresses overtaking the tractor. The remaining signs regulate lane position or speed.
+
+## on-091@1 · Approved · Level 1
+
+S · Regulatory signs / speed change ahead
+
+**B — Prepare for a different speed limit farther along**  
+Advance notice signals a later change. It is neither the start of the new limit, reinstatement of a previous one nor a minimum.
+
+## on-092@1 · Corrected · Level 2
+
+S · Regulatory signs / speed change ahead
+
+**D — Slow smoothly so you are at or below 60 when the new limit starts**  
+Only preparing early respects both the present and upcoming limits. Waiting to brake until after the boundary, treating the lower limit as advisory and accelerating are incompatible with that change.
+
+**Edit** — The words advance and ahead effectively matched. Test when the lower limit must be met.
+
+## on-093@1 · Approved · Level 1
+
+S · Regulatory signs / school speed when flashing · R flashing amber signals and time tabs
+
+**B — Observe the displayed school limit while the beacons flash**  
+Flashing lamps activate the posted limit. This is neither an advance speed change nor a passing or lane-position rule.
+
+## on-094@1 · Corrected · Level 2
+
+S · Regulatory signs / school speed when flashing · R WHEN FLASHING tab
+
+**D — 30 km/h while the lights flash**  
+The flashing display governs even when no child is visible. A higher general limit, personal judgement and school dismissal time cannot displace it.
+
+**Edit** — A second label match gave little practice. Apply the flashing condition with no visible children.
+

@@ -4,4 +4,4 @@ Started 2026-12-22, Toronto. The supplied ZIP matches intake provenance. Product
 
 This directory contains a separate Batch 1 review. The branch-wide tracker two levels above remains the authority for other sessions. Keep prior records intact. Use only one candidate per ID. Do not publish.
 
-Batch 1 in progress. Saved 24 decisions. Next on-071. See batch-01/REVIEW.md and decisions.json.
+Batch 1 in progress. Saved 48 decisions. Next on-095. See batch-01/REVIEW.md and decisions.json.
