@@ -4,7 +4,7 @@
 
 Produce original, source-grounded Ontario G1 questions and arrange independent factual and visual review. Codex owns the app, staging, database and deployments. Do not wait for the full curriculum to return a reviewed batch. Start by increasing sign variety. The starter has exactly 20 sign items, so every 20-sign mock repeats them.
 
-The single-file JSON is a **reference bundle**. Use its `schema` to author each question. Its `questions` array is the current bank. Return only new or revised records in a bare JSON array. Never return the entire reference bundle as an import. The ZIP also includes the individual files and a local checker. Use the current repository snapshot before allocating more IDs. At this handoff on-001 through on-046 are in use. Start at on-047 for new work and coordinate ranges with other authors.
+The single-file JSON is a **reference bundle**. Use its `schema` to author each question. Its `questions` array is the current bank. Return only new or revised records in a bare JSON array. Never return the entire reference bundle as an import. The ZIP also includes the individual files and a local checker. Use the current repository snapshot before allocating more IDs. At this handoff on-001 through on-246 are in use. The remaining pending submission reserves on-247 through on-646. Start at on-647 for new work and coordinate ranges with other authors.
 
 ## Deliver one directory per batch
 

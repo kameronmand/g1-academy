@@ -2,5 +2,22 @@
   "stop": "Red octagon with white STOP lettering",
   "yield": "White inverted triangle with red border",
   "rail": "White X with red border",
-  "junction": "You are heading up. A blue car is approaching from your right."
+  "junction": "You are heading up. A blue car is approaching from your right.",
+  "qa-bar": "Your car approaches a short white bar across your lane. Two longer white stripes lie beyond it at the junction.",
+  "qa-broken": "Your car is to the right of a broken yellow centre line.",
+  "qa-crosswalk": "Two parallel white stripes cross the road in front of your car at a T-junction.",
+  "qa-curve": "The road ahead bends tightly to your left.",
+  "qa-divided": "A median begins ahead between your car and an oncoming blue car.",
+  "qa-end-divider": "The median beside your car ends ahead and a yellow line continues between you and an oncoming car.",
+  "qa-left-dashes": "Wide white dashes with short gaps run along the left side of your lane.",
+  "qa-lorry": "A truck faces your road from a driveway on your right.",
+  "qa-oneway": "A blue car on the cross street at the top of a T-junction is beside an arrow pointing left.",
+  "qa-pedestrian": "White stripes span the road between two X markings. A dark post stands on the right.",
+  "qa-rail-crossing": "A railway track crosses both lanes ahead of your car.",
+  "qa-right-dashes": "Wide white dashes with short gaps run along the right side of your lane.",
+  "qa-side": "A single side road joins your road from the right.",
+  "qa-solid": "Your car is to the right of a continuous yellow centre line.",
+  "qa-stopline": "A single solid white bar crosses your lane before a T-junction.",
+  "qa-turnlane": "A white arrow painted in your lane curves to the right.",
+  "qa-white": "A broken white line separates your lane from the lane to your left."
 }
