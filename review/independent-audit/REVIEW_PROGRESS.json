@@ -7,8 +7,8 @@
   "reviewer": "Codex • independent educational audit (AI)",
   "time_zone": "America/Toronto",
   "resume": "Read REVIEW_LOG.md, then take the first unreviewed ID through the end of that 100-item batch only. Keep prior decisions. Do not publish.",
-  "reviewed": 100,
-  "next_id": "on-147",
+  "reviewed": 200,
+  "next_id": "on-247",
   "batches": [
     {
       "batch": 1,
@@ -24,7 +24,11 @@
       "batch": 2,
       "first": "on-147",
       "last": "on-246",
-      "reviewed": 0
+      "reviewed": 100,
+      "counts": {
+        "approved": 90,
+        "corrected": 10
+      }
     },
     {
       "batch": 3,
@@ -955,1102 +959,902 @@
     {
       "id": "on-147",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-148",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-149",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-150",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-151",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-152",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-153",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-154",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-155",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-156",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-157",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-158",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-159",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-160",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "corrected",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-161",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-162",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-163",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-164",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-165",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-166",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-167",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-168",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-169",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-170",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-171",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-172",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-173",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-174",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-175",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-176",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-177",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-178",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-179",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-180",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-181",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-182",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-183",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-184",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-185",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-186",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-187",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-188",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "corrected",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-189",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-190",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-191",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-192",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-193",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-194",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-195",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-196",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-197",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-198",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-199",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-200",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-201",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-202",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-203",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-204",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-205",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-206",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "corrected",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-207",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-208",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-209",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-210",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-211",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-212",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-213",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-214",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-215",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-216",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-217",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "corrected",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-218",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-219",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-220",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-221",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-222",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-223",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "corrected",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-224",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-225",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "corrected",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-226",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "corrected",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-227",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "corrected",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/pavement-markings",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-228",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/pavement-markings",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-229",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "corrected",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/pavement-markings",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-230",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/pavement-markings",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-231",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/pavement-markings",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-232",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/pavement-markings",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-233",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/pavement-markings",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-234",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/pavement-markings",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-235",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/pavement-markings",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-236",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/pavement-markings",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-237",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/pavement-markings",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-238",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/pavement-markings",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-239",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/pavement-markings",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-240",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/pavement-markings",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-241",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "corrected",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/pavement-markings",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-242",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/pavement-markings",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-243",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-244",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-245",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-246",
       "batch": 2,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights",
+      "review_date": "2026-12-23",
+      "outstanding_issues": []
     },
     {
       "id": "on-247",

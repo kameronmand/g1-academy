@@ -7,10 +7,10 @@ Read REVIEW_PROGRESS.json first. Resume at the first unreviewed ID. Work in fixe
 ## Checkpoints
 
 - Batch 1 · on-047 through on-146 · 100 reviewed · 89 approved, 11 corrected
-- Batch 2 · on-147 through on-246 · 0 reviewed ·
+- Batch 2 · on-147 through on-246 · 100 reviewed · 90 approved, 10 corrected
 - Batch 3 · on-247 through on-346 · 0 reviewed ·
 - Batch 4 · on-347 through on-446 · 0 reviewed ·
 - Batch 5 · on-447 through on-546 · 0 reviewed ·
 - Batch 6 · on-547 through on-646 · 0 reviewed ·
 
-Next on-147
+Next on-247

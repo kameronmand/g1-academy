@@ -1,0 +1,3188 @@
+[
+  {
+    "id": "on-147",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Road signs",
+    "concept": "sign-a-bridge-opening-upwards-over-water",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+        "locator": "Warning signs • bridges and roadside obstructions"
+      }
+    ],
+    "finding": "The movable span permits boats through. Height, grade and lateral clearance are different hazards.",
+    "reason": "",
+    "changes": {},
+    "key": "a",
+    "keyed_text": "A movable bridge may open for boats",
+    "alternative_keys": [
+      "b",
+      "c",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-148",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Road signs",
+    "concept": "sign-a-bridge-opening-upwards-over-water",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+        "locator": "Warning signs • bridges and roadside obstructions"
+      }
+    ],
+    "finding": "The movable span permits boats through. Height, grade and lateral clearance are different hazards.",
+    "reason": "",
+    "changes": {},
+    "key": "c",
+    "keyed_text": "A bridge opening upwards over water",
+    "alternative_keys": [
+      "a",
+      "b",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-149",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Road signs",
+    "concept": "sign-black-and-yellow-stripes-sloping-down-to-the-left",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+        "locator": "Warning signs • bridges and roadside obstructions"
+      }
+    ],
+    "finding": "The downward slope identifies the passing side. Horizontal and vertical bands give no lateral direction.",
+    "reason": "",
+    "changes": {},
+    "key": "b",
+    "keyed_text": "Pass the marked obstruction on its left",
+    "alternative_keys": [
+      "a",
+      "c",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-150",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Road signs",
+    "concept": "sign-black-and-yellow-stripes-sloping-down-to-the-left",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+        "locator": "Warning signs • bridges and roadside obstructions"
+      }
+    ],
+    "finding": "The downward slope identifies the passing side. Horizontal and vertical bands give no lateral direction.",
+    "reason": "",
+    "changes": {},
+    "key": "b",
+    "keyed_text": "Black and yellow stripes sloping down to the left",
+    "alternative_keys": [
+      "a",
+      "c",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-151",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Road signs",
+    "concept": "sign-a-bicycle-silhouette-on-a-yellow-crossing-warning",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+        "locator": "Warning signs • crossings"
+      }
+    ],
+    "finding": "A bicycle crossing symbol warns of riders crossing, not motorized sleds, wildlife or trains.",
+    "reason": "",
+    "changes": {},
+    "key": "a",
+    "keyed_text": "Expect bicycles to cross your path",
+    "alternative_keys": [
+      "b",
+      "c",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-152",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Road signs",
+    "concept": "sign-a-bicycle-silhouette-on-a-yellow-crossing-warning",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+        "locator": "Warning signs • crossings"
+      }
+    ],
+    "finding": "A bicycle crossing symbol warns of riders crossing, not motorized sleds, wildlife or trains.",
+    "reason": "",
+    "changes": {},
+    "key": "a",
+    "keyed_text": "A bicycle silhouette on a yellow crossing warning",
+    "alternative_keys": [
+      "b",
+      "c",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-153",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Road signs",
+    "concept": "sign-a-leaping-deer-in-a-yellow-diamond",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+        "locator": "Warning signs • crossings"
+      }
+    ],
+    "finding": "A deer symbol distinguishes an animal crossing from a vehicle or rail crossing.",
+    "reason": "",
+    "changes": {},
+    "key": "b",
+    "keyed_text": "Watch for wildlife entering the road",
+    "alternative_keys": [
+      "a",
+      "c",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-154",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Road signs",
+    "concept": "sign-a-leaping-deer-in-a-yellow-diamond",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+        "locator": "Warning signs • crossings"
+      }
+    ],
+    "finding": "A deer symbol distinguishes an animal crossing from a vehicle or rail crossing.",
+    "reason": "",
+    "changes": {},
+    "key": "c",
+    "keyed_text": "A leaping deer in a yellow diamond",
+    "alternative_keys": [
+      "a",
+      "b",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-155",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Road signs",
+    "concept": "sign-a-snowmobile-crossing-symbol-on-yellow",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+        "locator": "Warning signs • crossings"
+      }
+    ],
+    "finding": "Yellow identifies a snowmobile crossing hazard. Permission to use a road is conveyed differently.",
+    "reason": "",
+    "changes": {},
+    "key": "d",
+    "keyed_text": "Watch for snowmobiles crossing the road",
+    "alternative_keys": [
+      "a",
+      "b",
+      "c"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-156",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Road signs",
+    "concept": "sign-a-snowmobile-crossing-symbol-on-yellow",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+        "locator": "Warning signs • crossings"
+      }
+    ],
+    "finding": "Yellow identifies a snowmobile crossing hazard. Permission to use a road is conveyed differently.",
+    "reason": "",
+    "changes": {},
+    "key": "b",
+    "keyed_text": "A snowmobile crossing symbol on yellow",
+    "alternative_keys": [
+      "a",
+      "c",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-157",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Road signs",
+    "concept": "sign-an-angled-rail-track-symbol-on-a-yellow-diamond",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+        "locator": "Warning signs • crossings"
+      }
+    ],
+    "finding": "The angle of the rail symbol indicates track alignment before the actual crossing.",
+    "reason": "",
+    "changes": {},
+    "key": "c",
+    "keyed_text": "Expect a railway crossing at the angle shown",
+    "alternative_keys": [
+      "a",
+      "b",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-158",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Road signs",
+    "concept": "sign-an-angled-rail-track-symbol-on-a-yellow-diamond",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+        "locator": "Warning signs • crossings"
+      }
+    ],
+    "finding": "The angle of the rail symbol indicates track alignment before the actual crossing.",
+    "reason": "",
+    "changes": {},
+    "key": "a",
+    "keyed_text": "An angled rail track symbol on a yellow diamond",
+    "alternative_keys": [
+      "b",
+      "c",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-159",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Road signs",
+    "concept": "sign-a-car-with-winding-skid-marks-on-yellow",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+        "locator": "Warning signs • traction, visibility and access"
+      }
+    ],
+    "finding": "Skid marks signal potential loss of grip in wet conditions. Flowing water has its own warning.",
+    "reason": "",
+    "changes": {},
+    "key": "c",
+    "keyed_text": "Grip may be poor when the pavement is wet",
+    "alternative_keys": [
+      "a",
+      "b",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-160",
+    "original_version": 1,
+    "candidate_version": 2,
+    "decision": "corrected",
+    "review_date": "2026-12-23",
+    "topic": "Road signs",
+    "concept": "sign-a-car-with-winding-skid-marks-on-yellow",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+        "locator": "Warning signs • traction, visibility and access"
+      }
+    ],
+    "finding": "Skid marks signal potential loss of grip in wet conditions. Flowing water has its own warning.",
+    "reason": "Water over the road can also reduce traction. Ask for the specific slippery-when-wet symbol.",
+    "changes": {
+      "prompt": {
+        "before": "Rain has just started. Which picture warns of a greater chance of losing tire grip on this stretch?",
+        "after": "Which yellow warning sign specifically means the pavement may be slippery when wet?"
+      }
+    },
+    "key": "b",
+    "keyed_text": "A car with winding skid marks on yellow",
+    "alternative_keys": [
+      "a",
+      "c",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer after the listed changes."
+  },
+  {
+    "id": "on-161",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Road signs",
+    "concept": "sign-rocks-tumbling-down-a-slope-in-a-diamond",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+        "locator": "Warning signs • traction, visibility and access"
+      }
+    ],
+    "finding": "Rockfall imagery warns of stone debris. Weather alone does not identify that hazard.",
+    "reason": "",
+    "changes": {},
+    "key": "b",
+    "keyed_text": "Watch for loose rock on the road",
+    "alternative_keys": [
+      "a",
+      "c",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-162",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Road signs",
+    "concept": "sign-rocks-tumbling-down-a-slope-in-a-diamond",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+        "locator": "Warning signs • traction, visibility and access"
+      }
+    ],
+    "finding": "Rockfall imagery warns of stone debris. Weather alone does not identify that hazard.",
+    "reason": "",
+    "changes": {},
+    "key": "d",
+    "keyed_text": "Rocks tumbling down a slope in a diamond",
+    "alternative_keys": [
+      "a",
+      "b",
+      "c"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-163",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Road signs",
+    "concept": "sign-a-water-over-road-warning",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+        "locator": "Warning signs • traction, visibility and access"
+      }
+    ],
+    "finding": "Water over the road concerns flooding, distinct from a generic wet-surface warning.",
+    "reason": "",
+    "changes": {},
+    "key": "c",
+    "keyed_text": "Water may flow across the pavement",
+    "alternative_keys": [
+      "a",
+      "b",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-164",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Road signs",
+    "concept": "sign-a-water-over-road-warning",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+        "locator": "Warning signs • traction, visibility and access"
+      }
+    ],
+    "finding": "Water over the road concerns flooding, distinct from a generic wet-surface warning.",
+    "reason": "",
+    "changes": {},
+    "key": "a",
+    "keyed_text": "A water-over-road warning",
+    "alternative_keys": [
+      "b",
+      "c",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-165",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Road signs",
+    "concept": "sign-a-hidden-school-bus-stop-warning",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+        "locator": "Warning signs • traction, visibility and access"
+      }
+    ],
+    "finding": "The hidden stop sign warns of a school bus and children obscured from approaching drivers.",
+    "reason": "",
+    "changes": {},
+    "key": "b",
+    "keyed_text": "Be ready to encounter a stopped school bus beyond your view",
+    "alternative_keys": [
+      "a",
+      "c",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-166",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Road signs",
+    "concept": "sign-a-hidden-school-bus-stop-warning",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+        "locator": "Warning signs • traction, visibility and access"
+      }
+    ],
+    "finding": "The hidden stop sign warns of a school bus and children obscured from approaching drivers.",
+    "reason": "",
+    "changes": {},
+    "key": "d",
+    "keyed_text": "A hidden school bus stop warning",
+    "alternative_keys": [
+      "a",
+      "b",
+      "c"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-167",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Road signs",
+    "concept": "sign-a-warning-diagram-showing-a-truck-on-the-right",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+        "locator": "Warning signs • traction, visibility and access"
+      }
+    ],
+    "finding": "The truck location indicates the access side. Fire and transit access use different symbols.",
+    "reason": "",
+    "changes": {},
+    "key": "c",
+    "keyed_text": "Watch for large trucks emerging from your right",
+    "alternative_keys": [
+      "a",
+      "b",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-168",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Road signs",
+    "concept": "sign-a-warning-diagram-showing-a-truck-on-the-right",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+        "locator": "Warning signs • traction, visibility and access"
+      }
+    ],
+    "finding": "The truck location indicates the access side. Fire and transit access use different symbols.",
+    "reason": "",
+    "changes": {},
+    "key": "b",
+    "keyed_text": "A warning diagram showing a truck on the right",
+    "alternative_keys": [
+      "a",
+      "c",
+      "d"
+    ],
+    "illustration": "qa-lorry",
+    "visual_review": "Truck is on the right-hand access, matching the prompt. This is a context drawing.",
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-169",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Road signs",
+    "concept": "sign-a-fire-engine-access-warning",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+        "locator": "Warning signs • traction, visibility and access"
+      }
+    ],
+    "finding": "The fire vehicle identifies a station exit. Prepare to yield rather than assume an ordinary driveway.",
+    "reason": "",
+    "changes": {},
+    "key": "d",
+    "keyed_text": "Prepare to yield to responding fire vehicles",
+    "alternative_keys": [
+      "a",
+      "b",
+      "c"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-170",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Road signs",
+    "concept": "sign-a-fire-engine-access-warning",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+        "locator": "Warning signs • traction, visibility and access"
+      }
+    ],
+    "finding": "The fire vehicle identifies a station exit. Prepare to yield rather than assume an ordinary driveway.",
+    "reason": "",
+    "changes": {},
+    "key": "a",
+    "keyed_text": "A fire engine access warning",
+    "alternative_keys": [
+      "b",
+      "c",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-171",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Road signs",
+    "concept": "sign-a-bus-entrance-warning",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+        "locator": "Warning signs • traction, visibility and access"
+      }
+    ],
+    "finding": "The bus image identifies an upcoming entrance. Other vehicle types have different warnings.",
+    "reason": "",
+    "changes": {},
+    "key": "c",
+    "keyed_text": "Watch for buses joining from a side entrance",
+    "alternative_keys": [
+      "a",
+      "b",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-172",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Road signs",
+    "concept": "sign-a-bus-entrance-warning",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+        "locator": "Warning signs • traction, visibility and access"
+      }
+    ],
+    "finding": "The bus image identifies an upcoming entrance. Other vehicle types have different warnings.",
+    "reason": "",
+    "changes": {},
+    "key": "a",
+    "keyed_text": "A bus entrance warning",
+    "alternative_keys": [
+      "b",
+      "c",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-173",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Road signs",
+    "concept": "sign-a-diagram-showing-an-obstructed-view-from-a-side-road",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+        "locator": "Warning signs • traction, visibility and access"
+      }
+    ],
+    "finding": "An obscured minor-road view warns that an entering driver may not see approaching traffic.",
+    "reason": "",
+    "changes": {},
+    "key": "a",
+    "keyed_text": "A driver on the side road may have trouble seeing you",
+    "alternative_keys": [
+      "b",
+      "c",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-174",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Road signs",
+    "concept": "sign-a-diagram-showing-an-obstructed-view-from-a-side-road",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+        "locator": "Warning signs • traction, visibility and access"
+      }
+    ],
+    "finding": "An obscured minor-road view warns that an entering driver may not see approaching traffic.",
+    "reason": "",
+    "changes": {},
+    "key": "c",
+    "keyed_text": "A diagram showing an obstructed view from a side road",
+    "alternative_keys": [
+      "a",
+      "b",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-175",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Road signs",
+    "concept": "sign-an-orange-survey-crew-sign",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+        "locator": "Temporary condition signs"
+      },
+      {
+        "url": "https://www.ontario.ca/laws/statute/90h08",
+        "locator": "s. 182"
+      }
+    ],
+    "finding": "Surveying implies measurement work. It does not by itself specify a flagger or a closure distance.",
+    "reason": "",
+    "changes": {},
+    "key": "b",
+    "keyed_text": "Watch for workers taking measurements on the road",
+    "alternative_keys": [
+      "a",
+      "c",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-176",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Road signs",
+    "concept": "sign-an-orange-survey-crew-sign",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+        "locator": "Temporary condition signs"
+      },
+      {
+        "url": "https://www.ontario.ca/laws/statute/90h08",
+        "locator": "s. 182"
+      }
+    ],
+    "finding": "Surveying implies measurement work. It does not by itself specify a flagger or a closure distance.",
+    "reason": "",
+    "changes": {},
+    "key": "b",
+    "keyed_text": "An orange survey crew sign",
+    "alternative_keys": [
+      "a",
+      "c",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-177",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Road signs",
+    "concept": "sign-an-orange-sign-showing-a-flagging-person",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+        "locator": "Temporary condition signs"
+      },
+      {
+        "url": "https://www.ontario.ca/laws/statute/90h08",
+        "locator": "s. 182"
+      }
+    ],
+    "finding": "The worker directing traffic signals a control point ahead, unlike a survey notice.",
+    "reason": "",
+    "changes": {},
+    "key": "d",
+    "keyed_text": "Expect someone directing traffic ahead",
+    "alternative_keys": [
+      "a",
+      "b",
+      "c"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-178",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Road signs",
+    "concept": "sign-an-orange-sign-showing-a-flagging-person",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+        "locator": "Temporary condition signs"
+      },
+      {
+        "url": "https://www.ontario.ca/laws/statute/90h08",
+        "locator": "s. 182"
+      }
+    ],
+    "finding": "The worker directing traffic signals a control point ahead, unlike a survey notice.",
+    "reason": "",
+    "changes": {},
+    "key": "c",
+    "keyed_text": "An orange sign showing a flagging person",
+    "alternative_keys": [
+      "a",
+      "b",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-179",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Road signs",
+    "concept": "sign-a-do-not-pass-sign-on-a-pilot-vehicle",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+        "locator": "Temporary condition signs"
+      },
+      {
+        "url": "https://www.ontario.ca/laws/statute/90h08",
+        "locator": "s. 182"
+      }
+    ],
+    "finding": "The pace vehicle leads the line. Its posted no-passing instruction rules out overtaking it.",
+    "reason": "",
+    "changes": {},
+    "key": "c",
+    "keyed_text": "Remain behind the vehicle guiding the queue",
+    "alternative_keys": [
+      "a",
+      "b",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-180",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Road signs",
+    "concept": "sign-a-do-not-pass-sign-on-a-pilot-vehicle",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+        "locator": "Temporary condition signs"
+      },
+      {
+        "url": "https://www.ontario.ca/laws/statute/90h08",
+        "locator": "s. 182"
+      }
+    ],
+    "finding": "The pace vehicle leads the line. Its posted no-passing instruction rules out overtaking it.",
+    "reason": "",
+    "changes": {},
+    "key": "a",
+    "keyed_text": "A DO NOT PASS sign on a pilot vehicle",
+    "alternative_keys": [
+      "b",
+      "c",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-181",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Road signs",
+    "concept": "sign-an-orange-roadwork-notice-marked-1-km",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+        "locator": "Temporary condition signs"
+      },
+      {
+        "url": "https://www.ontario.ca/laws/statute/90h08",
+        "locator": "s. 182"
+      }
+    ],
+    "finding": "The advance work distance is one kilometre, equivalent to one thousand metres.",
+    "reason": "",
+    "changes": {},
+    "key": "b",
+    "keyed_text": "Construction begins about 1,000 metres farther on",
+    "alternative_keys": [
+      "a",
+      "c",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-182",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Road signs",
+    "concept": "sign-an-orange-roadwork-notice-marked-1-km",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+        "locator": "Temporary condition signs"
+      },
+      {
+        "url": "https://www.ontario.ca/laws/statute/90h08",
+        "locator": "s. 182"
+      }
+    ],
+    "finding": "The advance work distance is one kilometre, equivalent to one thousand metres.",
+    "reason": "",
+    "changes": {},
+    "key": "b",
+    "keyed_text": "An orange roadwork notice marked 1 km",
+    "alternative_keys": [
+      "a",
+      "c",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-183",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Road signs",
+    "concept": "sign-a-flashing-arrow-board-pointing-left-at-a-closed-lane",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+        "locator": "Temporary condition signs"
+      },
+      {
+        "url": "https://www.ontario.ca/laws/statute/90h08",
+        "locator": "s. 182"
+      }
+    ],
+    "finding": "The flashing arrow gives a direction to merge safely. It does not establish priority.",
+    "reason": "",
+    "changes": {},
+    "key": "a",
+    "keyed_text": "Follow the indicated path into the open lane on the left when safe",
+    "alternative_keys": [
+      "b",
+      "c",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-184",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Road signs",
+    "concept": "sign-a-flashing-arrow-board-pointing-left-at-a-closed-lane",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+        "locator": "Temporary condition signs"
+      },
+      {
+        "url": "https://www.ontario.ca/laws/statute/90h08",
+        "locator": "s. 182"
+      }
+    ],
+    "finding": "The flashing arrow gives a direction to merge safely. It does not establish priority.",
+    "reason": "",
+    "changes": {},
+    "key": "c",
+    "keyed_text": "A flashing arrow board pointing left at a closed lane",
+    "alternative_keys": [
+      "a",
+      "b",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-185",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Road signs",
+    "concept": "sign-an-orange-detour-route-marker",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+        "locator": "Temporary condition signs"
+      },
+      {
+        "url": "https://www.ontario.ca/laws/statute/90h08",
+        "locator": "s. 182"
+      }
+    ],
+    "finding": "Detour markers must be followed back to the regular route. A closure arrow alone is local.",
+    "reason": "",
+    "changes": {},
+    "key": "a",
+    "keyed_text": "Continue along the marked alternate route",
+    "alternative_keys": [
+      "b",
+      "c",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-186",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Road signs",
+    "concept": "sign-an-orange-detour-route-marker",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+        "locator": "Temporary condition signs"
+      },
+      {
+        "url": "https://www.ontario.ca/laws/statute/90h08",
+        "locator": "s. 182"
+      }
+    ],
+    "finding": "Detour markers must be followed back to the regular route. A closure arrow alone is local.",
+    "reason": "",
+    "changes": {},
+    "key": "c",
+    "keyed_text": "An orange detour route marker",
+    "alternative_keys": [
+      "a",
+      "b",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-187",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Road signs",
+    "concept": "sign-an-orange-grooved-pavement-notice",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+        "locator": "Temporary condition signs"
+      },
+      {
+        "url": "https://www.ontario.ca/laws/statute/90h08",
+        "locator": "s. 182"
+      }
+    ],
+    "finding": "Milling can affect stopping and motorcycle grip. A directional board does not convey this surface warning.",
+    "reason": "",
+    "changes": {},
+    "key": "b",
+    "keyed_text": "Allow for a change in braking or traction on the milled surface",
+    "alternative_keys": [
+      "a",
+      "c",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-188",
+    "original_version": 1,
+    "candidate_version": 2,
+    "decision": "corrected",
+    "review_date": "2026-12-23",
+    "topic": "Road signs",
+    "concept": "sign-an-orange-grooved-pavement-notice",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+        "locator": "Temporary condition signs"
+      },
+      {
+        "url": "https://www.ontario.ca/laws/statute/90h08",
+        "locator": "s. 182"
+      }
+    ],
+    "finding": "Milling can affect stopping and motorcycle grip. A directional board does not convey this surface warning.",
+    "reason": "Focus the prompt on surface condition rather than repeating the answer in the stem.",
+    "changes": {
+      "prompt": {
+        "before": "Which temporary warning is especially relevant to motorcycle grip on freshly milled asphalt?",
+        "after": "Which orange warning alerts a motorcyclist that longitudinal cuts in the pavement may reduce traction?"
+      }
+    },
+    "key": "b",
+    "keyed_text": "An orange grooved pavement notice",
+    "alternative_keys": [
+      "a",
+      "c",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer after the listed changes."
+  },
+  {
+    "id": "on-189",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Road signs",
+    "concept": "sign-a-construction-speeding-fines-doubled-sign-with-worker",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+        "locator": "Temporary condition signs • speeding fines"
+      },
+      {
+        "url": "https://www.ontario.ca/laws/statute/90h08",
+        "locator": "s. 128(14), (14.1)"
+      }
+    ],
+    "finding": "The construction speeding scale depends on designation and worker presence. General traffic fines and darkness do not define the condition.",
+    "reason": "",
+    "changes": {},
+    "key": "d",
+    "keyed_text": "Speeding fines are doubled under the stated conditions",
+    "alternative_keys": [
+      "a",
+      "b",
+      "c"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-190",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Road signs",
+    "concept": "sign-a-construction-speeding-fines-doubled-sign-with-worker",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+        "locator": "Temporary condition signs • speeding fines"
+      },
+      {
+        "url": "https://www.ontario.ca/laws/statute/90h08",
+        "locator": "s. 128(14), (14.1)"
+      }
+    ],
+    "finding": "The construction speeding scale depends on designation and worker presence. General traffic fines and darkness do not define the condition.",
+    "reason": "",
+    "changes": {},
+    "key": "b",
+    "keyed_text": "A construction speeding-fines-doubled sign with workers present",
+    "alternative_keys": [
+      "a",
+      "c",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-191",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Road signs",
+    "concept": "sign-a-list-of-town-names-each-followed-by-a-distance",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+        "locator": "Information and direction signs"
+      }
+    ],
+    "finding": "Destination boards supply kilometres. A route number alone does not give remaining distance.",
+    "reason": "",
+    "changes": {},
+    "key": "d",
+    "keyed_text": "Read how many kilometres remain to each listed community",
+    "alternative_keys": [
+      "a",
+      "b",
+      "c"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-192",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Road signs",
+    "concept": "sign-a-list-of-town-names-each-followed-by-a-distance",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+        "locator": "Information and direction signs"
+      }
+    ],
+    "finding": "Destination boards supply kilometres. A route number alone does not give remaining distance.",
+    "reason": "",
+    "changes": {},
+    "key": "c",
+    "keyed_text": "A list of town names each followed by a distance",
+    "alternative_keys": [
+      "a",
+      "b",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-193",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Road signs",
+    "concept": "sign-a-destination-followed-by-via-and-a-highway-number",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+        "locator": "Information and direction signs"
+      }
+    ],
+    "finding": "VIA identifies the route to take rather than the distance remaining.",
+    "reason": "",
+    "changes": {},
+    "key": "b",
+    "keyed_text": "Follow the named highway to reach that destination",
+    "alternative_keys": [
+      "a",
+      "c",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-194",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Road signs",
+    "concept": "sign-a-destination-followed-by-via-and-a-highway-number",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+        "locator": "Information and direction signs"
+      }
+    ],
+    "finding": "VIA identifies the route to take rather than the distance remaining.",
+    "reason": "",
+    "changes": {},
+    "key": "d",
+    "keyed_text": "A destination followed by VIA and a highway number",
+    "alternative_keys": [
+      "a",
+      "b",
+      "c"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-195",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Road signs",
+    "concept": "sign-an-advance-roundabout-map-with-labelled-exits",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+        "locator": "Information and direction signs"
+      }
+    ],
+    "finding": "The advance map associates destinations with roundabout exits. It permits advance planning.",
+    "reason": "",
+    "changes": {},
+    "key": "c",
+    "keyed_text": "Choose the branch leading to your destination before entering",
+    "alternative_keys": [
+      "a",
+      "b",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-196",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Road signs",
+    "concept": "sign-an-advance-roundabout-map-with-labelled-exits",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+        "locator": "Information and direction signs"
+      }
+    ],
+    "finding": "The advance map associates destinations with roundabout exits. It permits advance planning.",
+    "reason": "",
+    "changes": {},
+    "key": "a",
+    "keyed_text": "An advance roundabout map with labelled exits",
+    "alternative_keys": [
+      "b",
+      "c",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-197",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Road signs",
+    "concept": "sign-a-changeable-overhead-message-giving-travel-delays",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+        "locator": "Information and direction signs"
+      }
+    ],
+    "finding": "A variable sign can display changing incidents and delays. Fixed route boards do not serve that purpose.",
+    "reason": "",
+    "changes": {},
+    "key": "c",
+    "keyed_text": "Check for current disruption along your route",
+    "alternative_keys": [
+      "a",
+      "b",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-198",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Road signs",
+    "concept": "sign-a-changeable-overhead-message-giving-travel-delays",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+        "locator": "Information and direction signs"
+      }
+    ],
+    "finding": "A variable sign can display changing incidents and delays. Fixed route boards do not serve that purpose.",
+    "reason": "",
+    "changes": {},
+    "key": "c",
+    "keyed_text": "A changeable overhead message giving travel delays",
+    "alternative_keys": [
+      "a",
+      "b",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-199",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Road signs",
+    "concept": "sign-two-lane-arrows-grouped-in-a-yellow-exit-panel",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+        "locator": "Information and direction signs"
+      }
+    ],
+    "finding": "Both arrows grouped in the yellow exit panel identify departing lanes. This is not an entry lane.",
+    "reason": "",
+    "changes": {},
+    "key": "d",
+    "keyed_text": "Both indicated lanes lead off the freeway",
+    "alternative_keys": [
+      "a",
+      "b",
+      "c"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-200",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Road signs",
+    "concept": "sign-two-lane-arrows-grouped-in-a-yellow-exit-panel",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+        "locator": "Information and direction signs"
+      }
+    ],
+    "finding": "Both arrows grouped in the yellow exit panel identify departing lanes. This is not an entry lane.",
+    "reason": "",
+    "changes": {},
+    "key": "b",
+    "keyed_text": "Two lane arrows grouped in a yellow EXIT panel",
+    "alternative_keys": [
+      "a",
+      "c",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-201",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Road signs",
+    "concept": "sign-a-numbered-interchange-marker",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+        "locator": "Information and direction signs"
+      }
+    ],
+    "finding": "The distance-based numbering convention allows approximate separation by subtraction, unlike a destination icon.",
+    "reason": "",
+    "changes": {},
+    "key": "c",
+    "keyed_text": "Identify the exit by its distance from the freeway origin",
+    "alternative_keys": [
+      "a",
+      "b",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-202",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Road signs",
+    "concept": "sign-a-numbered-interchange-marker",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+        "locator": "Information and direction signs"
+      }
+    ],
+    "finding": "The distance-based numbering convention allows approximate separation by subtraction, unlike a destination icon.",
+    "reason": "",
+    "changes": {},
+    "key": "d",
+    "keyed_text": "A numbered interchange marker",
+    "alternative_keys": [
+      "a",
+      "b",
+      "c"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-203",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Road signs",
+    "concept": "sign-a-passenger-train-symbol-on-a-direction-board",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+        "locator": "Information and direction signs"
+      }
+    ],
+    "finding": "A train on a guide board directs traffic to a station. A crossing marker addresses track hazards.",
+    "reason": "",
+    "changes": {},
+    "key": "a",
+    "keyed_text": "Follow the route to a railway station",
+    "alternative_keys": [
+      "b",
+      "c",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-204",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Road signs",
+    "concept": "sign-a-passenger-train-symbol-on-a-direction-board",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+        "locator": "Information and direction signs"
+      }
+    ],
+    "finding": "A train on a guide board directs traffic to a station. A crossing marker addresses track hazards.",
+    "reason": "",
+    "changes": {},
+    "key": "d",
+    "keyed_text": "A passenger train symbol on a direction board",
+    "alternative_keys": [
+      "a",
+      "b",
+      "c"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-205",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Road signs",
+    "concept": "sign-an-aircraft-symbol-on-a-service-direction-sign",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+        "locator": "Information and direction signs"
+      }
+    ],
+    "finding": "The aircraft symbol directs traffic toward the airport. It need not distinguish terminals.",
+    "reason": "",
+    "changes": {},
+    "key": "a",
+    "keyed_text": "Follow the indicated route to an airport",
+    "alternative_keys": [
+      "b",
+      "c",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-206",
+    "original_version": 1,
+    "candidate_version": 2,
+    "decision": "corrected",
+    "review_date": "2026-12-23",
+    "topic": "Road signs",
+    "concept": "sign-an-aircraft-symbol-on-a-service-direction-sign",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+        "locator": "Information and direction signs"
+      }
+    ],
+    "finding": "The aircraft symbol directs traffic toward the airport. It need not distinguish terminals.",
+    "reason": "An airport guide sign does not necessarily identify a passenger terminal.",
+    "changes": {
+      "prompt": {
+        "before": "Which direction sign guides you to a passenger flight terminal?",
+        "after": "Which symbol on a service direction sign points toward an airport?"
+      }
+    },
+    "key": "c",
+    "keyed_text": "An aircraft symbol on a service direction sign",
+    "alternative_keys": [
+      "a",
+      "b",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer after the listed changes."
+  },
+  {
+    "id": "on-207",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Signals & markings",
+    "concept": "on-steady-lights",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights",
+        "locator": "Traffic lights • steady indications and turns on red"
+      },
+      {
+        "url": "https://www.ontario.ca/laws/statute/90h08",
+        "locator": "s. 144"
+      }
+    ],
+    "finding": "Stop on steady amber when safe. Neither entry by default nor acceleration is authorized.",
+    "reason": "",
+    "changes": {},
+    "key": "a",
+    "keyed_text": "Stop if you can do so safely",
+    "alternative_keys": [
+      "b",
+      "c",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-208",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Signals & markings",
+    "concept": "on-steady-lights",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights",
+        "locator": "Traffic lights • steady indications and turns on red"
+      },
+      {
+        "url": "https://www.ontario.ca/laws/statute/90h08",
+        "locator": "s. 144"
+      }
+    ],
+    "finding": "When a safe stop is impossible, continue cautiously. Forced braking or swerving adds risk.",
+    "reason": "",
+    "changes": {},
+    "key": "d",
+    "keyed_text": "Continue cautiously through the clear junction",
+    "alternative_keys": [
+      "a",
+      "b",
+      "c"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-209",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Signals & markings",
+    "concept": "on-steady-lights",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights",
+        "locator": "Traffic lights • steady indications and turns on red"
+      },
+      {
+        "url": "https://www.ontario.ca/laws/statute/90h08",
+        "locator": "s. 144"
+      }
+    ],
+    "finding": "Green does not displace traffic clearing the intersection. Wait for the van.",
+    "reason": "",
+    "changes": {},
+    "key": "c",
+    "keyed_text": "Wait for the van to clear",
+    "alternative_keys": [
+      "a",
+      "b",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-210",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Signals & markings",
+    "concept": "on-steady-lights",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights",
+        "locator": "Traffic lights • steady indications and turns on red"
+      },
+      {
+        "url": "https://www.ontario.ca/laws/statute/90h08",
+        "locator": "s. 144"
+      }
+    ],
+    "finding": "Steady red gives no timed or empty-road exception for ordinary straight-through traffic.",
+    "reason": "",
+    "changes": {},
+    "key": "c",
+    "keyed_text": "Stop and wait for a green signal",
+    "alternative_keys": [
+      "a",
+      "b",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-211",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Signals & markings",
+    "concept": "on-turns-on-red",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights",
+        "locator": "Traffic lights • steady indications and turns on red"
+      },
+      {
+        "url": "https://www.ontario.ca/laws/statute/90h08",
+        "locator": "s. 144"
+      }
+    ],
+    "finding": "Both roads are one-way. A permitted left on red still requires a full stop and yielding.",
+    "reason": "",
+    "changes": {},
+    "key": "c",
+    "keyed_text": "Turn left after a complete stop and yielding",
+    "alternative_keys": [
+      "a",
+      "b",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-212",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Signals & markings",
+    "concept": "on-turns-on-red",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights",
+        "locator": "Traffic lights • steady indications and turns on red"
+      },
+      {
+        "url": "https://www.ontario.ca/laws/statute/90h08",
+        "locator": "s. 144"
+      }
+    ],
+    "finding": "A two-way approach removes the left-on-red exception even when the destination is one-way.",
+    "reason": "",
+    "changes": {},
+    "key": "a",
+    "keyed_text": "No, wait for a signal permitting the turn",
+    "alternative_keys": [
+      "b",
+      "c",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-213",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Signals & markings",
+    "concept": "on-turns-on-red",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights",
+        "locator": "Traffic lights • steady indications and turns on red"
+      },
+      {
+        "url": "https://www.ontario.ca/laws/statute/90h08",
+        "locator": "s. 144"
+      }
+    ],
+    "finding": "A pedestrian crossing the turn path has priority. A completed stop is insufficient.",
+    "reason": "",
+    "changes": {},
+    "key": "d",
+    "keyed_text": "Let the pedestrian clear your turning path",
+    "alternative_keys": [
+      "a",
+      "b",
+      "c"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-214",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Signals & markings",
+    "concept": "on-turns-on-red",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights",
+        "locator": "Traffic lights • steady indications and turns on red"
+      },
+      {
+        "url": "https://www.ontario.ca/laws/statute/90h08",
+        "locator": "s. 144"
+      }
+    ],
+    "finding": "A conflicting green-light vehicle must not be forced to brake. A safe gap is still required.",
+    "reason": "",
+    "changes": {},
+    "key": "c",
+    "keyed_text": "Yield until a safe gap opens",
+    "alternative_keys": [
+      "a",
+      "b",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-215",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Signals & markings",
+    "concept": "on-flashing-signals",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights",
+        "locator": "Flashing signals, blank traffic lights and beacons"
+      },
+      {
+        "url": "https://www.ontario.ca/laws/statute/90h08",
+        "locator": "ss. 135, 144"
+      }
+    ],
+    "finding": "Flashing red requires a full stop followed by a safety check, unlike a yield.",
+    "reason": "",
+    "changes": {},
+    "key": "c",
+    "keyed_text": "Stop fully, then proceed when safe",
+    "alternative_keys": [
+      "a",
+      "b",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-216",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Signals & markings",
+    "concept": "on-flashing-signals",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights",
+        "locator": "Flashing signals, blank traffic lights and beacons"
+      },
+      {
+        "url": "https://www.ontario.ca/laws/statute/90h08",
+        "locator": "ss. 135, 144"
+      }
+    ],
+    "finding": "A yellow beacon calls for caution and does not itself impose a stop.",
+    "reason": "",
+    "changes": {},
+    "key": "d",
+    "keyed_text": "Drive cautiously without a mandatory stop",
+    "alternative_keys": [
+      "a",
+      "b",
+      "c"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-217",
+    "original_version": 1,
+    "candidate_version": 2,
+    "decision": "corrected",
+    "review_date": "2026-12-23",
+    "topic": "Signals & markings",
+    "concept": "on-flashing-signals",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights",
+        "locator": "Flashing signals, blank traffic lights and beacons"
+      },
+      {
+        "url": "https://www.ontario.ca/laws/statute/90h08",
+        "locator": "ss. 135, 144"
+      }
+    ],
+    "finding": "An entirely dark junction calls for all-way-stop procedure in the handbook. Do not follow another driver through.",
+    "reason": "State the handbook procedure rather than implying that an outage creates physical stop signs.",
+    "changes": {
+      "explanation": {
+        "before": "Each approach must be treated as having a stop sign.",
+        "after": "Stop and use all-way-stop procedure. Yield to traffic already inside and to the vehicle on your right if you arrive together. Follow police directions if present."
+      }
+    },
+    "key": "b",
+    "keyed_text": "Treat the junction as an all-way stop",
+    "alternative_keys": [
+      "a",
+      "c",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer after the listed changes."
+  },
+  {
+    "id": "on-218",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Signals & markings",
+    "concept": "on-flashing-signals",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights",
+        "locator": "Flashing signals, blank traffic lights and beacons"
+      },
+      {
+        "url": "https://www.ontario.ca/laws/statute/90h08",
+        "locator": "ss. 135, 144"
+      }
+    ],
+    "finding": "A flashing green is an advance for this approach. Opposing through traffic faces red.",
+    "reason": "",
+    "changes": {},
+    "key": "d",
+    "keyed_text": "It is an advance for your direction",
+    "alternative_keys": [
+      "a",
+      "b",
+      "c"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-219",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Signals & markings",
+    "concept": "on-turn-arrows",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights",
+        "locator": "Lights and arrows to help turning vehicles"
+      },
+      {
+        "url": "https://www.ontario.ca/laws/statute/90h08",
+        "locator": "s. 144"
+      }
+    ],
+    "finding": "The left arrow itself gives a left movement only. The red circle still applies to others.",
+    "reason": "",
+    "changes": {},
+    "key": "a",
+    "keyed_text": "Only the indicated left turn",
+    "alternative_keys": [
+      "b",
+      "c",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-220",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Signals & markings",
+    "concept": "on-turn-arrows",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights",
+        "locator": "Lights and arrows to help turning vehicles"
+      },
+      {
+        "url": "https://www.ontario.ca/laws/statute/90h08",
+        "locator": "s. 144"
+      }
+    ],
+    "finding": "The accompanying green circle allows the other movements from the appropriate lanes.",
+    "reason": "",
+    "changes": {},
+    "key": "c",
+    "keyed_text": "A left turn, through movement or right turn from the proper lane",
+    "alternative_keys": [
+      "a",
+      "b",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-221",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Signals & markings",
+    "concept": "on-turn-arrows",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights",
+        "locator": "Lights and arrows to help turning vehicles"
+      },
+      {
+        "url": "https://www.ontario.ca/laws/statute/90h08",
+        "locator": "s. 144"
+      }
+    ],
+    "finding": "Separate through and right arrows leave the dedicated left turn at red.",
+    "reason": "",
+    "changes": {},
+    "key": "c",
+    "keyed_text": "Through traffic and right turns only",
+    "alternative_keys": [
+      "a",
+      "b",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-222",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Signals & markings",
+    "concept": "on-turn-arrows",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights",
+        "locator": "Lights and arrows to help turning vehicles"
+      },
+      {
+        "url": "https://www.ontario.ca/laws/statute/90h08",
+        "locator": "s. 144"
+      }
+    ],
+    "finding": "A steady red with all turns prohibited has no permitted new vehicle movement.",
+    "reason": "",
+    "changes": {},
+    "key": "b",
+    "keyed_text": "No new movement from your approach",
+    "alternative_keys": [
+      "a",
+      "c",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-223",
+    "original_version": 1,
+    "candidate_version": 2,
+    "decision": "corrected",
+    "review_date": "2026-12-23",
+    "topic": "Signals & markings",
+    "concept": "on-left-turn-phases",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights",
+        "locator": "Lights and arrows to help turning vehicles"
+      },
+      {
+        "url": "https://www.ontario.ca/laws/statute/90h08",
+        "locator": "s. 144"
+      }
+    ],
+    "finding": "An already committed turn should be completed safely rather than stopping across traffic.",
+    "reason": "Several original alternatives are sensible observations during a turn. Ask what to do with the vehicle itself.",
+    "changes": {
+      "prompt": {
+        "before": "You are already turning left inside the intersection when your protected light turns yellow. What now?",
+        "after": "You have entered on a green left arrow. It turns yellow while you are in the intersection. What should you do with the vehicle?"
+      },
+      "options": {
+        "before": {
+          "a": "Watch for opposing left turns too",
+          "b": "Yield to approaching through traffic",
+          "c": "Finish cautiously once safe",
+          "d": "Stay behind the line"
+        },
+        "after": {
+          "a": "Reverse back to the approach",
+          "b": "Wait in the intersection for the next green arrow",
+          "c": "Finish cautiously once safe",
+          "d": "Stop immediately across the opposing lanes"
+        }
+      }
+    },
+    "key": "c",
+    "keyed_text": "Finish cautiously once safe",
+    "alternative_keys": [
+      "a",
+      "b",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer after the listed changes."
+  },
+  {
+    "id": "on-224",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Signals & markings",
+    "concept": "on-left-turn-phases",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights",
+        "locator": "Lights and arrows to help turning vehicles"
+      },
+      {
+        "url": "https://www.ontario.ca/laws/statute/90h08",
+        "locator": "s. 144"
+      }
+    ],
+    "finding": "A yellow arrow with room to stop ends the opportunity to enter.",
+    "reason": "",
+    "changes": {},
+    "key": "d",
+    "keyed_text": "Stay behind the line",
+    "alternative_keys": [
+      "a",
+      "b",
+      "c"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-225",
+    "original_version": 1,
+    "candidate_version": 2,
+    "decision": "corrected",
+    "review_date": "2026-12-23",
+    "topic": "Signals & markings",
+    "concept": "on-left-turn-phases",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights",
+        "locator": "Lights and arrows to help turning vehicles"
+      },
+      {
+        "url": "https://www.ontario.ca/laws/statute/90h08",
+        "locator": "s. 144"
+      }
+    ],
+    "finding": "Opposite approaches can have protected left arrows together. Opposing through traffic does not share a protected left.",
+    "reason": "The direction of the arrow and the signal arrangement were missing.",
+    "changes": {
+      "prompt": {
+        "before": "Your arrow turns green with a red circle. What might the driver directly opposite be doing at the same time?",
+        "after": "At a conventional intersection you have a green left arrow with a red circle. Which movement could be protected on the opposite approach at the same time?"
+      }
+    },
+    "key": "a",
+    "keyed_text": "Also turning left under a matching arrow",
+    "alternative_keys": [
+      "b",
+      "c",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer after the listed changes."
+  },
+  {
+    "id": "on-226",
+    "original_version": 1,
+    "candidate_version": 2,
+    "decision": "corrected",
+    "review_date": "2026-12-23",
+    "topic": "Signals & markings",
+    "concept": "on-left-turn-phases",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights",
+        "locator": "Lights and arrows to help turning vehicles"
+      },
+      {
+        "url": "https://www.ontario.ca/laws/statute/90h08",
+        "locator": "s. 144"
+      }
+    ],
+    "finding": "An ordinary green requires yielding to conflicting oncoming traffic before a left turn.",
+    "reason": "Finishing when safe and yielding were compatible choices. Test the priority decision directly.",
+    "changes": {
+      "prompt": {
+        "before": "The advance arrow is gone and only a normal green circle remains. A car is coming straight towards you. How do you make your left?",
+        "after": "Only the green circle remains. Turning left now would force an oncoming car to brake. Who must yield?"
+      },
+      "options": {
+        "before": {
+          "a": "Stay behind the line",
+          "b": "Finish cautiously once safe",
+          "c": "Yield to approaching through traffic",
+          "d": "Watch for opposing left turns too"
+        },
+        "after": {
+          "a": "The oncoming driver because you had an advance",
+          "b": "The driver travelling faster, regardless of direction",
+          "c": "You must yield to the oncoming car",
+          "d": "The oncoming driver if you are signalling"
+        }
+      }
+    },
+    "key": "c",
+    "keyed_text": "You must yield to the oncoming car",
+    "alternative_keys": [
+      "a",
+      "b",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer after the listed changes."
+  },
+  {
+    "id": "on-227",
+    "original_version": 1,
+    "candidate_version": 2,
+    "decision": "corrected",
+    "review_date": "2026-12-23",
+    "topic": "Signals & markings",
+    "concept": "on-stopping-position",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/pavement-markings",
+        "locator": "Pavement markings • stop line and crosswalk"
+      },
+      {
+        "url": "https://www.ontario.ca/laws/statute/90h08",
+        "locator": "ss. 136, 144"
+      }
+    ],
+    "finding": "The stop line controls before the crosswalk. The illustrated distance is incidental.",
+    "reason": "The need to stop was unstated and the drawing does not establish a measured distance.",
+    "changes": {
+      "prompt": {
+        "before": "A white stop bar lies three metres before the pedestrian crossing. Where is your first stop?",
+        "after": "You face a red light. A white stop line lies before a marked crosswalk. Where must you first stop?"
+      },
+      "options": {
+        "before": {
+          "a": "At the stop line",
+          "b": "At the edge of the intersecting traffic lane",
+          "c": "At the nearer crosswalk stripe instead",
+          "d": "In the middle of the crosswalk"
+        },
+        "after": {
+          "a": "Immediately before the stop line",
+          "b": "At the edge of the intersecting traffic lane",
+          "c": "At the nearer crosswalk stripe instead",
+          "d": "In the middle of the crosswalk"
+        }
+      }
+    },
+    "key": "a",
+    "keyed_text": "Immediately before the stop line",
+    "alternative_keys": [
+      "b",
+      "c",
+      "d"
+    ],
+    "illustration": "qa-bar",
+    "visual_review": "Short transverse bar before crossing stripes. No scale is provided or needed in the revision.",
+    "outstanding_issues": [],
+    "assessment": "One defensible answer after the listed changes."
+  },
+  {
+    "id": "on-228",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Signals & markings",
+    "concept": "on-stopping-position",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/pavement-markings",
+        "locator": "Pavement markings • stop line and crosswalk"
+      },
+      {
+        "url": "https://www.ontario.ca/laws/statute/90h08",
+        "locator": "ss. 136, 144"
+      }
+    ],
+    "finding": "Without a line the crosswalk is next in order. Stopping in or beyond it obstructs people.",
+    "reason": "",
+    "changes": {},
+    "key": "d",
+    "keyed_text": "Before the crosswalk",
+    "alternative_keys": [
+      "a",
+      "b",
+      "c"
+    ],
+    "illustration": "qa-crosswalk",
+    "visual_review": "Two stripes span the approach without a separate stop line. The signal state is supplied in text.",
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-229",
+    "original_version": 1,
+    "candidate_version": 2,
+    "decision": "corrected",
+    "review_date": "2026-12-23",
+    "topic": "Signals & markings",
+    "concept": "on-stopping-position",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/pavement-markings",
+        "locator": "Pavement markings • stop line and crosswalk"
+      },
+      {
+        "url": "https://www.ontario.ca/laws/statute/90h08",
+        "locator": "ss. 136, 144"
+      }
+    ],
+    "finding": "An unmarked crosswalk may exist. The handbook stopping hierarchy places the sidewalk before the junction edge.",
+    "reason": "A sidewalk may define an unmarked crosswalk. Test the published sequence explicitly instead of asserting a potentially inconsistent layout.",
+    "changes": {
+      "prompt": {
+        "before": "No stop line or crosswalk exists, but a sidewalk runs across your approach. Where do you stop?",
+        "after": "In the handbook’s stopping sequence, which boundary comes after the crosswalk if neither a marked stop line nor a marked or unmarked crosswalk exists, but there is a sidewalk?"
+      },
+      "explanation": {
+        "before": "The sidewalk boundary sets the stopping point in this case.",
+        "after": "Keep the sidewalk clear by stopping before its edge. Always check for an unmarked crosswalk before using this fallback."
+      }
+    },
+    "key": "b",
+    "keyed_text": "At the sidewalk edge",
+    "alternative_keys": [
+      "a",
+      "c",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer after the listed changes."
+  },
+  {
+    "id": "on-230",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Signals & markings",
+    "concept": "on-stopping-position",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/pavement-markings",
+        "locator": "Pavement markings • stop line and crosswalk"
+      },
+      {
+        "url": "https://www.ontario.ca/laws/statute/90h08",
+        "locator": "ss. 136, 144"
+      }
+    ],
+    "finding": "Absent all nearer markings or pedestrian facilities, stop immediately before entry.",
+    "reason": "",
+    "changes": {},
+    "key": "d",
+    "keyed_text": "At the edge of the intersection",
+    "alternative_keys": [
+      "a",
+      "b",
+      "c"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-231",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Signals & markings",
+    "concept": "on-lane-dividers",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/pavement-markings",
+        "locator": "Pavement markings • lane lines, arrows and obstacles"
+      }
+    ],
+    "finding": "A yellow centre line separates opposing directions. A white divider separates same-direction lanes.",
+    "reason": "",
+    "changes": {},
+    "key": "a",
+    "keyed_text": "Opposing streams of traffic",
+    "alternative_keys": [
+      "b",
+      "c",
+      "d"
+    ],
+    "illustration": "qa-solid",
+    "visual_review": "Solid yellow centre marking is on the left of the illustrated vehicle.",
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-232",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Signals & markings",
+    "concept": "on-lane-dividers",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/pavement-markings",
+        "locator": "Pavement markings • lane lines, arrows and obstacles"
+      }
+    ],
+    "finding": "A white divider concerns lanes moving the same way. It is not a transverse stop line.",
+    "reason": "",
+    "changes": {},
+    "key": "a",
+    "keyed_text": "Lanes moving in the same direction",
+    "alternative_keys": [
+      "b",
+      "c",
+      "d"
+    ],
+    "illustration": "qa-white",
+    "visual_review": "Dashed white divider is consistent with parallel same-direction lanes.",
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-233",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Signals & markings",
+    "concept": "on-lane-dividers",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/pavement-markings",
+        "locator": "Pavement markings • lane lines, arrows and obstacles"
+      }
+    ],
+    "finding": "Diverging solid boundaries protect a fixed structure. This space is not a stopping area.",
+    "reason": "",
+    "changes": {},
+    "key": "c",
+    "keyed_text": "An area guiding drivers around a fixed object",
+    "alternative_keys": [
+      "a",
+      "b",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-234",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Signals & markings",
+    "concept": "on-lane-dividers",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/pavement-markings",
+        "locator": "Pavement markings • lane lines, arrows and obstacles"
+      }
+    ],
+    "finding": "A transverse white bar identifies the stop position, not an instruction to stop regardless of signal.",
+    "reason": "",
+    "changes": {},
+    "key": "b",
+    "keyed_text": "A place to stop when required",
+    "alternative_keys": [
+      "a",
+      "c",
+      "d"
+    ],
+    "illustration": "qa-stopline",
+    "visual_review": "Single transverse bar across the approaching lane is distinguishable from a crosswalk.",
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-235",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Signals & markings",
+    "concept": "on-passing-lines",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/pavement-markings",
+        "locator": "Pavement markings • lane lines, arrows and obstacles"
+      }
+    ],
+    "finding": "The solid centre line indicates unsafe passing. It is not a continuity marking.",
+    "reason": "",
+    "changes": {},
+    "key": "d",
+    "keyed_text": "The marking indicates passing is unsafe",
+    "alternative_keys": [
+      "a",
+      "b",
+      "c"
+    ],
+    "illustration": "qa-solid",
+    "visual_review": "Solid yellow centre marking is on the left of the illustrated vehicle.",
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-236",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Signals & markings",
+    "concept": "on-passing-lines",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/pavement-markings",
+        "locator": "Pavement markings • lane lines, arrows and obstacles"
+      }
+    ],
+    "finding": "A broken centre line permits considering a pass only after checking for safety and other restrictions.",
+    "reason": "",
+    "changes": {},
+    "key": "a",
+    "keyed_text": "A pass may be possible after checking ahead",
+    "alternative_keys": [
+      "b",
+      "c",
+      "d"
+    ],
+    "illustration": "qa-broken",
+    "visual_review": "Dashed yellow line is on the driver’s left. The sketch does not guarantee sight distance.",
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-237",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Signals & markings",
+    "concept": "on-passing-lines",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/pavement-markings",
+        "locator": "Pavement markings • lane lines, arrows and obstacles"
+      }
+    ],
+    "finding": "Continuity marks on the left suggest the present lane ends or exits. Plan early.",
+    "reason": "",
+    "changes": {},
+    "key": "a",
+    "keyed_text": "The lane is ending or exiting",
+    "alternative_keys": [
+      "b",
+      "c",
+      "d"
+    ],
+    "illustration": "qa-left-dashes",
+    "visual_review": "Wide closely spaced dashes are left of the car.",
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-238",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Signals & markings",
+    "concept": "on-passing-lines",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/pavement-markings",
+        "locator": "Pavement markings • lane lines, arrows and obstacles"
+      }
+    ],
+    "finding": "With continuity marks on the right the present lane normally continues.",
+    "reason": "",
+    "changes": {},
+    "key": "d",
+    "keyed_text": "The current lane normally continues",
+    "alternative_keys": [
+      "a",
+      "b",
+      "c"
+    ],
+    "illustration": "qa-right-dashes",
+    "visual_review": "Wide closely spaced dashes are right of the car.",
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-239",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Signals & markings",
+    "concept": "on-reading-the-pavement",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/pavement-markings",
+        "locator": "Pavement markings • lane lines, arrows and obstacles"
+      }
+    ],
+    "finding": "The lane arrow assigns direction. A crossover is marked differently.",
+    "reason": "",
+    "changes": {},
+    "key": "d",
+    "keyed_text": "An assigned direction of travel",
+    "alternative_keys": [
+      "a",
+      "b",
+      "c"
+    ],
+    "illustration": "qa-turnlane",
+    "visual_review": "Right-turn pavement arrow is visible in the approaching lane.",
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-240",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Signals & markings",
+    "concept": "on-reading-the-pavement",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/pavement-markings",
+        "locator": "Pavement markings • lane lines, arrows and obstacles"
+      }
+    ],
+    "finding": "Parallel transverse stripes mark a crosswalk. The special crossover has additional controls.",
+    "reason": "",
+    "changes": {},
+    "key": "c",
+    "keyed_text": "A marked crosswalk",
+    "alternative_keys": [
+      "a",
+      "b",
+      "d"
+    ],
+    "illustration": "qa-crosswalk",
+    "visual_review": "Two stripes span the approach without a separate stop line. The signal state is supplied in text.",
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-241",
+    "original_version": 1,
+    "candidate_version": 2,
+    "decision": "corrected",
+    "review_date": "2026-12-23",
+    "topic": "Signals & markings",
+    "concept": "on-reading-the-pavement",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/pavement-markings",
+        "locator": "Pavement markings • lane lines, arrows and obstacles"
+      }
+    ],
+    "finding": "Approach X markings with the stated signs distinguish a pedestrian crossover from an ordinary crosswalk.",
+    "reason": "A crossover can include a marked crossing. The X is the distinctive part of this question.",
+    "changes": {
+      "prompt": {
+        "before": "You see an X in each lane before double white crossing lines and pedestrian signs. What do the markings announce?",
+        "after": "What specific crossing facility is identified by approach X markings, double white crossing lines and pedestrian crossover signs?"
+      },
+      "options": {
+        "before": {
+          "a": "A marked crosswalk",
+          "b": "An assigned direction of travel",
+          "c": "An approaching pedestrian crossover",
+          "d": "A warning on a fixed obstacle"
+        },
+        "after": {
+          "a": "An ordinary intersection crosswalk with no crossover controls",
+          "b": "An assigned direction of travel",
+          "c": "An approaching pedestrian crossover",
+          "d": "A warning on a fixed obstacle"
+        }
+      }
+    },
+    "key": "c",
+    "keyed_text": "An approaching pedestrian crossover",
+    "alternative_keys": [
+      "a",
+      "b",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer after the listed changes."
+  },
+  {
+    "id": "on-242",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Signals & markings",
+    "concept": "on-reading-the-pavement",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/pavement-markings",
+        "locator": "Pavement markings • lane lines, arrows and obstacles"
+      }
+    ],
+    "finding": "Contrasting diagonal stripes on an island warn of an obstruction, not a lane assignment.",
+    "reason": "",
+    "changes": {},
+    "key": "b",
+    "keyed_text": "A warning on a fixed obstacle",
+    "alternative_keys": [
+      "a",
+      "c",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-243",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Signals & markings",
+    "concept": "on-signal-identification",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights",
+        "locator": "Traffic lights • colour and flash pattern"
+      },
+      {
+        "url": "https://www.ontario.ca/laws/statute/90h08",
+        "locator": "s. 144"
+      }
+    ],
+    "finding": "Flashing red requires stopping before a cautious restart without waiting for green.",
+    "reason": "",
+    "changes": {},
+    "key": "b",
+    "keyed_text": "Flashing red",
+    "alternative_keys": [
+      "a",
+      "c",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-244",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Signals & markings",
+    "concept": "on-signal-identification",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights",
+        "locator": "Traffic lights • colour and flash pattern"
+      },
+      {
+        "url": "https://www.ontario.ca/laws/statute/90h08",
+        "locator": "s. 144"
+      }
+    ],
+    "finding": "Flashing amber alone denotes caution, unlike the compulsory stop of flashing red.",
+    "reason": "",
+    "changes": {},
+    "key": "b",
+    "keyed_text": "Flashing yellow",
+    "alternative_keys": [
+      "a",
+      "c",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-245",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Signals & markings",
+    "concept": "on-signal-identification",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights",
+        "locator": "Traffic lights • colour and flash pattern"
+      },
+      {
+        "url": "https://www.ontario.ca/laws/statute/90h08",
+        "locator": "s. 144"
+      }
+    ],
+    "finding": "Steady amber signals the transition to red. Flashing amber has no such sequence.",
+    "reason": "",
+    "changes": {},
+    "key": "a",
+    "keyed_text": "Steady yellow",
+    "alternative_keys": [
+      "b",
+      "c",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  },
+  {
+    "id": "on-246",
+    "original_version": 1,
+    "candidate_version": 1,
+    "decision": "approved",
+    "review_date": "2026-12-23",
+    "topic": "Signals & markings",
+    "concept": "on-signal-identification",
+    "evidence": [
+      {
+        "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights",
+        "locator": "Traffic lights • colour and flash pattern"
+      },
+      {
+        "url": "https://www.ontario.ca/laws/statute/90h08",
+        "locator": "s. 144"
+      }
+    ],
+    "finding": "Ontario advance green is a flashing circle. Pedestrians need their own permissive indication.",
+    "reason": "",
+    "changes": {},
+    "key": "b",
+    "keyed_text": "Flashing green",
+    "alternative_keys": [
+      "a",
+      "c",
+      "d"
+    ],
+    "illustration": null,
+    "visual_review": null,
+    "outstanding_issues": [],
+    "assessment": "One defensible answer as written."
+  }
+]
