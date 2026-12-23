@@ -1,0 +1,11 @@
+{
+  "Road signs": { "section": "signs", "target": 150 },
+  "Signals & markings": { "section": "rules", "target": 60 },
+  "Intersections": { "section": "rules", "target": 80 },
+  "Lanes & passing": { "section": "rules", "target": 70 },
+  "Parking": { "section": "rules", "target": 40 },
+  "G1 licensing": { "section": "rules", "target": 50 },
+  "Penalties": { "section": "rules", "target": 50 },
+  "Defensive driving": { "section": "rules", "target": 60 },
+  "Sharing the road": { "section": "rules", "target": 40 }
+}

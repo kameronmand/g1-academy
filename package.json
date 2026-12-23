@@ -1,0 +1,48 @@
+{
+  "name": "g1-academy",
+  "version": "1.0.0",
+  "description": "Ontario G1 knowledge practice with adaptive revision and family supervision",
+  "scripts": {
+    "handoff:check": "python3 scripts/handoff.py --check",
+    "test": "npm run handoff:check && node --test tests/*.test.mjs",
+    "dev": "vite",
+    "build": "npm run validate && tsc --noEmit && vite build --base=./ && node scripts/sw.mjs",
+    "validate": "node scripts/validate.mjs",
+    "e2e": "npm run validate && tsc --noEmit && VITE_SUPABASE_URL=https://fixture.supabase.co VITE_SUPABASE_PUBLISHABLE_KEY=sb_publishable_fixture vite build --base=./ --outDir test-results/app && node scripts/sw.mjs test-results/app && node tests/browser.mjs",
+    "live": "npm run build && node tests/live.mjs",
+    "preview": "vite preview",
+    "family": "npm run validate && tsc --noEmit && vite build --mode family --base=./ --outDir dist-family && node scripts/sw.mjs dist-family",
+    "demo": "npm run validate && tsc --noEmit && vite build --mode demo --base=./ --outDir dist-demo && node scripts/sw.mjs dist-demo",
+    "test:family": "node tests/family.mjs",
+    "test:published": "node tests/published.mjs",
+    "validate:batch": "node scripts/validate.mjs --batch",
+    "stage:batch": "node scripts/stage.mjs",
+    "handoff": "python3 scripts/handoff.py"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kameronmand/g1-academy.git"
+  },
+  "type": "module",
+  "dependencies": {
+    "@fontsource-variable/manrope": "5.3.2",
+    "@supabase/supabase-js": "2.121.0",
+    "lucide-react": "1.94.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "0.6.4",
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "ajv": "8.20.0",
+    "jsonc-parser": "3.3.1",
+    "playwright": "1.66.1",
+    "prettier": "3.10.3",
+    "saxes": "6.0.0",
+    "typescript": "7.1.2",
+    "vite": "8.4.5"
+  },
+  "private": true
+}
