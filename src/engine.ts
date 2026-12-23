@@ -124,11 +124,18 @@ export function local(old: State, p: Packet, now = Date.now()) {
     const { mode, seconds = 0, clock = 'Off', settings = '' } = p
     let ids = p.ids!
     if (mode === 'Mock') {
-      const prev = state.sessions.find((x) => x.mode === 'Mock')?.ids ?? []
+      const lastSeen = new Map<string, number>()
+      for (const session of state.sessions) {
+        if (session.mode !== 'Mock') continue
+        for (const id of session.ids)
+          lastSeen.set(id, Math.max(lastSeen.get(id) ?? 0, session.started))
+      }
       ids = ['signs', 'rules'].flatMap((section) =>
-        shuffle(bank.filter((q) => q.section === section).map(key))
-          .sort((a, b) => Number(prev.includes(a)) - Number(prev.includes(b)))
-          .slice(0, 20),
+        shuffle(
+          shuffle(bank.filter((q) => q.section === section).map(key))
+            .sort((a, b) => (lastSeen.get(a) ?? 0) - (lastSeen.get(b) ?? 0))
+            .slice(0, 20),
+        ),
       )
     }
     state.sessions.unshift({

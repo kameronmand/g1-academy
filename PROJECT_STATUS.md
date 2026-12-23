@@ -47,3 +47,7 @@ Next action for the owner is to activate the administrator card and privately gi
 ## Invitation update · 23 December 2026
 
 The deployed family page already normalizes usernames to lowercase. Users cannot rename themselves. The new migration accepts five-character invitation handles. The local database tests exercised activation, invalid lengths, permission checks, replay, marking and isolation. Rotated only the two unclaimed learner invitations and confirmed both previous codes no longer resolve. The administrator invitation is unchanged. No learner accounts were activated. Keep the replacement cards private. The reported 600-item submission is awaiting transfer. Continue on a separate review branch and do not send unreviewed content to either deployment or the live database.
+
+## Pending intake branch · 23 December 2026
+
+Branch review/g1-600-pending is based on work. See review/INTEGRATION.md. The source ZIP is missing. Synthetic scale checks passed using 600 temporary additions in PGlite and two Chromium mobile profiles. The branch includes a proposed mock rotation migration. It has not been deployed. Next inspect the actual submission, keep all additions pending and update the draft PR with the real results. Neither production bank has changed.
