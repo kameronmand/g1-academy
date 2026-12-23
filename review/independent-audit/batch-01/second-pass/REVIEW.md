@@ -2,8 +2,14 @@
 
 ChatGPT, independent AI content review. All entries accessed and reviewed 2026-12-22 in Toronto. Each heading identifies the stable application key, decision, difficulty and keyed answer. Letters refer to stored keys before display shuffling. Source codes below resolve to official pages. Locator text describes the relevant sign or rule. Ontario handbook and e-Laws evidence came from indexed official text, including image descriptions. Direct opening of the Signs page failed. These checks do not establish exact print colours or manufacturing compliance.
 
+V and W are the Ministry’s Ontario Traffic Manual, Book 5 (December 2021) and Book 6 (July 2001), hosted by the Ontario Traffic Council. Used for symbol and layout comparisons. Current law and driver guidance govern.
+
 The draft baseline is review/pending/questions.json at 54972d863018fc8536b3b213b6f04cbfd1d46e44. Compare the same ID in questions.json. The complete field changes in decisions.json are reversible. Review status and date apply to the reviewed copy only. Artwork provenance and reuse conditions are in VISUALS.md.
 
+- [V](https://ontario-traffic-council.s3.amazonaws.com/uploads/2023/01/OTM-Book-5-Regulatory-Signs-Dec-2021-Final.pdf)
+- [W](https://ontario-traffic-council.s3.amazonaws.com/uploads/2023/01/OTM-Book-6-Warning-Signs.pdf.pdf)
+- [O](https://www.ontario.ca/page/high-occupancy-vehicle-hov-lanes)
+- [F](https://www.ontario.ca/laws/regulation/150402)
 - [S](https://www.ontario.ca/document/official-mto-drivers-handbook/signs)
 - [H](https://www.ontario.ca/laws/statute/90h08)
 - [R](https://www.ontario.ca/laws/regulation/900615)
@@ -43,7 +49,7 @@ S · Sign shapes / yield · H 138 · R 17
 **C — Give way to traffic in the intersection or approaching closely enough to pose a hazard**  
 The inverted triangle gives priority to conflicting traffic. The other choices describe a stop, school warning and railway crossing.
 
-**Edit** — The original SVG had no outer white rim. Remove the shape cue from the question so the sign does the work.
+**Edit** — The supplied SVG had no outer white rim. Remove the shape cue from the question so the sign does the work.
 
 **Artwork** — New yield-bordered • Inverted equilateral triangle with a white centre, broad red band and white outer rim. Original yield retained in production.
 
@@ -101,12 +107,12 @@ The slash cancels the left movement. Straight, U-turn and right-on-red restricti
 
 ## on-056@1 · Corrected · Level 2
 
-S · Regulatory signs / no left turn
+S · Regulatory signs / no left turn · V Rb-79R
 
 **D — Use another legal route**  
 The left turn is barred now. An empty street, signalling and stopping first do not suspend the timed restriction.
 
-**Edit** — Simple reverse lookup gave away the movement. Test a time-limited ban.
+**Edit** — Simple reverse lookup gave away the movement. Test a time-limited ban. The Ontario no-right-on-red symbol is above the red signal illustration. Correct the relative position.
 
 ## on-057@1 · Approved · Level 1
 
@@ -115,12 +121,14 @@ S · Regulatory signs / no straight through
 **B — Through traffic is prohibited**  
 The through arrow prohibits crossing straight ahead. Each distractor describes a different turning movement.
 
-## on-058@1 · Approved · Level 2
+## on-058@1 · Corrected · Level 2
 
-S · Regulatory signs / no straight through
+S · Regulatory signs / no straight through · V Rb-79R
 
 **C — A crossed-out arrow pointing straight ahead**  
 Only the straight arrow rules out continuing directly across. The other symbols constrain U-turns, right on red or left turns.
+
+**Edit** — The Ontario no-right-on-red symbol is above the red signal illustration. Correct the relative position.
 
 ## on-059@1 · Approved · Level 1
 
@@ -129,28 +137,32 @@ S · Regulatory signs / no U-turn
 **A — Reversing direction by a U-turn is prohibited**  
 The hooked arrow returns to the opposite direction. None of the straight, left or conditional right restrictions describes that path.
 
-## on-060@1 · Approved · Level 2
+## on-060@1 · Corrected · Level 2
 
-S · Regulatory signs / no U-turn
+S · Regulatory signs / no U-turn · V Rb-79R
 
 **D — A red slash through an arrow curving back on itself**  
 A single turn back along the same road is a U-turn. The other signs depict straight travel, a normal left or a conditional right.
 
-## on-061@1 · Approved · Level 1
+**Edit** — The Ontario no-right-on-red symbol is above the red signal illustration. Correct the relative position.
 
-S · Regulatory signs / no right on red · L red light
+## on-061@1 · Corrected · Level 1
+
+S · Regulatory signs / no right on red · L red light · V Rb-79R
 
 **C — A right turn on red is prohibited**  
 The red signal qualifies the right turn. Through travel, left turns and U-turns use different signs.
 
+**Edit** — The Ontario no-right-on-red symbol is above the red signal illustration. Correct the relative position.
+
 ## on-062@1 · Corrected · Level 2
 
-S · Regulatory signs / no right on red · L red light
+S · Regulatory signs / no right on red · L red light · V Rb-79R
 
 **C — Wait for a signal permitting the turn and check again before turning**  
 The symbol forbids turning on red even after stopping. Waiting briefly, yielding or using the signal alone cannot lift it.
 
-**Edit** — Looking only to the right is unsafe. Check the whole intersection and ask what to do.
+**Edit** — Looking only to the right is unsafe. Check the whole intersection and ask what to do. The Ontario no-right-on-red symbol is above the red signal illustration. Correct the relative position.
 
 ## on-063@1 · Approved · Level 1
 
@@ -188,7 +200,7 @@ Leftward flow comes from the right. A rightward arrow reverses it, a centre lane
 
 ## on-067@1 · Corrected · Level 1
 
-S · Regulatory signs / keep right of island
+S · Regulatory signs / keep right of island · V Rb-25R
 
 **B — Pass the obstruction on its right**  
 Pass to the right of the island. The sign does not indicate shared turns, one-way travel or no entry.
@@ -197,7 +209,7 @@ Pass to the right of the island. The sign does not indicate shared turns, one-wa
 
 ## on-068@1 · Approved · Level 2
 
-S · Regulatory signs / keep right of island
+S · Regulatory signs / keep right of island · V Rb-25R
 
 **D — A keep-right arrow angled past an island symbol**  
 The keep-right arrow shows how to pass the refuge. The disc prohibits entry, the horizontal arrow gives flow and the paired arrows mark shared left turns.
@@ -347,7 +359,7 @@ S · Regulatory signs / accessible space · P individual permits
 **A — A valid accessible parking permit**  
 Only a valid displayed permit addresses use of this space. A health card, receipt or appointment letter cannot replace it.
 
-**Edit** — The original repeated the permit name and omitted who can use an individual permit. Test the display requirement.
+**Edit** — The draft repeated the permit name and omitted who can use an individual permit. Test the display requirement.
 
 ## on-086@1 · Corrected · Level 2
 
@@ -419,4 +431,148 @@ S · Regulatory signs / school speed when flashing · R WHEN FLASHING tab
 The flashing display governs even when no child is visible. A higher general limit, personal judgement and school dismissal time cannot displace it.
 
 **Edit** — A second label match gave little practice. Apply the flashing condition with no visible children.
+
+## on-095@1 · Corrected · Level 1
+
+S · Regulatory signs / mandatory left · V Rb-41
+
+**B — Turn left**  
+A single left arrow permits only the left turn. It is neither a vehicle restriction nor a choice of movements.
+
+**Edit** — One symbol is direct recall. Use alternatives about the same movement. Difficulty adjusted to direct recognition.
+
+## on-096@1 · Corrected · Level 2
+
+S · Regulatory signs / mandatory left · V Rb-41
+
+**B — Turn left safely and find another route**  
+The left turn respects the lane and avoids a dangerous lane change. Going straight, stopping to force entry or cutting across traffic does neither.
+
+**Edit** — The original used a reserved lane as a potentially competing reason to move. Test a missed lane change with no safe gap. Difficulty adjusted to application of one rule.
+
+## on-097@1 · Corrected · Level 1
+
+S · Regulatory signs / combined arrows · V Rb-44
+
+**C — Continue ahead or turn right**  
+The two directions shown are the available movements. A left turn or restrictions by occupancy or vehicle type require different markings.
+
+**Edit** — Direct recognition of a combined arrow. Difficulty adjusted to direct recognition.
+
+## on-098@1 · Corrected · Level 2
+
+S · Regulatory signs / combined arrows · V Rb-44
+
+**B — A combined straight and right arrow**  
+The straight and right branches both matter. Single arrows each omit one choice and a left branch would permit the wrong turn.
+
+**Edit** — The sign description repeated the desired direction and mixed vehicle classes with movements. Use alternative arrow patterns. Difficulty adjusted to application of one rule.
+
+## on-099@1 · Corrected · Level 1
+
+S · Regulatory signs / reserved classes · V §12.1 Rb-85 and Rb-87
+
+**A — The lane is reserved for buses when the restriction applies**  
+Only the bus class is shown. A diamond alone does not admit carpools or designate turning movements.
+
+**Edit** — There was no stated time panel to support a posted period. Identify the class without implying a time limit. Difficulty adjusted to direct recognition.
+
+## on-100@1 · Corrected · Level 3
+
+S · Regulatory signs / bus reservation · V §12.1 Rb-87
+
+**D — No, the bus-only restriction is in effect**  
+It is within the posted hours and only buses qualify. Passenger count, proximity to a bus and absence of a bus do not authorize through travel.
+
+**Edit** — Transit-only wording inferred more than a bus pictogram establishes. Combine time and class without relying on local turning exceptions.
+
+## on-101@1 · Corrected · Level 1
+
+S · Regulatory signs / three-person reservation · V Rb-88 · O eligibility
+
+**D — At least three people in total, including the driver**  
+Three is a minimum including the driver. It is neither a cap, a clock time nor a requirement for three additional passengers.
+
+**Edit** — Use the Ontario educational tab instead of implying that every vehicle symbol carries the text 3+. Difficulty adjusted to direct recognition.
+
+## on-102@1 · Corrected · Level 3
+
+S · Regulatory signs / three-person reservation · V §12.1 Rb-88 · O eligibility
+
+**B — The outward trip only**  
+One driver plus two riders meets three. After one leaves only two remain. The return trip is separate, and the driver counts both times.
+
+**Edit** — Only one option in the draft gave a numerical minimum. Apply the rule to changing occupancy.
+
+## on-103@1 · Corrected · Level 1
+
+S · Regulatory signs / community safety zone · H 214.1
+
+**D — Certain traffic offences carry higher fines**  
+Applicable offences can carry higher fines. A crossover, a school bus loading zone and a bus re-entry reminder have different purposes.
+
+**Edit** — The original pedestrian choice could also be sound safety advice in this zone. Ask specifically about penalties.
+
+## on-104@1 · Approved · Level 2
+
+S · Regulatory signs / community safety zone · H 214.1
+
+**D — A COMMUNITY SAFETY ZONE sign**  
+The community designation connects heightened local risk with increased fines. The other signs identify crossing, school loading or transit re-entry duties.
+
+## on-105@1 · Corrected · Level 1
+
+S · Regulatory signs / school bus loading zone · H 175(6), (8), (13) · R 29
+
+**D — The bus loads or unloads without the alternating red lights and stop arm**  
+The designated zone explains boarding without the ordinary red signals or arm. A community penalty, transit re-entry and crossover are distinct controls.
+
+**Edit** — Preparing to stop for people is sensible here too. Focus the alternatives on school bus operation.
+
+## on-106@1 · Corrected · Level 2
+
+S · Regulatory signs / school bus loading zone · H 175(13) · R 29
+
+**D — A SCHOOL BUS LOADING ZONE sign**  
+Only a designated loading zone explains that special procedure. The other signs concern fines, re-entry and pedestrians.
+
+**Edit** — The absence of lights alone cannot identify a zone. State that the special procedure is authorized.
+
+## on-107@1 · Corrected · Level 2
+
+S · Regulatory signs / transit re-entry · H 142.1(1)–(3)
+
+**A — Yield and make space for the bus**  
+The adjacent driver yields to the signalling bus. There is no requirement to wait for signal cancellation, no general priority over it and no need to wait for it to enter first.
+
+**Edit** — The draft did not specify the adjacent lane or distinguish a signal from merely being stopped. Difficulty adjusted to application of one rule.
+
+## on-108@1 · Corrected · Level 2
+
+S · Regulatory signs / transit re-entry · H 142.1(1)–(3)
+
+**C — Signalling to re-enter your lane**  
+A re-entry signal is the trigger. Doors, hazard flashers or a bus merely sitting in the bay do not indicate the required return to traffic.
+
+**Edit** — The action that activates the reminder was missing. Contrast relevant cues.
+
+## on-109@1 · Corrected · Level 2
+
+S · Regulatory signs / pedestrian crossover · H 140(1)
+
+**C — Stop before the crossover and wait until the pedestrian is off the roadway**  
+Waiting for the whole roadway is essential. Slowing alone, clearing one lane and waiting for a signal from the pedestrian fall short.
+
+**Edit** — The original only said to prepare to stop. State the mandatory stop and full-road clearance rule. Difficulty adjusted to application of one rule.
+
+## on-110@1 · Corrected · Level 2
+
+S · Regulatory signs / pedestrian crossover · M crossover markings · F Type A · H 140(1)
+
+**D — Once the pedestrian has left the roadway and it is safe**  
+The person remains on the roadway. Clearing your path, reaching the centre and moving slowly do not authorize proceeding.
+
+**Edit** — The original just named the facility. Test the common mistake of proceeding as soon as one lane clears.
+
+**Artwork** — qa-pedestrian • Paired bars and X markings match Type A in principle. Spacing compressed, roadside sign faces and lights not depicted. Use only as a schematic.
 

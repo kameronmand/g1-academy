@@ -7,14 +7,14 @@
   "reviewer": "ChatGPT • independent educational review (AI)",
   "time_zone": "America/Toronto",
   "resume": "Read ../../REVIEW_PROGRESS.json for other batches. Resume this pass only if incomplete.",
-  "reviewed": 48,
-  "next_id": "on-095",
+  "reviewed": 64,
+  "next_id": "on-111",
   "batches": [
     {
       "batch": 1,
       "first": "on-047",
       "last": "on-146",
-      "reviewed": 48
+      "reviewed": 64
     }
   ],
   "questions": [
@@ -134,7 +134,7 @@
       "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
       "review_date": "2026-12-22",
       "outstanding_issues": [],
-      "locator": "S · Regulatory signs / no left turn",
+      "locator": "S · Regulatory signs / no left turn · V Rb-79R",
       "version": 1,
       "editorial_revision": 2
     },
@@ -154,13 +154,13 @@
       "id": "on-058",
       "batch": 1,
       "status": "reviewed",
-      "decision": "Approved",
+      "decision": "Corrected",
       "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
       "review_date": "2026-12-22",
       "outstanding_issues": [],
-      "locator": "S · Regulatory signs / no straight through",
+      "locator": "S · Regulatory signs / no straight through · V Rb-79R",
       "version": 1,
-      "editorial_revision": 1
+      "editorial_revision": 2
     },
     {
       "id": "on-059",
@@ -178,25 +178,25 @@
       "id": "on-060",
       "batch": 1,
       "status": "reviewed",
-      "decision": "Approved",
+      "decision": "Corrected",
       "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
       "review_date": "2026-12-22",
       "outstanding_issues": [],
-      "locator": "S · Regulatory signs / no U-turn",
+      "locator": "S · Regulatory signs / no U-turn · V Rb-79R",
       "version": 1,
-      "editorial_revision": 1
+      "editorial_revision": 2
     },
     {
       "id": "on-061",
       "batch": 1,
       "status": "reviewed",
-      "decision": "Approved",
+      "decision": "Corrected",
       "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
       "review_date": "2026-12-22",
       "outstanding_issues": [],
-      "locator": "S · Regulatory signs / no right on red · L red light",
+      "locator": "S · Regulatory signs / no right on red · L red light · V Rb-79R",
       "version": 1,
-      "editorial_revision": 1
+      "editorial_revision": 2
     },
     {
       "id": "on-062",
@@ -206,7 +206,7 @@
       "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
       "review_date": "2026-12-22",
       "outstanding_issues": [],
-      "locator": "S · Regulatory signs / no right on red · L red light",
+      "locator": "S · Regulatory signs / no right on red · L red light · V Rb-79R",
       "version": 1,
       "editorial_revision": 2
     },
@@ -266,7 +266,7 @@
       "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
       "review_date": "2026-12-22",
       "outstanding_issues": [],
-      "locator": "S · Regulatory signs / keep right of island",
+      "locator": "S · Regulatory signs / keep right of island · V Rb-25R",
       "version": 1,
       "editorial_revision": 2
     },
@@ -278,7 +278,7 @@
       "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
       "review_date": "2026-12-22",
       "outstanding_issues": [],
-      "locator": "S · Regulatory signs / keep right of island",
+      "locator": "S · Regulatory signs / keep right of island · V Rb-25R",
       "version": 1,
       "editorial_revision": 1
     },
@@ -597,178 +597,194 @@
     {
       "id": "on-095",
       "batch": 1,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "Corrected",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-22",
+      "outstanding_issues": [],
+      "locator": "S · Regulatory signs / mandatory left · V Rb-41",
+      "version": 1,
+      "editorial_revision": 2
     },
     {
       "id": "on-096",
       "batch": 1,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "Corrected",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-22",
+      "outstanding_issues": [],
+      "locator": "S · Regulatory signs / mandatory left · V Rb-41",
+      "version": 1,
+      "editorial_revision": 2
     },
     {
       "id": "on-097",
       "batch": 1,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "Corrected",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-22",
+      "outstanding_issues": [],
+      "locator": "S · Regulatory signs / combined arrows · V Rb-44",
+      "version": 1,
+      "editorial_revision": 2
     },
     {
       "id": "on-098",
       "batch": 1,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "Corrected",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-22",
+      "outstanding_issues": [],
+      "locator": "S · Regulatory signs / combined arrows · V Rb-44",
+      "version": 1,
+      "editorial_revision": 2
     },
     {
       "id": "on-099",
       "batch": 1,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "Corrected",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-22",
+      "outstanding_issues": [],
+      "locator": "S · Regulatory signs / reserved classes · V §12.1 Rb-85 and Rb-87",
+      "version": 1,
+      "editorial_revision": 2
     },
     {
       "id": "on-100",
       "batch": 1,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "Corrected",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-22",
+      "outstanding_issues": [],
+      "locator": "S · Regulatory signs / bus reservation · V §12.1 Rb-87",
+      "version": 1,
+      "editorial_revision": 2
     },
     {
       "id": "on-101",
       "batch": 1,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "Corrected",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-22",
+      "outstanding_issues": [],
+      "locator": "S · Regulatory signs / three-person reservation · V Rb-88 · O eligibility",
+      "version": 1,
+      "editorial_revision": 2
     },
     {
       "id": "on-102",
       "batch": 1,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "Corrected",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-22",
+      "outstanding_issues": [],
+      "locator": "S · Regulatory signs / three-person reservation · V §12.1 Rb-88 · O eligibility",
+      "version": 1,
+      "editorial_revision": 2
     },
     {
       "id": "on-103",
       "batch": 1,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "Corrected",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-22",
+      "outstanding_issues": [],
+      "locator": "S · Regulatory signs / community safety zone · H 214.1",
+      "version": 1,
+      "editorial_revision": 2
     },
     {
       "id": "on-104",
       "batch": 1,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "Approved",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-22",
+      "outstanding_issues": [],
+      "locator": "S · Regulatory signs / community safety zone · H 214.1",
+      "version": 1,
+      "editorial_revision": 1
     },
     {
       "id": "on-105",
       "batch": 1,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "Corrected",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-22",
+      "outstanding_issues": [],
+      "locator": "S · Regulatory signs / school bus loading zone · H 175(6), (8), (13) · R 29",
+      "version": 1,
+      "editorial_revision": 2
     },
     {
       "id": "on-106",
       "batch": 1,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "Corrected",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-22",
+      "outstanding_issues": [],
+      "locator": "S · Regulatory signs / school bus loading zone · H 175(13) · R 29",
+      "version": 1,
+      "editorial_revision": 2
     },
     {
       "id": "on-107",
       "batch": 1,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "Corrected",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-22",
+      "outstanding_issues": [],
+      "locator": "S · Regulatory signs / transit re-entry · H 142.1(1)–(3)",
+      "version": 1,
+      "editorial_revision": 2
     },
     {
       "id": "on-108",
       "batch": 1,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "Corrected",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-22",
+      "outstanding_issues": [],
+      "locator": "S · Regulatory signs / transit re-entry · H 142.1(1)–(3)",
+      "version": 1,
+      "editorial_revision": 2
     },
     {
       "id": "on-109",
       "batch": 1,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "Corrected",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-22",
+      "outstanding_issues": [],
+      "locator": "S · Regulatory signs / pedestrian crossover · H 140(1)",
+      "version": 1,
+      "editorial_revision": 2
     },
     {
       "id": "on-110",
       "batch": 1,
-      "status": "unreviewed",
-      "decision": null,
-      "source": null,
-      "review_date": null,
-      "outstanding_issues": [
-        "Independent review pending"
-      ]
+      "status": "reviewed",
+      "decision": "Corrected",
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "review_date": "2026-12-22",
+      "outstanding_issues": [],
+      "locator": "S · Regulatory signs / pedestrian crossover · M crossover markings · F Type A · H 140(1)",
+      "version": 1,
+      "editorial_revision": 2
     },
     {
       "id": "on-111",
@@ -1168,9 +1184,9 @@
     }
   ],
   "scope": "Independent second pass on on-047 through on-146 only",
-  "share_of_600_percent": 8.0,
+  "share_of_600_percent": 10.67,
   "decision_counts": {
-    "Corrected": 29,
-    "Approved": 19
+    "Corrected": 47,
+    "Approved": 17
   }
 }

@@ -66,7 +66,7 @@
     "locator": "S · Sign shapes / yield · H 138 · R 17",
     "key": "c",
     "rationale": "The inverted triangle gives priority to conflicting traffic. The other choices describe a stop, school warning and railway crossing.",
-    "issue_and_reason": "The original SVG had no outer white rim. Remove the shape cue from the question so the sign does the work.",
+    "issue_and_reason": "The supplied SVG had no outer white rim. Remove the shape cue from the question so the sign does the work.",
     "changed_fields": [
       "prompt",
       "options",
@@ -242,10 +242,10 @@
     "decision": "Corrected",
     "review_date": "2026-12-22",
     "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "locator": "S · Regulatory signs / no left turn",
+    "locator": "S · Regulatory signs / no left turn · V Rb-79R",
     "key": "d",
     "rationale": "The left turn is barred now. An empty street, signalling and stopping first do not suspend the timed restriction.",
-    "issue_and_reason": "Simple reverse lookup gave away the movement. Test a time-limited ban.",
+    "issue_and_reason": "Simple reverse lookup gave away the movement. Test a time-limited ban. The Ontario no-right-on-red symbol is above the red signal illustration. Correct the relative position.",
     "changed_fields": [
       "prompt",
       "options",
@@ -289,16 +289,32 @@
   },
   {
     "id": "on-058",
-    "decision": "Approved",
+    "decision": "Corrected",
     "review_date": "2026-12-22",
     "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "locator": "S · Regulatory signs / no straight through",
+    "locator": "S · Regulatory signs / no straight through · V Rb-79R",
     "key": "c",
     "rationale": "Only the straight arrow rules out continuing directly across. The other symbols constrain U-turns, right on red or left turns.",
-    "issue_and_reason": null,
-    "changed_fields": [],
-    "original": {},
-    "revised": {},
+    "issue_and_reason": "The Ontario no-right-on-red symbol is above the red signal illustration. Correct the relative position.",
+    "changed_fields": [
+      "options"
+    ],
+    "original": {
+      "options": {
+        "a": "A red slash through an arrow curving back on itself",
+        "b": "A crossed-out right arrow beside a red traffic light symbol",
+        "c": "A crossed-out arrow pointing straight ahead",
+        "d": "A left arrow crossed by a red slash"
+      }
+    },
+    "revised": {
+      "options": {
+        "a": "A red slash through an arrow curving back on itself",
+        "b": "A crossed-out right arrow above a red traffic light symbol",
+        "c": "A crossed-out arrow pointing straight ahead",
+        "d": "A left arrow crossed by a red slash"
+      }
+    },
     "visual": null
   },
   {
@@ -317,30 +333,52 @@
   },
   {
     "id": "on-060",
-    "decision": "Approved",
+    "decision": "Corrected",
     "review_date": "2026-12-22",
     "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "locator": "S · Regulatory signs / no U-turn",
+    "locator": "S · Regulatory signs / no U-turn · V Rb-79R",
     "key": "d",
     "rationale": "A single turn back along the same road is a U-turn. The other signs depict straight travel, a normal left or a conditional right.",
-    "issue_and_reason": null,
-    "changed_fields": [],
-    "original": {},
-    "revised": {},
+    "issue_and_reason": "The Ontario no-right-on-red symbol is above the red signal illustration. Correct the relative position.",
+    "changed_fields": [
+      "options"
+    ],
+    "original": {
+      "options": {
+        "a": "A crossed-out right arrow beside a red traffic light symbol",
+        "b": "A left arrow crossed by a red slash",
+        "c": "A crossed-out arrow pointing straight ahead",
+        "d": "A red slash through an arrow curving back on itself"
+      }
+    },
+    "revised": {
+      "options": {
+        "a": "A crossed-out right arrow above a red traffic light symbol",
+        "b": "A left arrow crossed by a red slash",
+        "c": "A crossed-out arrow pointing straight ahead",
+        "d": "A red slash through an arrow curving back on itself"
+      }
+    },
     "visual": null
   },
   {
     "id": "on-061",
-    "decision": "Approved",
+    "decision": "Corrected",
     "review_date": "2026-12-22",
     "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "locator": "S · Regulatory signs / no right on red · L red light",
+    "locator": "S · Regulatory signs / no right on red · L red light · V Rb-79R",
     "key": "c",
     "rationale": "The red signal qualifies the right turn. Through travel, left turns and U-turns use different signs.",
-    "issue_and_reason": null,
-    "changed_fields": [],
-    "original": {},
-    "revised": {},
+    "issue_and_reason": "The Ontario no-right-on-red symbol is above the red signal illustration. Correct the relative position.",
+    "changed_fields": [
+      "prompt"
+    ],
+    "original": {
+      "prompt": "What does a crossed-out right arrow beside a red traffic light symbol mean on an Ontario road?"
+    },
+    "revised": {
+      "prompt": "What does a crossed-out right arrow above a red traffic light symbol mean on an Ontario road?"
+    },
     "visual": null
   },
   {
@@ -348,10 +386,10 @@
     "decision": "Corrected",
     "review_date": "2026-12-22",
     "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "locator": "S · Regulatory signs / no right on red · L red light",
+    "locator": "S · Regulatory signs / no right on red · L red light · V Rb-79R",
     "key": "c",
     "rationale": "The symbol forbids turning on red even after stopping. Waiting briefly, yielding or using the signal alone cannot lift it.",
-    "issue_and_reason": "Looking only to the right is unsafe. Check the whole intersection and ask what to do.",
+    "issue_and_reason": "Looking only to the right is unsafe. Check the whole intersection and ask what to do. The Ontario no-right-on-red symbol is above the red signal illustration. Correct the relative position.",
     "changed_fields": [
       "prompt",
       "options",
@@ -368,7 +406,7 @@
       "explanation": "An empty road does not cancel a posted turn restriction on red."
     },
     "revised": {
-      "prompt": "You have stopped at a steady red light. A sign shows a crossed-out right arrow beside a red signal. The whole intersection looks clear. What should you do to turn right?",
+      "prompt": "You have stopped at a steady red light. A sign shows a crossed-out right arrow above a red signal. The whole intersection looks clear. What should you do to turn right?",
       "options": {
         "a": "Turn after a second stop",
         "b": "Turn once you have signalled",
@@ -481,7 +519,7 @@
     "decision": "Corrected",
     "review_date": "2026-12-22",
     "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "locator": "S · Regulatory signs / keep right of island",
+    "locator": "S · Regulatory signs / keep right of island · V Rb-25R",
     "key": "b",
     "rationale": "Pass to the right of the island. The sign does not indicate shared turns, one-way travel or no entry.",
     "issue_and_reason": "The stem named the answer. Describe the arrow relative to the object.",
@@ -501,7 +539,7 @@
     "decision": "Approved",
     "review_date": "2026-12-22",
     "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "locator": "S · Regulatory signs / keep right of island",
+    "locator": "S · Regulatory signs / keep right of island · V Rb-25R",
     "key": "d",
     "rationale": "The keep-right arrow shows how to pass the refuge. The disc prohibits entry, the horizontal arrow gives flow and the paired arrows mark shared left turns.",
     "issue_and_reason": null,
@@ -804,7 +842,7 @@
       "explanation": "Read the times and any duration limit together with the arrows defining the parking area."
     },
     "revised": {
-      "prompt": "A green P sign permits parking from 9 a.m. to 4 p.m. for up to one hour. A second sign prohibits parking from 4 to 6 p.m. You arrive at 3:15 p.m. What is the latest time you may stay before moving?",
+      "prompt": "A green P sign permits parking from 9 a.m. to 4 p.m. for up to one hour. A second sign prohibits parking from 4 to 6 p.m. You arrive at 3:15 p.m. When does your permission to park end?",
       "options": {
         "a": "5:15 p.m.",
         "b": "4:15 p.m.",
@@ -973,7 +1011,7 @@
     "locator": "S · Regulatory signs / accessible space · P individual permits",
     "key": "a",
     "rationale": "Only a valid displayed permit addresses use of this space. A health card, receipt or appointment letter cannot replace it.",
-    "issue_and_reason": "The original repeated the permit name and omitted who can use an individual permit. Test the display requirement.",
+    "issue_and_reason": "The draft repeated the permit name and omitted who can use an individual permit. Test the display requirement.",
     "changed_fields": [
       "prompt",
       "options",
@@ -1214,5 +1252,551 @@
       "explanation": "The displayed condition is met. The signed 30 km/h limit applies while the amber lights flash. Slow further if conditions require it."
     },
     "visual": null
+  },
+  {
+    "id": "on-095",
+    "decision": "Corrected",
+    "review_date": "2026-12-22",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "locator": "S · Regulatory signs / mandatory left · V Rb-41",
+    "key": "b",
+    "rationale": "A single left arrow permits only the left turn. It is neither a vehicle restriction nor a choice of movements.",
+    "issue_and_reason": "One symbol is direct recall. Use alternatives about the same movement. Difficulty adjusted to direct recognition.",
+    "changed_fields": [
+      "prompt",
+      "options",
+      "explanation",
+      "difficulty"
+    ],
+    "original": {
+      "prompt": "What does a single left-turn arrow above your lane on a mandatory lane sign mean on an Ontario road?",
+      "options": {
+        "a": "At least three occupants are required in an ordinary car",
+        "b": "Turn left from this lane",
+        "c": "The lane is reserved for buses during the posted period",
+        "d": "Continue ahead or turn right"
+      },
+      "explanation": "A single mandatory arrow limits the lane to that one direction.",
+      "difficulty": 2
+    },
+    "revised": {
+      "prompt": "A mandatory sign over your lane shows a single left-turn arrow. What movement must you make if you stay in the lane?",
+      "options": {
+        "a": "Go straight only",
+        "b": "Turn left",
+        "c": "Go straight or turn left",
+        "d": "Turn either left or right"
+      },
+      "explanation": "The single arrow restricts this lane to a left turn. A straight option would require another arrowhead.",
+      "difficulty": 1
+    },
+    "visual": null
+  },
+  {
+    "id": "on-096",
+    "decision": "Corrected",
+    "review_date": "2026-12-22",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "locator": "S · Regulatory signs / mandatory left · V Rb-41",
+    "key": "b",
+    "rationale": "The left turn respects the lane and avoids a dangerous lane change. Going straight, stopping to force entry or cutting across traffic does neither.",
+    "issue_and_reason": "The original used a reserved lane as a potentially competing reason to move. Test a missed lane change with no safe gap. Difficulty adjusted to application of one rule.",
+    "changed_fields": [
+      "prompt",
+      "options",
+      "explanation",
+      "difficulty"
+    ],
+    "original": {
+      "prompt": "You want to go straight. Which lane symbol obliges you to move out of that lane safely beforehand or take the left turn?",
+      "options": {
+        "a": "A sign with a diamond and a car marked 3+",
+        "b": "A single left-turn arrow above your lane on a mandatory lane sign",
+        "c": "A combined straight and right arrow on a lane-use sign",
+        "d": "A lane sign with a diamond and bus symbol only"
+      },
+      "explanation": "A single mandatory arrow limits the lane to that one direction.",
+      "difficulty": 3
+    },
+    "revised": {
+      "prompt": "You want to go straight but reach the intersection in a left-turn-only lane. The next lane is full and there is no safe gap. With a permitted left turn and a clear path, what should you do?",
+      "options": {
+        "a": "Go straight from this lane",
+        "b": "Turn left safely and find another route",
+        "c": "Stop in the intersection until someone lets you in",
+        "d": "Cut across the next lane before turning"
+      },
+      "explanation": "Follow the mandatory arrow. If you cannot change lanes safely in time, complete the permitted turn and adjust your route.",
+      "difficulty": 2
+    },
+    "visual": null
+  },
+  {
+    "id": "on-097",
+    "decision": "Corrected",
+    "review_date": "2026-12-22",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "locator": "S · Regulatory signs / combined arrows · V Rb-44",
+    "key": "c",
+    "rationale": "The two directions shown are the available movements. A left turn or restrictions by occupancy or vehicle type require different markings.",
+    "issue_and_reason": "Direct recognition of a combined arrow. Difficulty adjusted to direct recognition.",
+    "changed_fields": [
+      "difficulty"
+    ],
+    "original": {
+      "difficulty": 2
+    },
+    "revised": {
+      "difficulty": 1
+    },
+    "visual": null
+  },
+  {
+    "id": "on-098",
+    "decision": "Corrected",
+    "review_date": "2026-12-22",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "locator": "S · Regulatory signs / combined arrows · V Rb-44",
+    "key": "b",
+    "rationale": "The straight and right branches both matter. Single arrows each omit one choice and a left branch would permit the wrong turn.",
+    "issue_and_reason": "The sign description repeated the desired direction and mixed vehicle classes with movements. Use alternative arrow patterns. Difficulty adjusted to application of one rule.",
+    "changed_fields": [
+      "prompt",
+      "options",
+      "explanation",
+      "difficulty"
+    ],
+    "original": {
+      "prompt": "Which lane sign lets you choose between staying on this road and entering the road to your right?",
+      "options": {
+        "a": "A lane sign with a diamond and bus symbol only",
+        "b": "A combined straight and right arrow on a lane-use sign",
+        "c": "A sign with a diamond and a car marked 3+",
+        "d": "A single left-turn arrow above your lane on a mandatory lane sign"
+      },
+      "explanation": "Both arrowheads indicate allowed movements from that lane.",
+      "difficulty": 3
+    },
+    "revised": {
+      "prompt": "You may need to turn right at the next intersection, but you will continue straight if it is not your street. Which lane sign keeps both choices open?",
+      "options": {
+        "a": "A single straight arrow",
+        "b": "A combined straight and right arrow",
+        "c": "A combined straight and left arrow",
+        "d": "A single right arrow"
+      },
+      "explanation": "Both intended movements must appear on the sign. A right-only lane would force you to turn.",
+      "difficulty": 2
+    },
+    "visual": null
+  },
+  {
+    "id": "on-099",
+    "decision": "Corrected",
+    "review_date": "2026-12-22",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "locator": "S · Regulatory signs / reserved classes · V §12.1 Rb-85 and Rb-87",
+    "key": "a",
+    "rationale": "Only the bus class is shown. A diamond alone does not admit carpools or designate turning movements.",
+    "issue_and_reason": "There was no stated time panel to support a posted period. Identify the class without implying a time limit. Difficulty adjusted to direct recognition.",
+    "changed_fields": [
+      "prompt",
+      "options",
+      "explanation",
+      "difficulty"
+    ],
+    "original": {
+      "prompt": "How should a driver interpret a lane sign with a diamond and bus symbol only?",
+      "options": {
+        "a": "The lane is reserved for buses during the posted period",
+        "b": "At least three occupants are required in an ordinary car",
+        "c": "Turn left from this lane",
+        "d": "Continue ahead or turn right"
+      },
+      "explanation": "The symbol alongside the diamond identifies which vehicles may use the reserved lane.",
+      "difficulty": 2
+    },
+    "revised": {
+      "prompt": "A white diamond on black marks a reserved lane. A bus is the only vehicle symbol. What does this sign indicate?",
+      "options": {
+        "a": "The lane is reserved for buses when the restriction applies",
+        "b": "At least three occupants are required in an ordinary car",
+        "c": "Turn left from this lane",
+        "d": "Continue ahead or turn right"
+      },
+      "explanation": "Read the vehicle symbols and any time panel. A reservation can apply continuously or only at listed times.",
+      "difficulty": 1
+    },
+    "visual": null
+  },
+  {
+    "id": "on-100",
+    "decision": "Corrected",
+    "review_date": "2026-12-22",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "locator": "S · Regulatory signs / bus reservation · V §12.1 Rb-87",
+    "key": "d",
+    "rationale": "It is within the posted hours and only buses qualify. Passenger count, proximity to a bus and absence of a bus do not authorize through travel.",
+    "issue_and_reason": "Transit-only wording inferred more than a bus pictogram establishes. Combine time and class without relying on local turning exceptions.",
+    "changed_fields": [
+      "prompt",
+      "options",
+      "explanation"
+    ],
+    "original": {
+      "prompt": "Which sign excludes an ordinary car even if it carries four people because the lane is reserved solely for transit buses?",
+      "options": {
+        "a": "A combined straight and right arrow on a lane-use sign",
+        "b": "A sign with a diamond and a car marked 3+",
+        "c": "A single left-turn arrow above your lane on a mandatory lane sign",
+        "d": "A lane sign with a diamond and bus symbol only"
+      },
+      "explanation": "The symbol alongside the diamond identifies which vehicles may use the reserved lane."
+    },
+    "revised": {
+      "prompt": "A lane is reserved for buses only from 7 to 9 a.m. on weekdays. At 8 a.m. on Monday, can you use it to drive straight through in an ordinary car carrying four people?",
+      "options": {
+        "a": "Yes, because the car has four occupants",
+        "b": "Yes, if you follow a bus",
+        "c": "Yes, if no bus is in sight",
+        "d": "No, the bus-only restriction is in effect"
+      },
+      "explanation": "The restriction is active. High occupancy does not make a private car eligible for a bus-only lane."
+    },
+    "visual": null
+  },
+  {
+    "id": "on-101",
+    "decision": "Corrected",
+    "review_date": "2026-12-22",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "locator": "S · Regulatory signs / three-person reservation · V Rb-88 · O eligibility",
+    "key": "d",
+    "rationale": "Three is a minimum including the driver. It is neither a cap, a clock time nor a requirement for three additional passengers.",
+    "issue_and_reason": "Use the Ontario educational tab instead of implying that every vehicle symbol carries the text 3+. Difficulty adjusted to direct recognition.",
+    "changed_fields": [
+      "prompt",
+      "options",
+      "explanation",
+      "difficulty"
+    ],
+    "original": {
+      "prompt": "A car on a reserved-lane sign is marked 3+. What does the number mean for an ordinary car?",
+      "options": {
+        "a": "No more than three people including the driver",
+        "b": "The restriction starts at 3 p.m.",
+        "c": "At least three passengers besides the driver",
+        "d": "At least three occupants are required in an ordinary car"
+      },
+      "explanation": "Count everyone in the vehicle, including the driver, toward a posted occupancy minimum.",
+      "difficulty": 2
+    },
+    "revised": {
+      "prompt": "A local reserved-lane sign for cars says 3 OR MORE PERSONS. How do you count the people in a regular car?",
+      "options": {
+        "a": "No more than three people including the driver",
+        "b": "The restriction starts at 3 p.m.",
+        "c": "At least three passengers besides the driver",
+        "d": "At least three people in total, including the driver"
+      },
+      "explanation": "Count the driver and passengers. This local sign requires three people. Read the actual sign because other lanes can have different minimums.",
+      "difficulty": 1
+    },
+    "visual": null
+  },
+  {
+    "id": "on-102",
+    "decision": "Corrected",
+    "review_date": "2026-12-22",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "locator": "S · Regulatory signs / three-person reservation · V §12.1 Rb-88 · O eligibility",
+    "key": "b",
+    "rationale": "One driver plus two riders meets three. After one leaves only two remain. The return trip is separate, and the driver counts both times.",
+    "issue_and_reason": "Only one option in the draft gave a numerical minimum. Apply the rule to changing occupancy.",
+    "changed_fields": [
+      "prompt",
+      "options",
+      "explanation"
+    ],
+    "original": {
+      "prompt": "You have a driver and two passengers. Which signed carpool minimum have you just met?",
+      "options": {
+        "a": "A combined straight and right arrow on a lane-use sign",
+        "b": "A sign with a diamond and a car marked 3+",
+        "c": "A single left-turn arrow above your lane on a mandatory lane sign",
+        "d": "A lane sign with a diamond and bus symbol only"
+      },
+      "explanation": "Count everyone in the vehicle, including the driver, toward a posted occupancy minimum."
+    },
+    "revised": {
+      "prompt": "A local lane is reserved for cars carrying at least three people. You drive two friends there. One friend stays behind. On which trip does your car meet the minimum?",
+      "options": {
+        "a": "Both trips",
+        "b": "The outward trip only",
+        "c": "The return trip only",
+        "d": "Neither trip"
+      },
+      "explanation": "There are three people on the way there and two on the way back. The driver counts on each trip."
+    },
+    "visual": null
+  },
+  {
+    "id": "on-103",
+    "decision": "Corrected",
+    "review_date": "2026-12-22",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "locator": "S · Regulatory signs / community safety zone · H 214.1",
+    "key": "d",
+    "rationale": "Applicable offences can carry higher fines. A crossover, a school bus loading zone and a bus re-entry reminder have different purposes.",
+    "issue_and_reason": "The original pedestrian choice could also be sound safety advice in this zone. Ask specifically about penalties.",
+    "changed_fields": [
+      "prompt",
+      "options",
+      "explanation"
+    ],
+    "original": {
+      "prompt": "Which instruction or warning matches a COMMUNITY SAFETY ZONE sign?",
+      "options": {
+        "a": "Prepare to stop for people crossing the roadway",
+        "b": "Expect school buses to load without their usual red lights and stop arm",
+        "c": "Let the signalling bus return from its designated stop bay",
+        "d": "Expect higher fines for applicable traffic offences"
+      },
+      "explanation": "Community safety zones draw attention to local risks and carry increased penalties for applicable offences."
+    },
+    "revised": {
+      "prompt": "What does a COMMUNITY SAFETY ZONE sign tell you about penalties while the zone is in effect?",
+      "options": {
+        "a": "Only parking fines can increase",
+        "b": "Every traffic offence automatically doubles your demerit points",
+        "c": "Fines increase only if a pedestrian is injured",
+        "d": "Certain traffic offences carry higher fines"
+      },
+      "explanation": "The designation can increase fines for specified offences such as speeding. It does not establish one universal multiplier for every penalty."
+    },
+    "visual": null
+  },
+  {
+    "id": "on-104",
+    "decision": "Approved",
+    "review_date": "2026-12-22",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "locator": "S · Regulatory signs / community safety zone · H 214.1",
+    "key": "d",
+    "rationale": "The community designation connects heightened local risk with increased fines. The other signs identify crossing, school loading or transit re-entry duties.",
+    "issue_and_reason": null,
+    "changed_fields": [],
+    "original": {},
+    "revised": {},
+    "visual": null
+  },
+  {
+    "id": "on-105",
+    "decision": "Corrected",
+    "review_date": "2026-12-22",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "locator": "S · Regulatory signs / school bus loading zone · H 175(6), (8), (13) · R 29",
+    "key": "d",
+    "rationale": "The designated zone explains boarding without the ordinary red signals or arm. A community penalty, transit re-entry and crossover are distinct controls.",
+    "issue_and_reason": "Preparing to stop for people is sensible here too. Focus the alternatives on school bus operation.",
+    "changed_fields": [
+      "prompt",
+      "options",
+      "explanation"
+    ],
+    "original": {
+      "prompt": "What does a SCHOOL BUS LOADING ZONE sign tell you as you approach?",
+      "options": {
+        "a": "Expect higher fines for applicable traffic offences",
+        "b": "Let the signalling bus return from its designated stop bay",
+        "c": "Prepare to stop for people crossing the roadway",
+        "d": "Expect school buses to load without their usual red lights and stop arm"
+      },
+      "explanation": "This special loading area permits boarding without the usual stop arm and alternating red lights. Watch for children."
+    },
+    "revised": {
+      "prompt": "Which school bus procedure does a designated SCHOOL BUS LOADING ZONE sign identify?",
+      "options": {
+        "a": "Only the stop arm is used during boarding",
+        "b": "Only the alternating red lights are used",
+        "c": "Both the red lights and stop arm must be used for every pickup",
+        "d": "The bus loads or unloads without the alternating red lights and stop arm"
+      },
+      "explanation": "This special procedure applies in a designated loading zone. Watch for children and be ready to stop even when these signals are off."
+    },
+    "visual": null
+  },
+  {
+    "id": "on-106",
+    "decision": "Corrected",
+    "review_date": "2026-12-22",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "locator": "S · Regulatory signs / school bus loading zone · H 175(13) · R 29",
+    "key": "d",
+    "rationale": "Only a designated loading zone explains that special procedure. The other signs concern fines, re-entry and pedestrians.",
+    "issue_and_reason": "The absence of lights alone cannot identify a zone. State that the special procedure is authorized.",
+    "changed_fields": [
+      "prompt",
+      "explanation"
+    ],
+    "original": {
+      "prompt": "At a designated school pickup area you see children boarding with no red signals operating. Which sign explains this?",
+      "explanation": "This special loading area permits boarding without the usual stop arm and alternating red lights. Watch for children."
+    },
+    "revised": {
+      "prompt": "A school bus is lawfully loading students without its alternating red lights or stop arm in a specially designated area. Which sign marks that area?",
+      "explanation": "Look for the designated school bus loading zone. A school building by itself does not establish that exception."
+    },
+    "visual": null
+  },
+  {
+    "id": "on-107",
+    "decision": "Corrected",
+    "review_date": "2026-12-22",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "locator": "S · Regulatory signs / transit re-entry · H 142.1(1)–(3)",
+    "key": "a",
+    "rationale": "The adjacent driver yields to the signalling bus. There is no requirement to wait for signal cancellation, no general priority over it and no need to wait for it to enter first.",
+    "issue_and_reason": "The draft did not specify the adjacent lane or distinguish a signal from merely being stopped. Difficulty adjusted to application of one rule.",
+    "changed_fields": [
+      "prompt",
+      "options",
+      "explanation",
+      "difficulty"
+    ],
+    "original": {
+      "prompt": "Which meaning goes with a yield reminder on the rear of a transit bus?",
+      "options": {
+        "a": "Let the signalling bus return from its designated stop bay",
+        "b": "Expect higher fines for applicable traffic offences",
+        "c": "Prepare to stop for people crossing the roadway",
+        "d": "Expect school buses to load without their usual red lights and stop arm"
+      },
+      "explanation": "The rear sign addresses drivers approaching a bus that signals its return to traffic.",
+      "difficulty": 1
+    },
+    "revised": {
+      "prompt": "You are in the lane next to a bus bay. A transit bus with a rear yield reminder signals to re-enter your lane. You have room to respond safely. What must you do?",
+      "options": {
+        "a": "Yield and make space for the bus",
+        "b": "Maintain speed because the bus is stopped",
+        "c": "Stop until the bus cancels its signal",
+        "d": "Yield only if the bus has already entered your lane"
+      },
+      "explanation": "Yield to the signalling bus leaving the bay. The bus driver must also wait if you are too close to yield safely.",
+      "difficulty": 2
+    },
+    "visual": null
+  },
+  {
+    "id": "on-108",
+    "decision": "Corrected",
+    "review_date": "2026-12-22",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "locator": "S · Regulatory signs / transit re-entry · H 142.1(1)–(3)",
+    "key": "c",
+    "rationale": "A re-entry signal is the trigger. Doors, hazard flashers or a bus merely sitting in the bay do not indicate the required return to traffic.",
+    "issue_and_reason": "The action that activates the reminder was missing. Contrast relevant cues.",
+    "changed_fields": [
+      "prompt",
+      "options",
+      "explanation"
+    ],
+    "original": {
+      "prompt": "Which sign reminds approaching drivers to make room for a public bus pulling out of a dedicated bay?",
+      "options": {
+        "a": "A pedestrian crossover sign",
+        "b": "A SCHOOL BUS LOADING ZONE sign",
+        "c": "A yield reminder on the rear of a transit bus",
+        "d": "A COMMUNITY SAFETY ZONE sign"
+      },
+      "explanation": "The rear sign addresses drivers approaching a bus that signals its return to traffic."
+    },
+    "revised": {
+      "prompt": "You are driving in the lane beside a transit bus bay. Which action by a bus with a rear yield reminder calls for you to yield to its return?",
+      "options": {
+        "a": "Opening the doors for passengers",
+        "b": "Stopping fully inside the bay",
+        "c": "Signalling to re-enter your lane",
+        "d": "Remaining parked with hazard lights on"
+      },
+      "explanation": "The rear sign reminds you to yield when the bus signals to come back into the adjacent lane. The reminder alone does not mean a stationary bus is pulling out."
+    },
+    "visual": null
+  },
+  {
+    "id": "on-109",
+    "decision": "Corrected",
+    "review_date": "2026-12-22",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "locator": "S · Regulatory signs / pedestrian crossover · H 140(1)",
+    "key": "c",
+    "rationale": "Waiting for the whole roadway is essential. Slowing alone, clearing one lane and waiting for a signal from the pedestrian fall short.",
+    "issue_and_reason": "The original only said to prepare to stop. State the mandatory stop and full-road clearance rule. Difficulty adjusted to application of one rule.",
+    "changed_fields": [
+      "prompt",
+      "options",
+      "explanation",
+      "difficulty"
+    ],
+    "original": {
+      "prompt": "What does a pedestrian crossover sign mean on an Ontario road?",
+      "options": {
+        "a": "Let the signalling bus return from its designated stop bay",
+        "b": "Expect school buses to load without their usual red lights and stop arm",
+        "c": "Prepare to stop for people crossing the roadway",
+        "d": "Expect higher fines for applicable traffic offences"
+      },
+      "explanation": "The crossover sign marks a place where drivers must yield to crossing pedestrians.",
+      "difficulty": 1
+    },
+    "revised": {
+      "prompt": "A pedestrian is crossing at a signed pedestrian crossover. What must you do as you approach?",
+      "options": {
+        "a": "Slow down and drive behind the pedestrian",
+        "b": "Continue when the pedestrian leaves your lane",
+        "c": "Stop before the crossover and wait until the pedestrian is off the roadway",
+        "d": "Proceed as soon as the pedestrian waves"
+      },
+      "explanation": "Stop before entering the crossover. Wait until the pedestrian has left the roadway and the way is clear. Never pass a vehicle stopped at the crossover.",
+      "difficulty": 2
+    },
+    "visual": null
+  },
+  {
+    "id": "on-110",
+    "decision": "Corrected",
+    "review_date": "2026-12-22",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "locator": "S · Regulatory signs / pedestrian crossover · M crossover markings · F Type A · H 140(1)",
+    "key": "d",
+    "rationale": "The person remains on the roadway. Clearing your path, reaching the centre and moving slowly do not authorize proceeding.",
+    "issue_and_reason": "The original just named the facility. Test the common mistake of proceeding as soon as one lane clears.",
+    "changed_fields": [
+      "prompt",
+      "options",
+      "explanation"
+    ],
+    "original": {
+      "prompt": "A marked mid-block facility gives people on foot priority across the road. Which sign identifies it?",
+      "options": {
+        "a": "A COMMUNITY SAFETY ZONE sign",
+        "b": "A SCHOOL BUS LOADING ZONE sign",
+        "c": "A yield reminder on the rear of a transit bus",
+        "d": "A pedestrian crossover sign"
+      },
+      "explanation": "The crossover sign marks a place where drivers must yield to crossing pedestrians."
+    },
+    "revised": {
+      "prompt": "At the signed pedestrian crossover shown in this sketch, you have stopped. A pedestrian has walked past your lane but is still in the opposite lane. When may you go?",
+      "options": {
+        "a": "As soon as your lane is clear",
+        "b": "When the person passes the centre line",
+        "c": "Now, if you drive at walking speed",
+        "d": "Once the pedestrian has left the roadway and it is safe"
+      },
+      "explanation": "At a pedestrian crossover, wait for the pedestrian to clear the entire roadway. The X marks and paired lines illustrate one crossover layout."
+    },
+    "visual": "qa-pedestrian • Paired bars and X markings match Type A in principle. Spacing compressed, roadside sign faces and lights not depicted. Use only as a schematic."
   }
 ]

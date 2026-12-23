@@ -142,5 +142,53 @@
     "subcategory": "Speed and passing controls",
     "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
     "reference": "Regulatory signs"
+  },
+  "sign-a-single-left-turn-arrow-above-your-lane-on-a-mandator": {
+    "category": "Road signs",
+    "subcategory": "Lane restrictions",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "sign-a-combined-straight-and-right-arrow-on-a-lane-use-sign": {
+    "category": "Road signs",
+    "subcategory": "Lane restrictions",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "sign-a-lane-sign-with-a-diamond-and-bus-symbol-only": {
+    "category": "Road signs",
+    "subcategory": "Lane restrictions",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "sign-a-sign-with-a-diamond-and-a-car-marked-3": {
+    "category": "Road signs",
+    "subcategory": "Lane restrictions",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "sign-a-community-safety-zone-sign": {
+    "category": "Road signs",
+    "subcategory": "Special zones",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "sign-a-school-bus-loading-zone-sign": {
+    "category": "Road signs",
+    "subcategory": "Special zones",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "sign-a-yield-reminder-on-the-rear-of-a-transit-bus": {
+    "category": "Road signs",
+    "subcategory": "Special zones",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "sign-a-pedestrian-crossover-sign": {
+    "category": "Road signs",
+    "subcategory": "Special zones",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
   }
 }
