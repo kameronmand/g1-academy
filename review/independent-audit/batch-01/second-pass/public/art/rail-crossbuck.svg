@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-520 -520 1040 1040">
+  <g transform="rotate(45)">
+    <path fill="#c71b28" d="M-610 -100H-100V-610H100V-100H610V100H100V610H-100V100H-610Z"/>
+    <path fill="#fff" d="M-560 -50H-50V-560H50V-50H560V50H50V560H-50V50H-560Z"/>
+  </g>
+</svg>

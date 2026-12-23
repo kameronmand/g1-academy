@@ -1,0 +1,74 @@
+{
+  "sign-a-red-octagon": {
+    "category": "Road signs",
+    "subcategory": "Control signs",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Signs"
+  },
+  "sign-an-inverted-white-triangle-edged-in-red": {
+    "category": "Road signs",
+    "subcategory": "Control signs",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Signs"
+  },
+  "sign-a-white-x-outlined-in-red": {
+    "category": "Road signs",
+    "subcategory": "Control signs",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Signs"
+  },
+  "sign-a-fluorescent-yellow-green-pentagon-with-children": {
+    "category": "Road signs",
+    "subcategory": "Control signs",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Signs"
+  },
+  "sign-a-left-arrow-crossed-by-a-red-slash": {
+    "category": "Road signs",
+    "subcategory": "Restricted movements",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "sign-a-crossed-out-arrow-pointing-straight-ahead": {
+    "category": "Road signs",
+    "subcategory": "Restricted movements",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "sign-a-red-slash-through-an-arrow-curving-back-on-itself": {
+    "category": "Road signs",
+    "subcategory": "Restricted movements",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "sign-a-crossed-out-right-arrow-beside-a-red-traffic-light-s": {
+    "category": "Road signs",
+    "subcategory": "Restricted movements",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "sign-a-red-disc-with-a-white-horizontal-bar": {
+    "category": "Road signs",
+    "subcategory": "Direction and lane use",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "sign-a-black-and-white-one-way-arrow-pointing-left": {
+    "category": "Road signs",
+    "subcategory": "Direction and lane use",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "sign-a-keep-right-arrow-angled-past-an-island-symbol": {
+    "category": "Road signs",
+    "subcategory": "Direction and lane use",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "sign-two-opposing-left-turn-arrows-over-a-centre-lane": {
+    "category": "Road signs",
+    "subcategory": "Direction and lane use",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  }
+}
