@@ -1,20 +1,15 @@
-# G1 Academy — review handover (24 December 2026)
+# G1 Academy — final review handover (24 December 2026)
 
-**Handover only — do not merge into main or deploy.** Agent 1's final learning bank is present. Agents 2 and 3 have commissioning packages only; their final deliverables are outstanding. Project owner wants Codex to wait until all three final packages are reconciled. The second-pass archive is retained for provenance, superseded by Agent 1's final bank.
+**Implementation authorized in isolated staging only. Do not merge this branch or deploy it.** Base the implementation on the current `work` branch (reviewed HEAD `84ffc6eda7b7afecf054c248a17468c8f82f9446`), not main or this artifacts branch. Reconcile any changes to the actual current registry before applying the proposed import.
 
-All ZIPs preserve the exact original bytes. The final bank is split into two binary parts solely to accommodate the upload limit. In this directory, reconstruct it using Python 3 (portable across Windows/macOS/Linux):
+This public directory contains the exact original approved learning archive, exact final adaptive engine archive, practice integration data/concepts/asset/immutable-version crosswalk and general implementation contract. The original commissions and second-pass archive remain as provenance, superseded by final packages. **The reserved readiness bank is confidential, not in GitHub.** Obtain it from the owner via the PRIVATE combined ZIP. Never commit the private bundle, its readiness content, keys, assets, analysis, or review history to this public repository; extract outside the public repo and web root.
 
+## Recover and verify the exact ZIPs
+Run in this directory using Python 3:
 ```sh
 python -c "from pathlib import Path; p=Path('G1-FINAL-VERIFIED-BANK.zip'); p.write_bytes(b''.join(Path(str(p)+'.part-'+i).read_bytes() for i in ('00','01')))"
-python -c "import hashlib,zipfile; p='G1-FINAL-VERIFIED-BANK.zip'; assert hashlib.sha256(open(p,'rb').read()).hexdigest()=='9d72b544529d3b6045ca47eed77ce7c27207b47d850279e631fd3d906282a895'; assert zipfile.ZipFile(p).testzip() is None; print('Verified exact archive')"
+python -c "from pathlib import Path; p=Path('G1-Adaptive-Engine-Final.zip'); p.write_bytes(b''.join(Path(str(p)+'.part-'+i).read_bytes() for i in ('00','01','02')))"
+python -c "import hashlib,zipfile; d={'G1-FINAL-VERIFIED-BANK.zip':'9d72b544529d3b6045ca47eed77ce7c27207b47d850279e631fd3d906282a895','G1-Adaptive-Engine-Final.zip':'f68a27f15c64c29a6c89451702b520c32b9cdf02112a3774b05be76d2d327c5d','G1-Practice-Integration.zip':'1752d0eb84458be2d0452e6a4c7a8835c047f07065502bb96986383273f7fbf3'}; assert all(hashlib.sha256(open(p,'rb').read()).hexdigest()==h and zipfile.ZipFile(p).testzip() is None for p,h in d.items()); print('Verified exact archives')"
 ```
 
-The final archive contains 718 approved practice questions, complete audit history, excluded records and validator. Run its included validation after extracting; still reconcile against the live repository and final readiness/engine artifacts before integration. No official certification claimed.
-
-This repository is public. Do not commit the eventual unseen readiness assessment question/answer bank here; use a private repository or private server-side storage.
-
-SHA-256 of original ZIP files:
-- G1-FINAL-VERIFIED-BANK.zip: 9d72b544529d3b6045ca47eed77ce7c27207b47d850279e631fd3d906282a895
-- G1-Adaptive-Engine-Commission.zip: 0b80ea9be908c2227fb50ae5c38f37129bf4639d1e0c2f611a3d7ff76be25f5d
-- G1-Readiness-Commission.zip: 2fcb1ed7dc4eeef73768ddc679138a47c95877d4d7156781471d7ef57a7e7415
-- G1-Second-Pass-Examiner.zip: ad455b8534fc48a2cb88408277e3e23f0d99dae3402fef18de0701b4607254b9
+Read the practice integration ZIP's INTEGRATION-CONTRACT.md, IMPLEMENTATION-AND-ACCEPTANCE.md and RECONCILIATION.md. Owner's private combined package includes START-HERE.md and the full exact Codex prompt. Practice: 718 verified, 712 meet current two-variant gate before other checks; 246 existing published hashes preserved. Engine tests 34/34 and deterministic simulations rechecked. Learn Standard fixed spacing default + Targeted Practice adaptive option, shared history; ordinary balanced random mock; separate private readiness forms. No actual app/database changes made. Actual legal currency, live registry, integration/privacy tests and owner release approval remain required.
