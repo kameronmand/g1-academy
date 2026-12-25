@@ -57,6 +57,7 @@ import '@fontsource-variable/manrope/index.css'
 import './styles.css'
 
 const env = import.meta.env
+const readinessEnabled = import.meta.env.VITE_G1_READINESS === 'enabled'
 const family = import.meta.env.MODE === 'family'
 const demo = import.meta.env.MODE === 'demo'
 const api =
@@ -467,7 +468,7 @@ function App() {
                     </button>
                   ))}
                 </section>
-                {api && uid && (
+                {readinessEnabled && api && uid && (
                   <section className="panel">
                     <h2>Readiness assessment</h2>
                     <button onClick={() => go('Readiness')}>
@@ -484,10 +485,10 @@ function App() {
                 <Summary state={state} />
               </>
             )}
-            {at === 'Readiness' && api && uid && (
+            {readinessEnabled && at === 'Readiness' && api && uid && (
               <Readiness key={uid} api={api} home={() => go('Overview')} />
             )}
-            {at === 'Progress' && state.supervisor && state.student && api && (
+            {readinessEnabled && at === 'Progress' && state.supervisor && state.student && api && (
               <ReadinessSummary
                 key={state.student}
                 api={api}
