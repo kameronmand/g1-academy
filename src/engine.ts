@@ -1,9 +1,22 @@
+import release from '../content/release.json' with { type: 'json' }
 import topics from '../content/topics.json' with { type: 'json' }
 import data from '../content/questions.json' with { type: 'json' }
 import archive from '../content/archive.json' with { type: 'json' }
+export const practiceRelease = release.id
 export type Question = (typeof data)[number]
 export const key = (q: Question) => q.id + '@' + q.version
-export const bank = data.filter((q) => q.status === 'verified')
+const eligible = data.filter(
+  (q) => q.status === 'verified' && !Object.hasOwn(release.held, key(q)),
+)
+const variants = new Map<string, number>()
+for (const q of eligible)
+  variants.set(q.concept, (variants.get(q.concept) ?? 0) + 1)
+export const bank = eligible.filter(
+  (q) =>
+    !!import.meta.env?.VITE_G1_GUEST_SAMPLE ||
+    (variants.get(q.concept) ?? 0) >= 2,
+)
+
 export const lookup: Record<string, Question> = Object.fromEntries(
   [...data, ...archive].map((q) => [key(q), q]),
 )
@@ -22,6 +35,7 @@ export type Answer = {
   at?: number
   ms?: number
   prior?: boolean
+  revealed?: boolean
 }
 export type Score = {
   signs: number
@@ -44,6 +58,10 @@ export type Session = {
   answers: Record<string, Answer>
   score: Score | null
   settings: string
+  policy?: 'standard-1' | 'targeted-1' | 'mock-1'
+  goal?: number
+  reasons?: Record<string, string>
+  orders?: Record<string, string>
 }
 export type State = {
   alias: string
@@ -55,8 +73,11 @@ export type State = {
   now: number
 }
 export type Packet = {
-  action: 'load' | 'start' | 'save' | 'finish' | 'bookmark'
+  action: 'load' | 'start' | 'save' | 'finish' | 'bookmark' | 'extend'
   id?: string
+  position?: number
+  reveal?: boolean
+  filters?: { pool: string; category: string; concept: string }
   student?: string
   q?: string
   on?: boolean
@@ -66,7 +87,12 @@ export type Packet = {
   confidence?: string
   to?: number
   rev?: number
-} & Partial<Pick<Session, 'ids' | 'mode' | 'clock' | 'seconds' | 'settings'>>
+} & Partial<
+  Pick<
+    Session,
+    'ids' | 'mode' | 'clock' | 'seconds' | 'settings' | 'policy' | 'goal'
+  >
+>
 export const blank = (): State => ({
   alias: 'Guest',
   student: '',
@@ -124,12 +150,13 @@ export function local(old: State, p: Packet, now = Date.now()) {
     const { mode, seconds = 0, clock = 'Off', settings = '' } = p
     let ids = p.ids!
     if (mode === 'Mock') {
-      const prev = state.sessions.find((x) => x.mode === 'Mock')?.ids ?? []
       ids = ['signs', 'rules'].flatMap((section) =>
-        shuffle(bank.filter((q) => q.section === section).map(key))
-          .sort((a, b) => Number(prev.includes(a)) - Number(prev.includes(b)))
-          .slice(0, 20),
+        shuffle(bank.filter((q) => q.section === section).map(key)).slice(
+          0,
+          20,
+        ),
       )
+      if (ids.length !== 40) throw Error('A full balanced mock is unavailable')
     }
     state.sessions.unshift({
       id: p.id!,
@@ -169,6 +196,7 @@ export function local(old: State, p: Packet, now = Date.now()) {
       a.prior = state.sessions.some((x) => !!x.ended && !!x.answers[k])
       if (s.mode === 'Learn') a.ok = a.choice === lookup[k].correct
     }
+    if (s.mode === 'Learn' && p.reveal && !a.choice) a.revealed = true
     if (p.flag !== undefined) a.flag = p.flag
     if (p.confidence) a.confidence = p.confidence
     a.ms = (a.ms || 0) + (p.ms || 0)
@@ -223,6 +251,7 @@ export function mastery(rows: Attempt[], now: number) {
     delayed = false
   const successes = new Set<string>()
   for (const { k, a, s, ok, at } of rows) {
+    if (a.revealed) continue
     if (!ok) {
       lastWrong = at
       step = 0
@@ -244,7 +273,7 @@ export function mastery(rows: Attempt[], now: number) {
     if (at >= due) step = Math.min(step + 1, config.intervals.length)
     due = at + config.intervals[Math.max(0, step - 1)] * day
   }
-  const recent = rows.slice(-5)
+  const recent = rows.filter((row) => !row.a.revealed).slice(-5)
   const evidence: number[] = recent.map(({ ok, a, s }) =>
     !ok
       ? 0
@@ -285,7 +314,10 @@ export function analyse(state: State, now = state.now) {
           id,
           name: bank.find((q) => q.concept === id)!.subcategory,
           list,
-          ...mastery(list, now),
+          ...mastery(
+            list.filter((row) => row.s.mode !== 'Mock'),
+            now,
+          ),
         }
       })
       .sort((a, b) => a.strength - b.strength)
@@ -441,4 +473,11 @@ export function pool(
     eligible.sort((a, b) => rank(a) - rank(b))
   }
   return eligible
+}
+
+export function separateReviewedPair(eligible: string[]) {
+  const firstOfPair = eligible.find((k) => k === 'on-009@2' || k === 'on-163@2')
+  return eligible.filter(
+    (k) => (k !== 'on-009@2' && k !== 'on-163@2') || k === firstOfPair,
+  )
 }

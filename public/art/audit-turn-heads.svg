@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360">
+<rect width="480" height="360" fill="#e4eff5"/>
+<rect x="97" y="16" width="88" height="211" rx="13" fill="#103047"/>
+<rect x="295" y="16" width="88" height="278" rx="13" fill="#103047"/>
+<g fill="#28384a">
+<circle cx="141" cy="55" r="28" fill="#fa4249"/><circle cx="141" cy="122" r="28"/><circle cx="141" cy="189" r="28"/>
+<circle cx="339" cy="55" r="28"/><circle cx="339" cy="122" r="28"/><circle cx="339" cy="189" r="28" fill="#0f1f2c"/><circle cx="339" cy="256" r="28" fill="#0f1f2c"/>
+</g>
+<path d="M335 209V186H325L339 169L353 186H343V209Z M319 252H342V242L359 256L342 270V260H319Z" fill="#36efa0"/>
+<g font-family="Arial,sans-serif" font-weight="bold" font-size="19" fill="#103047" text-anchor="middle">
+<text x="141" y="256">Left turn</text>
+</g></svg>

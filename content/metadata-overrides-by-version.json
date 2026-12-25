@@ -1,0 +1,761 @@
+{
+  "on-001@2": {
+    "reviewed_key": "on-001@2",
+    "published_sha256": "88d7d3c1df04e0547a241991f42b40fc0f14de9fcfc8b9a9465377c646029d24",
+    "override": {
+      "reference": "Signs, opening STOP sign example. See HTA s. 136(1)."
+    }
+  },
+  "on-015@2": {
+    "reviewed_key": "on-015@2",
+    "published_sha256": "cbbead125b68bd5b67fc87f20b47323d286e66b4fe10c79da4b9d4017909de1d",
+    "override": {
+      "source": "https://www.ontario.ca/laws/statute/90h08",
+      "reference": "Highway Traffic Act, s. 1(1), definition of stop or stopping when prohibited"
+    }
+  },
+  "on-024@2": {
+    "reviewed_key": "on-024@2",
+    "published_sha256": "65a56454dce8f2503bf43519dfbc973eb320838ba33cf227ee702213fd32d739",
+    "override": {
+      "reference": "Flashing yellow light"
+    }
+  },
+  "on-037@2": {
+    "reviewed_key": "on-037@2",
+    "published_sha256": "0d3049287b280bd8eff7e55ee8c6be1580b01554cda3ff3618103a8af1ac76a6",
+    "override": {
+      "source": "https://www.ontario.ca/laws/regulation/940340",
+      "reference": "O. Reg. 340/94, s. 5(2)(a) to (c), experience in another jurisdiction."
+    }
+  },
+  "on-039@2": {
+    "reviewed_key": "on-039@3",
+    "published_sha256": "5279417516da8997ba7cb8b894798454ae0b58dc2499adb83c37f9a93fa843a8",
+    "override": {
+      "reference": "Novice drivers. See O. Reg. 340/94, ss. 9(2)-(5) and 10(3)-(4)."
+    }
+  },
+  "on-040@2": {
+    "reviewed_key": "on-040@3",
+    "published_sha256": "87e5bd58c00806e9b9ff61d037d9b8fd1140e4390841e11be5f3665fcb4f823b",
+    "override": {
+      "reference": "Novice drivers. See O. Reg. 340/94, ss. 9(2)-(5) and 10(3)-(4)."
+    }
+  },
+  "on-041@2": {
+    "reviewed_key": "on-041@2",
+    "published_sha256": "e36050cfe5b933ce0ebe2f195d96caa680d9c6c18d3b39b4298a2c9ed611fd39",
+    "override": {
+      "reference": "Maintaining space, minimum in ideal conditions"
+    }
+  },
+  "on-042@2": {
+    "reviewed_key": "on-042@2",
+    "published_sha256": "770aad62b6ce538a6fef598bb42e13f98c3eb97937116b9a71324263f2cc062f",
+    "override": {
+      "reference": "Maintaining space, two-second check. See also Driving at night and in bad weather, Rain."
+    }
+  },
+  "on-103@2": {
+    "reviewed_key": "on-103@4",
+    "published_sha256": "750a2d20edaeca054761883cac12a724484aecfdaad0f825cb49e9f3bda4082a",
+    "override": {
+      "reference": "Regulatory signs, community safety zone. See HTA s. 214.1(1), (3)-(6)."
+    }
+  },
+  "on-139@2": {
+    "reviewed_key": "on-139@3",
+    "published_sha256": "b1595d0577105a8a7b094883e378a70e58bbe37e50a202b5c1d1394ff3b06f49",
+    "override": {
+      "reference": "Warning signs, sharing with oncoming traffic. See also Ontario Traffic Manual Book 6, Wb-4, pp. 100-101."
+    }
+  },
+  "on-140@2": {
+    "reviewed_key": "on-140@3",
+    "published_sha256": "1e49ba279eed8f12ed52a1b5f3f91d854631393a57882c34f2a831a8e65a699c",
+    "override": {
+      "reference": "Warning signs, sharing with oncoming traffic. See also Ontario Traffic Manual Book 6, Wb-4, pp. 100-101."
+    }
+  },
+  "on-177@2": {
+    "reviewed_key": "on-177@3",
+    "published_sha256": "feb88cdad092a42f3341f4b62c5639e0a2c5243dfe36ccc893980281e9c0d667",
+    "override": {
+      "source": "https://www.ontario.ca/laws/statute/90h08",
+      "reference": "Highway Traffic Act s. 146.1(3)"
+    }
+  },
+  "on-178@2": {
+    "reviewed_key": "on-178@3",
+    "published_sha256": "6ebebb5425e48055159a6ca55262f5700a519f6b4a771b403962f0582f472611",
+    "override": {
+      "source": "https://www.ontario.ca/laws/statute/90h08",
+      "reference": "Highway Traffic Act s. 146.1(4)"
+    }
+  },
+  "on-207@2": {
+    "reviewed_key": "on-207@3",
+    "published_sha256": "e3adbac8a7b3c8e04bc23cb1501d739f21f39490c9194995fe6d86031d5c5d53",
+    "override": {
+      "reference": "Yellow light and Red light, stop-line position"
+    }
+  },
+  "on-213@2": {
+    "reviewed_key": "on-213@2",
+    "published_sha256": "c04cbba69caaa75a5485c8e1a0504bace6854a0896571fa0616ccd33827960a9",
+    "override": {
+      "reference": "Red light and Green light. See HTA s. 144(7), (19) and (28)."
+    }
+  },
+  "on-215@2": {
+    "reviewed_key": "on-215@3",
+    "published_sha256": "b50330af3917a6619335257cb731a40e6e246532916d2709a4070551b6ff66cd",
+    "override": {
+      "reference": "Flashing red light. See HTA s. 144(21)."
+    }
+  },
+  "on-219@2": {
+    "reviewed_key": "on-219@3",
+    "published_sha256": "729f38b76e081cd8ea3254cbe8fec086e20f03cd4e383f46dfdfda52592193eb",
+    "override": {
+      "source": "https://www.ontario.ca/laws/statute/90h08",
+      "reference": "Highway Traffic Act, s. 144(14) and (19)"
+    }
+  },
+  "on-221@2": {
+    "reviewed_key": "on-221@3",
+    "published_sha256": "d166cbd94726737894c70f7961d6f6bc4e9702a4ed8e8176376e67c739381ca4",
+    "override": {
+      "reference": "Fully protected left turn, red phase. Signal form in Reg. 626, s. 1(1)-(2)."
+    }
+  },
+  "on-222@2": {
+    "reviewed_key": "on-222@2",
+    "published_sha256": "7e90d58aa8922fa8112a0b05eff5d64454294bca5e44b85c375cee4146798f54",
+    "override": {
+      "reference": "Red light, signs restricting turns"
+    }
+  },
+  "on-224@2": {
+    "reviewed_key": "on-224@3",
+    "published_sha256": "96c7985bd135eff4e03f62daa7244abde1c973095493547def04f7dbd33ca2cb",
+    "override": {
+      "reference": "Simultaneous left turn, yellow arrow"
+    }
+  },
+  "on-225@2": {
+    "reviewed_key": "on-225@3",
+    "published_sha256": "dbf7134d267a6f1d1e78612c01234f66ea62a93a9b58dc6cc6f564b95ca32ec2",
+    "override": {
+      "reference": "Simultaneous left turn"
+    }
+  },
+  "on-227@2": {
+    "reviewed_key": "on-227@2",
+    "published_sha256": "d1fdbc6d64fdcd48c98e644ae6600eea79de44de10a33a71cb6b0b656d8f9b6e",
+    "override": {
+      "source": "https://www.ontario.ca/laws/statute/90h08",
+      "reference": "Highway Traffic Act, s. 144(5)(a) and (18)"
+    }
+  },
+  "on-228@2": {
+    "reviewed_key": "on-228@2",
+    "published_sha256": "9dd0ed6babaaec9ca83d2da299644fd145bb2fb6957deb7f87ca0bb0e25dc485",
+    "override": {
+      "reference": "Pavement markings, crosswalk paragraph"
+    }
+  },
+  "on-229@2": {
+    "reviewed_key": "on-229@3",
+    "published_sha256": "3c31254ef25d0405b76dd67418d1c32b71efc06185199f92041018151373eb6d",
+    "override": {
+      "source": "https://www.ontario.ca/laws/statute/90h08",
+      "reference": "Highway Traffic Act, ss. 1(1), definition of crosswalk, and 136(1)(a)"
+    }
+  },
+  "on-230@2": {
+    "reviewed_key": "on-230@2",
+    "published_sha256": "1a40a38bf4873f7ee9a5e0ce4df0f28a1f0948c852d0a14ed85458b5613967dd",
+    "override": {
+      "source": "https://www.ontario.ca/laws/statute/90h08",
+      "reference": "Highway Traffic Act, s. 136(1)(a)"
+    }
+  },
+  "on-231@2": {
+    "reviewed_key": "on-231@2",
+    "published_sha256": "838903eb5582f2c1bcb0e1d2ba9657e081d55b10e981c14475dc55c62f3694b6",
+    "override": {
+      "reference": "Pavement markings, colour of lane lines"
+    }
+  },
+  "on-232@2": {
+    "reviewed_key": "on-232@2",
+    "published_sha256": "f6f977ab1db8cf3127f22a6c67ff247f6ca6f8e2ead74c322390adfed5ae5a03",
+    "override": {
+      "reference": "Pavement markings, colour of lane lines"
+    }
+  },
+  "on-234@2": {
+    "reviewed_key": "on-234@2",
+    "published_sha256": "83758b8129a393b48f3a9bd6a3455f75c64173e6f9a1389447cb78f12ef34462",
+    "override": {
+      "reference": "Pavement markings, single white stop line"
+    }
+  },
+  "on-235@2": {
+    "reviewed_key": "on-235@2",
+    "published_sha256": "0e99bad7db8d9075ddbd6da58b087a688453013d2eeee204f355c7031f96536c",
+    "override": {
+      "reference": "Pavement markings, solid yellow line example"
+    }
+  },
+  "on-236@2": {
+    "reviewed_key": "on-236@2",
+    "published_sha256": "fbdb8eba162703513a0b1d074be09f3270ecbe78e6349a6527219ce5e7e4d958",
+    "override": {
+      "reference": "Pavement markings, broken yellow line example"
+    }
+  },
+  "on-237@2": {
+    "reviewed_key": "on-237@2",
+    "published_sha256": "8300b96db6119fd1bf08231c4d71deed46e0cece58da1b48929dab036212dfd1",
+    "override": {
+      "reference": "Pavement markings, continuity lines"
+    }
+  },
+  "on-238@2": {
+    "reviewed_key": "on-238@2",
+    "published_sha256": "71b992314a769614c58699dd8ae3d7560094eb6efa738d84929b4eecc5f984c2",
+    "override": {
+      "reference": "Pavement markings, continuity lines"
+    }
+  },
+  "on-239@2": {
+    "reviewed_key": "on-239@3",
+    "published_sha256": "c9d02b520999e0f7ac5b0abba268b07fa034ffc1a44e6cd723dd0ab7798f7ad4",
+    "override": {
+      "reference": "Pavement markings, white arrow"
+    }
+  },
+  "on-240@2": {
+    "reviewed_key": "on-240@2",
+    "published_sha256": "e80752ed42e75ecb81800d83fcaf50253c4182767712456dd3d04b6ebbd6c129",
+    "override": {
+      "reference": "Pavement markings, crosswalk example"
+    }
+  },
+  "on-241@2": {
+    "reviewed_key": "on-241@3",
+    "published_sha256": "a1c22575d7a5fd16b5e4727b0124b0f0523dd10b5c32f51569646f44665a43b6",
+    "override": {
+      "reference": "Pavement markings, pedestrian crossovers. See O. Reg. 402/15, s. 5(2)."
+    }
+  },
+  "on-243@2": {
+    "reviewed_key": "on-243@2",
+    "published_sha256": "b6c0e9967980caf5572e104c96b4b5dbfab4c6653971c1c00617c80eb7eeb738",
+    "override": {
+      "reference": "Flashing red light"
+    }
+  },
+  "on-244@2": {
+    "reviewed_key": "on-244@2",
+    "published_sha256": "b6aaf4b80d89a49484946d9d8c0cd4372fd279e7854f1e255fb2144a5e1f677f",
+    "override": {
+      "reference": "Traffic beacons, Flashing yellow beacon"
+    }
+  },
+  "on-278@1": {
+    "reviewed_key": "on-278@2",
+    "published_sha256": "4eb7a35178bcfe185def3743f274b9187dfb6f11ededd8a136f873b196ad0ee7",
+    "override": {
+      "reference": "Controlled intersections and Yielding the right-of-way"
+    }
+  },
+  "on-286@1": {
+    "reviewed_key": "on-286@2",
+    "published_sha256": "65bb48666c5a269bc4fc619ebcc7ce7f1416cba05412b2d44585a2c3091b620d",
+    "override": {
+      "reference": "Controlled intersections, first paragraph"
+    }
+  },
+  "on-289@1": {
+    "reviewed_key": "on-289@2",
+    "published_sha256": "2ee9a0cb863173dc93b3a4768eec49774395647b6f1891dae117587530c5aa8d",
+    "override": {
+      "reference": "Yielding the right-of-way, Diagram 2-20 and signalling guidance"
+    }
+  },
+  "on-290@1": {
+    "reviewed_key": "on-290@2",
+    "published_sha256": "5423a3ceb69ee493272e62c282cc0768847e909def0f38a30481278672f28728",
+    "override": {
+      "reference": "Opening paragraph on scanning and Yielding the right-of-way, Diagram 2-20"
+    }
+  },
+  "on-309@1": {
+    "reviewed_key": "on-309@2",
+    "published_sha256": "10dc2b17c35bddf869d6c621049d3d94cf8f7ca14d89466136aa6f5fd0a18c14",
+    "override": {
+      "reference": "Roadside stop, paragraph after step 4"
+    }
+  },
+  "on-314@1": {
+    "reviewed_key": "on-314@2",
+    "published_sha256": "db86223eacb064e52710982c0c69812fc85bfa1045750df258cf4143513c4696",
+    "override": {
+      "reference": "Parallel parking, setup paragraph, and Roadside stop, step 3"
+    }
+  },
+  "on-326@1": {
+    "reviewed_key": "on-326@2",
+    "published_sha256": "f912851503bb09d7ebaec87649b78822c926e284dae93235596432108bf78812",
+    "override": {
+      "reference": "Pulling out from a roadside stop, steps 2 and 3"
+    }
+  },
+  "on-335@1": {
+    "reviewed_key": "on-335@2",
+    "published_sha256": "a35c1cdf4de28675446558ff5c35891a936d2d44fb4c301120596d403ffe3896",
+    "override": {
+      "source": "https://www.ontario.ca/laws/regulation/940340",
+      "reference": "O. Reg. 340/94 s. 28(4) para. 1 and (5)"
+    }
+  },
+  "on-336@1": {
+    "reviewed_key": "on-336@2",
+    "published_sha256": "73a752fc314f2fafbe87594c41062c7e440e71d2ba54e008540e40f779f45c80",
+    "override": {
+      "source": "https://www.ontario.ca/laws/regulation/940340",
+      "reference": "O. Reg. 340/94 s. 28(4) para. 1 and (5)"
+    }
+  },
+  "on-337@1": {
+    "reviewed_key": "on-337@2",
+    "published_sha256": "5ed7369010823a23aef4e2e77e8b7832c2ecbb82b700b9c9e26a755831cb2311",
+    "override": {
+      "source": "https://www.ontario.ca/laws/regulation/940340",
+      "reference": "O. Reg. 340/94 s. 28(4) para. 1 and (5)"
+    }
+  },
+  "on-338@1": {
+    "reviewed_key": "on-338@2",
+    "published_sha256": "c2e4fbc2474dd9b9601ac56d6f737a752c9233f716626880b42c802c828ff4f1",
+    "override": {
+      "source": "https://www.ontario.ca/laws/regulation/940340",
+      "reference": "O. Reg. 340/94 s. 28(4) para. 1 and (5)"
+    }
+  },
+  "on-344@1": {
+    "reviewed_key": "on-344@2",
+    "published_sha256": "0d5303128cef2d830dcf656f0177e99fda4904db8a7f0dd5ca77a08914556a99",
+    "override": {
+      "source": "https://www.ontario.ca/laws/regulation/940340",
+      "reference": "O. Reg. 340/94 s. 5(1) paras. 3 and 4"
+    }
+  },
+  "on-345@1": {
+    "reviewed_key": "on-345@2",
+    "published_sha256": "07ee0b04edf662d7763bde232db6dd7c681386948895ad9707b2c636f65e6365",
+    "override": {
+      "source": "https://www.ontario.ca/laws/statute/90h08",
+      "reference": "HTA s. 106(1), required seat belt assemblies"
+    }
+  },
+  "on-347@1": {
+    "reviewed_key": "on-347@2",
+    "published_sha256": "b037cf7303c6d2f57550654f1f393e63819fd000b0802622274d9e89e36246ce",
+    "override": {
+      "source": "https://www.ontario.ca/laws/regulation/940340",
+      "reference": "O. Reg. 340/94 s. 5(1) paras. 5 and 6 and s. 5(5)"
+    }
+  },
+  "on-355@1": {
+    "reviewed_key": "on-355@2",
+    "published_sha256": "c23e214bb5d8d7b82e0f4248986b82acf9afb9e17573f8c5a0cff1c1237de075",
+    "override": {
+      "source": "https://www.ontario.ca/laws/statute/90h08",
+      "reference": "HTA s. 44.1(1), (8)"
+    }
+  },
+  "on-356@1": {
+    "reviewed_key": "on-356@2",
+    "published_sha256": "ae02a08877f33e52463fb660f64d21e8d716681c0007135b732edc6a64876646",
+    "override": {
+      "source": "https://www.ontario.ca/laws/regulation/940340",
+      "reference": "O. Reg. 340/94, s. 5(1) para. 2"
+    }
+  },
+  "on-357@1": {
+    "reviewed_key": "on-357@2",
+    "published_sha256": "3393cc80cc62b7ac3a30d79c8c365df1b3ac0eec8d170c0fce293ba59a49a44e",
+    "override": {
+      "source": "https://www.ontario.ca/laws/statute/90h08",
+      "reference": "HTA s. 44.1(2), (8)"
+    }
+  },
+  "on-358@1": {
+    "reviewed_key": "on-358@2",
+    "published_sha256": "e4713d8ce452ce618d498a6455d0c1d5911343e2981cdb9fe588bb63138bfdcb",
+    "override": {
+      "source": "https://www.ontario.ca/laws/statute/90h08",
+      "reference": "HTA s. 44.1(1) and MTO Level Two (Class G2)"
+    }
+  },
+  "on-361@1": {
+    "reviewed_key": "on-361@2",
+    "published_sha256": "e194b1ef620b2a578d642607ac1f71e19b157366c975551c21b5975d58dcb631",
+    "override": {
+      "reference": "G1 exit test checklist"
+    }
+  },
+  "on-367@1": {
+    "reviewed_key": "on-367@2",
+    "published_sha256": "08a90aff7dd7dae8c33f3a7434a6831723b0d39dae023966da42c8ec3b9f9265",
+    "override": {
+      "source": "https://www.ontario.ca/laws/regulation/940340",
+      "reference": "O. Reg. 340/94, s. 6(1) para. 3 and (6)"
+    }
+  },
+  "on-368@1": {
+    "reviewed_key": "on-368@2",
+    "published_sha256": "549498390394edcad37c546aa99d5aee40838674c21bab96b3e8cf2527137173",
+    "override": {
+      "source": "https://www.ontario.ca/laws/regulation/940340",
+      "reference": "O. Reg. 340/94, s. 6(4)(b), s. 5(1) para. 2 and (2)"
+    }
+  },
+  "on-369@1": {
+    "reviewed_key": "on-369@2",
+    "published_sha256": "2ad9e93b26ab3f121f82971dcd86283400042b9a811c3bbac155ef2a45b39679",
+    "override": {
+      "source": "https://www.ontario.ca/laws/regulation/940340",
+      "reference": "O. Reg. 340/94 s. 6(4)(a). HTA s. 44.1(1), (2), (8)."
+    }
+  },
+  "on-370@1": {
+    "reviewed_key": "on-370@2",
+    "published_sha256": "9164992cea522aa61fe0c1950d1bf7b179fdf99c055f5453ffedcf098b1f5e0e",
+    "override": {
+      "reference": "Level Two (Class G2). O. Reg. 340/94 s. 6(1) and (1.1), paras. 2 and 3."
+    }
+  },
+  "on-384@1": {
+    "reviewed_key": "on-384@2",
+    "published_sha256": "2944645da190eefe1e5d56b4f6c4534450339a7639fb2267c590548c5783596c",
+    "override": {
+      "source": "https://www.ontario.ca/laws/regulation/940339",
+      "reference": "O. Reg. 339/94, Table, item 21 (HTA s. 140)"
+    }
+  },
+  "on-392@1": {
+    "reviewed_key": "on-392@2",
+    "published_sha256": "9e47bc040015546cc02d1a2c638d6a27c0a34bcc4bfb061314dc355e570bf2a2",
+    "override": {
+      "reference": "Penalties for demerit points: new drivers, 6 to 8 points. See O. Reg. 339/94, s. 16(1)."
+    }
+  },
+  "on-393@1": {
+    "reviewed_key": "on-393@2",
+    "published_sha256": "b9667446dcfee71410ff108c4f6bbb4aef39652734f6549b2bc417d32dc984d9",
+    "override": {
+      "source": "https://www.ontario.ca/laws/regulation/940339",
+      "reference": "O. Reg. 339/94, s. 17(1)-(2)(a)"
+    }
+  },
+  "on-394@1": {
+    "reviewed_key": "on-394@2",
+    "published_sha256": "0c8ad83eda919d5cd6b19d68b9ac7d99c2a7b7418be29fd5cfbf376daef6d51f",
+    "override": {
+      "source": "https://www.ontario.ca/laws/regulation/940339",
+      "reference": "O. Reg. 339/94, ss. 18(1), 7(1) and 15-16. See Ontario’s Understanding demerit points for the warning bands."
+    }
+  },
+  "on-396@1": {
+    "reviewed_key": "on-396@2",
+    "published_sha256": "27c98380ec0087a2642bfd758c854a59c23fba27bf44583ced85477b8e4843dd",
+    "override": {
+      "reference": "Penalties for demerit points, 9 to 14 points. Interview power in O. Reg. 339/94, s. 8(1)."
+    }
+  },
+  "on-397@1": {
+    "reviewed_key": "on-397@2",
+    "published_sha256": "fab95d1a755472f6e4768c5575ad8d0e65a40e64cff938b3a9a8eb893b35b360",
+    "override": {
+      "source": "https://www.ontario.ca/laws/regulation/940339",
+      "reference": "O. Reg. 339/94, s. 9(1) and (2)(a)"
+    }
+  },
+  "on-398@1": {
+    "reviewed_key": "on-398@2",
+    "published_sha256": "842401e471b1c90276c0aac7deff7f8277d9c69eb1974fa52a4fe4050f084b10",
+    "override": {
+      "source": "https://www.ontario.ca/laws/regulation/940339",
+      "reference": "O. Reg. 339/94, ss. 8(1)-(2), 9(1)"
+    }
+  },
+  "on-401@1": {
+    "reviewed_key": "on-401@3",
+    "published_sha256": "e6de976b73515fbb13576d3b91692a305219541c6a8bf28875011f8668774bc2",
+    "override": {
+      "reference": "Escalating penalties, third offence. See O. Reg. 340/94, ss. 9(2)-(5) and 10(4)-(6)."
+    }
+  },
+  "on-404@1": {
+    "reviewed_key": "on-404@2",
+    "published_sha256": "b2dec67743396c88c8c233dbcbef7de100c078d5a250faf7814cd013c25ee832",
+    "override": {
+      "source": "https://www.ontario.ca/laws/regulation/940340",
+      "reference": "O. Reg. 340/94, s. 9(3) para. 3 and s. 11(6). See O. Reg. 339/94, Table, item 15."
+    }
+  },
+  "on-408@1": {
+    "reviewed_key": "on-408@2",
+    "published_sha256": "46810fb813664065f0809a3e93c6703c80572065819d2780468e3fd441e4af49",
+    "override": {
+      "reference": "How demerit points work. For the broader authority, see O. Reg. 339/94, s. 4(1)."
+    }
+  },
+  "on-417@1": {
+    "reviewed_key": "on-417@2",
+    "published_sha256": "d2c4dff854924cb15ea28bac640bfe046205dd8dcbf14a5a3b7cef6e3190ab8f",
+    "override": {
+      "reference": "Changing lanes, weaving paragraph. See also Driving at night and in bad weather, Rain."
+    }
+  },
+  "on-424@1": {
+    "reviewed_key": "on-424@2",
+    "published_sha256": "45a895f244e6da3ed0b081473c578c926fec544ec93b89d8a5170f03a6fd593a",
+    "override": {
+      "source": "https://www.ontario.ca/laws/statute/90h08",
+      "reference": "Highway Traffic Act, s. 149(1)(a) and (2)"
+    }
+  },
+  "on-430@1": {
+    "reviewed_key": "on-430@3",
+    "published_sha256": "30d3522170b1227de4628c67c9291f9816f0aaab4826ce16b65e4279023e8725",
+    "override": {
+      "source": "https://www.ontario.ca/laws/statute/90h08",
+      "reference": "Highway Traffic Act, s. 150(1)(a), (2) and (3)(a)."
+    }
+  },
+  "on-457@1": {
+    "reviewed_key": "on-457@2",
+    "published_sha256": "b1d2cf350f7421b3864db54d36952ccc955262e09de098a7ac66c19b28747225",
+    "override": {
+      "reference": "Freeway driving, opening definition"
+    }
+  },
+  "on-470@1": {
+    "reviewed_key": "on-470@2",
+    "published_sha256": "0dc1323fc8c5a6e35763102ad85cc3b011fc910619234c4a1b2e119f7c634266",
+    "override": {
+      "reference": "Using HOV lanes, overhead signs"
+    }
+  },
+  "on-490@1": {
+    "reviewed_key": "on-490@2",
+    "published_sha256": "8bf1d583644db53d73eae6f90a7cc66b11d2f193a69dfe5b4bce09a7074d955f",
+    "override": {
+      "source": "https://www.ontario.ca/laws/statute/90h08",
+      "reference": "Highway Traffic Act, s. 163(2)"
+    }
+  },
+  "on-510@1": {
+    "reviewed_key": "on-510@2",
+    "published_sha256": "356d6b69a2aa75f11482be557665626ee617adf9791fd5d6af05d40d01359fa2",
+    "override": {
+      "source": "https://www.ontario.ca/laws/statute/90h08",
+      "reference": "Highway Traffic Act, s. 140(1)(a)-(c)"
+    }
+  },
+  "on-517@1": {
+    "reviewed_key": "on-517@2",
+    "published_sha256": "598f0dc48524cdc112b1f90527589dde6c3c0a33202d6f3cbbae9684b5e168cd",
+    "override": {
+      "source": "https://www.ontario.ca/laws/statute/90h08",
+      "reference": "Highway Traffic Act, s. 148(6.1)-(6.2)"
+    }
+  },
+  "on-518@1": {
+    "reviewed_key": "on-518@2",
+    "published_sha256": "9417fe2d19c8f8814010c5b0fe206138216a988be3258a9267d5d6095cabc1ca",
+    "override": {
+      "source": "https://www.ontario.ca/laws/statute/90h08",
+      "reference": "Highway Traffic Act, s. 148(6.1)-(6.2)"
+    }
+  },
+  "on-522@1": {
+    "reviewed_key": "on-522@2",
+    "published_sha256": "6366f9e5203de168ade8eeb61ce51e54174afed7b11070b3949a080da8c1bd29",
+    "override": {
+      "reference": "Changing lanes, step 2"
+    }
+  },
+  "on-537@1": {
+    "reviewed_key": "on-537@3",
+    "published_sha256": "76735771ffcffef6e525c726cf35de4fbe5c136af375ca530d292c950706a0d1",
+    "override": {
+      "reference": "Workers on the road. See HTA s. 128(14.1)."
+    }
+  },
+  "on-555@1": {
+    "reviewed_key": "on-555@2",
+    "published_sha256": "aeacddb515b373f2fb640826279ded8f4e1ae32b21699ed75a76116ea754552c",
+    "override": {
+      "reference": "Fasten your seatbelt. See also HTA s. 106(5)(a)."
+    }
+  },
+  "on-576@1": {
+    "reviewed_key": "on-576@2",
+    "published_sha256": "00b7f6ed47705941d061cf608088e95548a9779911e50fa1178e13fcc6f3d149",
+    "override": {
+      "reference": "Turn on headlights at night and in poor conditions. See also HTA s. 168(b)."
+    }
+  },
+  "on-622@1": {
+    "reviewed_key": "on-622@3",
+    "published_sha256": "72bf616d1eb441a1b64c281fbf7fec2409c0b3d92d0e02d7acd9d26615c2a54e",
+    "override": {
+      "reference": "Whiteouts, winter driving survival kit"
+    }
+  },
+  "on-635@1": {
+    "reviewed_key": "on-635@2",
+    "published_sha256": "e6968c3eb52e976e292e4f9817db50efdbc099c0ad1b1a61534e502a03bc2aec",
+    "override": {
+      "source": "https://www.ontario.ca/laws/statute/90h08",
+      "reference": "HTA ss. 200(1)(a) to (c), 199(1)(a)"
+    }
+  },
+  "on-636@1": {
+    "reviewed_key": "on-636@2",
+    "published_sha256": "a83a01b64ec6b82ce3d5baf2d1ea2c9e22999c51c2120169aeed97e9679d4eca",
+    "override": {
+      "source": "https://www.ontario.ca/laws/statute/90h08",
+      "reference": "HTA s. 199(1)(a) and (1.1)"
+    }
+  },
+  "on-647@1": {
+    "reviewed_key": "on-647@2",
+    "published_sha256": "ad580296a79aff18fcd7d7ae9e1e429b281d416202ae5333b1b51243adde191e",
+    "override": {
+      "reference": "Blank traffic lights"
+    }
+  },
+  "on-656@1": {
+    "reviewed_key": "on-656@2",
+    "published_sha256": "dda4d29e51b516bb5eae8e45d19a759c97e23c65ea02a40946c4b33dcbe9d31b",
+    "override": {
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/dealing-particular-situations",
+      "reference": "Reaction and braking intervals. See B.C. Ministry of Education, Grad Numeracy Sample Assessment B, Stopping Distances diagram, p. 9, for definitions. Ontario context: Drowsy driving, reaction time"
+    }
+  },
+  "on-657@1": {
+    "reviewed_key": "on-657@2",
+    "published_sha256": "cc2310e93f6152d574769b23a27b56c4a5d6847de12862491d1dd5414bb97c97",
+    "override": {
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/dealing-particular-situations",
+      "reference": "Reaction and braking intervals. See B.C. Ministry of Education, Grad Numeracy Sample Assessment B, Stopping Distances diagram, p. 9, for definitions. Ontario context: Drowsy driving, reaction time"
+    }
+  },
+  "on-658@1": {
+    "reviewed_key": "on-658@2",
+    "published_sha256": "cf186d8773110456b3ec30773c25d89975931035e40e08a04b39d0944dc1bcc7",
+    "override": {
+      "reference": "Reaction and braking intervals. See B.C. Ministry of Education, Grad Numeracy Sample Assessment B, Stopping Distances diagram, p. 9, for definitions. Ontario context: Stopping, first paragraph"
+    }
+  },
+  "on-659@1": {
+    "reviewed_key": "on-659@2",
+    "published_sha256": "0794e8beedd84203880934f8ce713c25d4f009d6295151f9d9ee0a33679afa43",
+    "override": {
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-night-and-bad-weather",
+      "reference": "Rain and Skids, traction on slippery surfaces"
+    }
+  },
+  "on-676@1": {
+    "reviewed_key": "on-676@2",
+    "published_sha256": "ef98b62fe0ec76b4350c6182828aa4467a806f7fb6e87b69b4e726ce1a94b2d7",
+    "override": {
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/sharing-road-other-road-users",
+      "reference": "Sharing the road with large commercial vehicles, item 3, Wide Turns"
+    }
+  },
+  "on-677@1": {
+    "reviewed_key": "on-677@2",
+    "published_sha256": "6280aefd5ed8cf4f4195c564499be9a328619ef44501231f1b72797511dea682",
+    "override": {
+      "reference": "Dealing with particular situations at a roundabout / Consider large vehicles"
+    }
+  },
+  "on-681@1": {
+    "reviewed_key": "on-681@2",
+    "published_sha256": "56e109b25d1c2fe9e9411c6b7c80ec4ae60000640e2fcd355472df82abf7d368",
+    "override": {
+      "reference": "Glare and Overdriving your headlights"
+    }
+  },
+  "on-701@1": {
+    "reviewed_key": "on-701@3",
+    "published_sha256": "45aadd0df00e0b9ca6f297937dfd6de41d86b3369ae3c37661438219d2808e40",
+    "override": {
+      "source": "https://www.ontario.ca/page/renew-expired-drivers-licence",
+      "reference": "Renew an expired driver’s licence, driving prohibition and expiry intervals"
+    }
+  },
+  "on-702@1": {
+    "reviewed_key": "on-702@2",
+    "published_sha256": "0207f89be96aa94c4002c2882c4ca32e39c9fcebd6f5efde41d7442ba6fbf58e",
+    "override": {
+      "source": "https://www.ontario.ca/page/register-and-insure-vehicle-ontario",
+      "reference": "Insurance, mandatory third-party liability and optional collision coverage"
+    }
+  },
+  "on-703@1": {
+    "reviewed_key": "on-703@2",
+    "published_sha256": "5787937be1e60e913594a1c3634943b67eba7bb992bf1f7cb3d578eade4fc42f",
+    "override": {
+      "source": "https://www.ontario.ca/laws/statute/90c25",
+      "reference": "Compulsory Automobile Insurance Act, s. 3(1)"
+    }
+  },
+  "on-704@1": {
+    "reviewed_key": "on-704@2",
+    "published_sha256": "3c85f967dddcc91c04e11dde8e2735de62e68a300e7160c7735e4e4b3cb1c3e2",
+    "override": {
+      "reference": "Registration, plate-to-owner system and HTA s. 11(1)(a)"
+    }
+  },
+  "on-705@1": {
+    "reviewed_key": "on-705@2",
+    "published_sha256": "c1107739c76b516f4cc5e4164d948f4a35c045220a5b7121201f8778f08b248d",
+    "override": {
+      "source": "https://www.ontario.ca/laws/statute/90h08",
+      "reference": "HTA ss. 7(1) and 11(1), (2), (4). Compulsory Automobile Insurance Act s. 2(1)."
+    }
+  },
+  "on-711@1": {
+    "reviewed_key": "on-711@2",
+    "published_sha256": "43019eea41b043ffcb96c05416133af218c7fb134f1996cf907623a34a28ca34",
+    "override": {
+      "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-directions",
+      "reference": "Turning a corner, speed and braking before steering"
+    }
+  },
+  "on-720@1": {
+    "reviewed_key": "on-720@2",
+    "published_sha256": "da1496101406c7ef73be8c6502ccf39086f24f9b75b4778a1a22c910380c73c5",
+    "override": {
+      "reference": "Driving efficiently. See also MTO Stopping, first paragraph, and NRCan 2026 Fuel Consumption Guide, p. 4, Anticipate traffic."
+    }
+  },
+  "on-721@1": {
+    "reviewed_key": "on-721@2",
+    "published_sha256": "56dbbe5df304ddbd730ba247f716580978ff526429de78a078a2a26d3bd19ced",
+    "override": {
+      "reference": "Driving efficiently. See NRCan 2026 Fuel Consumption Guide, p. 4, Accelerate gently."
+    }
+  }
+}

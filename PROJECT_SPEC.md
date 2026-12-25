@@ -441,3 +441,6 @@ Prioritise:
 The final application should demonstrate the value of a genuinely personalised educational system, not simply replicate a commercially available G1 quiz.
 
 Begin implementation rather than stopping at a proposed architecture. Complete and verify the initial functional vertical slice before spending substantial effort expanding the question bank.
+## Final handoff addendum
+
+Learn defaults to Standard with fixed 72-hour concept spacing. Targeted Practice is optional and shares Learn history, while its selection uses canonical committed evidence. Mock draws 20 signs and 20 rules without adaptive weighting and defaults to untimed. The countdown remains an optional training tool. Readiness uses separate server-controlled forms, with 16/20 per section as the internal minimum. Its higher target requires 18/20 per section on three fresh valid forms. Keep its content outside practice, the public repository and static builds. Content requiring legal or exposure review stays unavailable. Production deployment needs separate owner approval after staging.

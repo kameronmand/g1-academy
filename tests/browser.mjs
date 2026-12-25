@@ -3,6 +3,7 @@
 import { chromium } from 'playwright'
 import { preview } from 'vite'
 import assert from 'node:assert/strict'
+import { chooseTargeted } from '../supabase/functions/_shared/targeted.ts'
 import { database } from './db.mjs'
 const server = await preview({
   base: './',
@@ -45,7 +46,36 @@ async function open(width = 390, fixture = true) {
         })
       }
       if (path === '/auth/v1/logout') return ok({})
-      if (path === '/rest/v1/rpc/g1') {
+      if (path === '/functions/v1/g1-targeted') {
+        const i = Number(req.headers().authorization.at(-1))
+        const packet = req.postDataJSON()
+        try {
+          const result = await db.transaction(async (tx) => {
+            await tx.exec('set local role service_role')
+            const context = (
+              await tx.query(
+                'select public.g1_targeted_context($1,$2) as result',
+                [uid(i), packet],
+              )
+            ).rows[0].result
+            const { proposal, why } = chooseTargeted(uid(i), packet.id, context)
+            return (
+              await tx.query(
+                'select public.g1_targeted_commit($1,$2,$3,$4,$5) as result',
+                [uid(i), packet, context.token, proposal, why],
+              )
+            ).rows[0].result
+          })
+          return ok(result)
+        } catch (e) {
+          errors.push(e.message)
+          return route.fulfill({
+            status: 400,
+            json: { error: 'Selector failed' },
+          })
+        }
+      }
+      if (path === '/rest/v1/rpc/g1' || path === '/rest/v1/rpc/g1_readiness') {
         const i = Number(req.headers().authorization.at(-1))
         const { p: packet } = req.postDataJSON()
         if (failNext && packet.action === 'save') {
@@ -62,8 +92,10 @@ async function open(width = 390, fixture = true) {
                 uid(i) +
                 "'",
             )
-            return (await tx.query('select public.g1($1) as state', [packet]))
-              .rows[0].state
+            const rpc = path.endsWith('_readiness') ? 'g1_readiness' : 'g1'
+            return (
+              await tx.query('select public.' + rpc + '($1) as state', [packet])
+            ).rows[0].state
           })
           return ok(r)
         } catch (e) {
@@ -158,13 +190,28 @@ try {
   await a.reload()
   await a.getByText(/Time expired/).waitFor()
   await a.getByText(/1 unanswered/).waitFor()
+  const mobile = await open()
+  await login(mobile, 1)
+  await click(mobile, 'Practice')
+  await mobile.getByLabel('Learning policy').selectOption('targeted')
+  await click(mobile, 'Start 10 questions')
+  await mobile.getByText('Question 1 of 10').waitFor()
+  await mobile.locator('.option').first().click()
+  await mobile.waitForSelector('.feedback')
+  await click(mobile, 'Next')
+  await mobile.getByText('Question 2 of 10').waitFor()
+  await mobile.reload()
+  await mobile.getByText('Question 2 of 10').waitFor()
+  await click(mobile, 'Finish session')
+  await click(mobile, 'Submit')
+  await mobile.close()
   const b = await open()
   await login(b, 2)
   await click(b, 'Progress')
   await b.getByText(/No sessions/).waitFor()
   const sup = await open(1024)
   await login(sup, 3)
-  await sup.locator('.entry').first().click()
+  await sup.locator('.entry').filter({ hasText: 'Timed' }).first().click()
   await sup.getByText(/Time expired/).waitFor()
   assert.equal(await sup.locator('h3').count(), 2)
   await click(sup, 'History')

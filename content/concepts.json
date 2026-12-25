@@ -1,111 +1,9 @@
 {
-  "full-stop": {
-    "category": "Road signs",
-    "subcategory": "Stop signs",
-    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "reference": "Signs"
-  },
-  "give-way": {
-    "category": "Road signs",
-    "subcategory": "Yield signs",
-    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "reference": "Signs"
-  },
-  "school": {
-    "category": "Road signs",
-    "subcategory": "School zones",
-    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "reference": "Signs"
-  },
-  "rail": {
-    "category": "Road signs",
-    "subcategory": "Railway signs",
-    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "reference": "Signs"
-  },
-  "regulatory": {
-    "category": "Road signs",
-    "subcategory": "Regulatory symbols",
-    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "reference": "Regulatory signs"
-  },
-  "curb": {
-    "category": "Road signs",
-    "subcategory": "Curb restrictions",
-    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "reference": "Regulatory signs"
-  },
-  "hazards": {
-    "category": "Road signs",
-    "subcategory": "Warning signs",
-    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "reference": "Warning signs"
-  },
-  "work": {
-    "category": "Road signs",
-    "subcategory": "Temporary conditions",
-    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "reference": "Temporary condition signs"
-  },
   "amber": {
     "category": "Signals & markings",
     "subcategory": "Amber lights",
     "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights",
     "reference": "Yellow light"
-  },
-  "flash": {
-    "category": "Signals & markings",
-    "subcategory": "Flashing signals",
-    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights",
-    "reference": "Flashing red and flashing yellow"
-  },
-  "lines": {
-    "category": "Lanes & passing",
-    "subcategory": "Passing lines",
-    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/pavement-markings",
-    "reference": "Solid and broken lines"
-  },
-  "priority": {
-    "category": "Intersections",
-    "subcategory": "Arrival order",
-    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-through-intersections",
-    "reference": "Yielding the right-of-way"
-  },
-  "turns": {
-    "category": "Intersections",
-    "subcategory": "Turning conflicts",
-    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-through-intersections",
-    "reference": "Yielding the right-of-way"
-  },
-  "hill": {
-    "category": "Parking",
-    "subcategory": "Hill parking",
-    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/parking-along-roadways",
-    "reference": "Parking on a hill"
-  },
-  "g1": {
-    "category": "G1 licensing",
-    "subcategory": "G1 conditions",
-    "source": "https://www.ontario.ca/page/get-g-drivers-licence-new-drivers",
-    "reference": "G1 licence"
-  },
-  "mentor": {
-    "category": "G1 licensing",
-    "subcategory": "Accompanying drivers",
-    "source": "https://www.ontario.ca/page/get-g-drivers-licence-new-drivers",
-    "reference": "G1 licence"
-  },
-  "phone": {
-    "category": "Penalties",
-    "subcategory": "Distracted driving",
-    "source": "https://www.ontario.ca/page/distracted-driving",
-    "reference": "Novice drivers"
-  },
-  "space": {
-    "category": "Defensive driving",
-    "subcategory": "Following distance",
-    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-along",
-    "reference": "Keep a safe following distance"
   },
   "blind": {
     "category": "Defensive driving",
@@ -119,35 +17,1055 @@
     "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/stopping",
     "reference": "Stopping for school buses"
   },
-  "sign-a-red-octagon": {
+  "curb": {
     "category": "Road signs",
-    "subcategory": "Control signs",
-    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "reference": "Signs"
-  },
-  "sign-an-inverted-white-triangle-edged-in-red": {
-    "category": "Road signs",
-    "subcategory": "Control signs",
-    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "reference": "Signs"
-  },
-  "sign-a-white-x-outlined-in-red": {
-    "category": "Road signs",
-    "subcategory": "Control signs",
-    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "reference": "Signs"
-  },
-  "sign-a-fluorescent-yellow-green-pentagon-with-children": {
-    "category": "Road signs",
-    "subcategory": "Control signs",
-    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "reference": "Signs"
-  },
-  "sign-a-left-arrow-crossed-by-a-red-slash": {
-    "category": "Road signs",
-    "subcategory": "Restricted movements",
+    "subcategory": "Curb restrictions",
     "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
     "reference": "Regulatory signs"
+  },
+  "flash": {
+    "category": "Signals & markings",
+    "subcategory": "Flashing signals",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights",
+    "reference": "Flashing red and flashing yellow"
+  },
+  "full-stop": {
+    "category": "Road signs",
+    "subcategory": "Stop signs",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Signs"
+  },
+  "g1": {
+    "category": "G1 licensing",
+    "subcategory": "G1 conditions",
+    "source": "https://www.ontario.ca/page/get-g-drivers-licence-new-drivers",
+    "reference": "G1 licence"
+  },
+  "gap-licence-renewal": {
+    "category": "G1 licensing",
+    "subcategory": "Renew licence and update address",
+    "source": "https://www.ontario.ca/page/renew-drivers-licence",
+    "reference": "Overview; online renewal eligibility"
+  },
+  "gap-r01-07": {
+    "category": "G1 licensing",
+    "subcategory": "Renew licence and update address",
+    "source": "https://www.ontario.ca/page/change-my-address-ontario-services",
+    "reference": "Driver's licence and vehicle permit address changes"
+  },
+  "gap-r02-02": {
+    "category": "G1 licensing",
+    "subcategory": "Identify required insurance coverage and proof",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/vehicle-insurance-and-registration",
+    "reference": "Vehicle insurance"
+  },
+  "gap-r02-03": {
+    "category": "G1 licensing",
+    "subcategory": "Understand vehicle permit and plates including sale/transfer",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/vehicle-insurance-and-registration",
+    "reference": "Vehicle registration"
+  },
+  "gap-r03-08": {
+    "category": "Penalties",
+    "subcategory": "Recognize impairment by alcohol or drugs and consequences",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/other-ways-lose-your-licence",
+    "reference": "Impaired driving"
+  },
+  "gap-r03-09": {
+    "category": "Penalties",
+    "subcategory": "Understand roadside screening and refusal",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/other-ways-lose-your-licence",
+    "reference": "Impaired driving: alcohol and drugs"
+  },
+  "gap-r03-10": {
+    "category": "Penalties",
+    "subcategory": "Recognize racing and stunt driving including current thresholds",
+    "source": "https://www.ontario.ca/page/speeding-and-aggressive-driving",
+    "reference": "Stunt driving and street racing"
+  },
+  "gap-r05-04": {
+    "category": "Defensive driving",
+    "subcategory": "Recognize default speed rules and posted exceptions",
+    "source": "https://www.ontario.ca/laws/statute/90h08",
+    "reference": "Highway Traffic Act, s. 128(1)"
+  },
+  "gap-r05-06": {
+    "category": "Defensive driving",
+    "subcategory": "Use smooth steering and correct hand position",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-along",
+    "reference": "Steer smoothly"
+  },
+  "gap-r05-07": {
+    "category": "Defensive driving",
+    "subcategory": "Use horn for appropriate warning and communicate predictably",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/safe-and-responsible-driving",
+    "reference": "Communicate with other road users"
+  },
+  "gap-r07-03": {
+    "category": "Defensive driving",
+    "subcategory": "Understand reaction distance and effect of speed",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-along",
+    "reference": "Maintaining space; speed and observation"
+  },
+  "gap-r07-04": {
+    "category": "Defensive driving",
+    "subcategory": "Understand braking distance and total stopping distance",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/stopping",
+    "reference": "Stopping"
+  },
+  "gap-r08-01": {
+    "category": "Intersections",
+    "subcategory": "Select starting and destination lanes when turning right",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-directions",
+    "reference": "Right turns"
+  },
+  "gap-r08-02": {
+    "category": "Intersections",
+    "subcategory": "Select starting and destination lanes when turning left",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-directions",
+    "reference": "Left turns"
+  },
+  "gap-r08-03": {
+    "category": "Intersections",
+    "subcategory": "Keep wheels straight while waiting to turn left",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-directions",
+    "reference": "Left turns"
+  },
+  "gap-r08-04": {
+    "category": "Intersections",
+    "subcategory": "Turn between one-way/two-way streets correctly",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-directions",
+    "reference": "Left turns: one-way and two-way roads"
+  },
+  "gap-r08-05": {
+    "category": "Intersections",
+    "subcategory": "Enter a roundabout, yield to circulating traffic and choose lane",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-directions",
+    "reference": "Roundabouts: approaching and entering"
+  },
+  "gap-r08-06": {
+    "category": "Intersections",
+    "subcategory": "Navigate and exit roundabout with appropriate signal",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-directions",
+    "reference": "Roundabouts: moving and exiting"
+  },
+  "gap-r08-07": {
+    "category": "Defensive driving",
+    "subcategory": "Reverse safely using direct observation and checking front swing",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-directions",
+    "reference": "Backing up"
+  },
+  "gap-r08-08": {
+    "category": "Intersections",
+    "subcategory": "Select legal safe location and visibility for a U-turn",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-directions",
+    "reference": "U-turn"
+  },
+  "gap-r08-09": {
+    "category": "Intersections",
+    "subcategory": "Execute a three-point turn safely",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-directions",
+    "reference": "Three-point turn"
+  },
+  "gap-r12-06": {
+    "category": "Sharing the road",
+    "subcategory": "Allow large trucks extra turning space and account for off-tracking",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-directions",
+    "reference": "Sharing the road with large commercial vehicles; roundabouts"
+  },
+  "gap-r12-07": {
+    "category": "Sharing the road",
+    "subcategory": "Yield to transit bus leaving signed stop when applicable",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/sharing-road-other-road-users",
+    "reference": "Sharing the road with municipal buses"
+  },
+  "gap-r13-04": {
+    "category": "Sharing the road",
+    "subcategory": "Respond to animals crossing road",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/dealing-particular-situations",
+    "reference": "Animals on the road"
+  },
+  "gap-r14-03": {
+    "category": "Defensive driving",
+    "subcategory": "Avoid overdriving headlights",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-night-and-bad-weather",
+    "reference": "Overdriving your headlights"
+  },
+  "gap-r14-04": {
+    "category": "Defensive driving",
+    "subcategory": "Manage glare from oncoming lights",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-night-and-bad-weather",
+    "reference": "Glare"
+  },
+  "gap-r14-05": {
+    "category": "Defensive driving",
+    "subcategory": "Manage fog with low beams and appropriate speed",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-night-and-bad-weather",
+    "reference": "Fog"
+  },
+  "gap-r16-02": {
+    "category": "Defensive driving",
+    "subcategory": "Recognize medication and drug side effects and combined impairment",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/other-ways-lose-your-licence",
+    "reference": "Drugs"
+  },
+  "gap-r16-03": {
+    "category": "Defensive driving",
+    "subcategory": "Recognize distraction and choose safe device use",
+    "source": "https://www.ontario.ca/page/distracted-driving",
+    "reference": "What counts as distracted driving"
+  },
+  "gap-r17-01": {
+    "category": "Defensive driving",
+    "subcategory": "Use smooth acceleration and anticipatory driving to reduce fuel use",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-efficiently",
+    "reference": "Driving efficiently"
+  },
+  "gap-r17-02": {
+    "category": "Defensive driving",
+    "subcategory": "Recognize idling, excess weight and drag effects",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-efficiently",
+    "reference": "While driving"
+  },
+  "gap-r17-03": {
+    "category": "Defensive driving",
+    "subcategory": "Recognize maintenance and inflation effects on fuel use",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-efficiently",
+    "reference": "At the garage"
+  },
+  "gap-r17-04": {
+    "category": "Defensive driving",
+    "subcategory": "Inspect tires, leaks, lights, loads and visibility before driving",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/maintaining-your-vehicle",
+    "reference": "Driver Habits"
+  },
+  "gap-r17-05": {
+    "category": "Defensive driving",
+    "subcategory": "Identify warning lights, brake symptoms and unsafe equipment",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/maintaining-your-vehicle",
+    "reference": "Driver Habits"
+  },
+  "gap-r17-06": {
+    "category": "Defensive driving",
+    "subcategory": "Prepare for longer trip and follow maintenance schedule",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/maintaining-your-vehicle",
+    "reference": "Driver Habits; Regular Maintenance"
+  },
+  "gap-s01-13": {
+    "category": "Road signs",
+    "subcategory": "Interpret time-limited turn prohibition",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "gap-s01-14": {
+    "category": "Road signs",
+    "subcategory": "Recognize official bicycle-route sign",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "gap-s07-01": {
+    "category": "Signals & markings",
+    "subcategory": "Interpret walk and steady or flashing hand pedestrian indications",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/pedestrian-signals",
+    "reference": "Pedestrian signals"
+  },
+  "gap-s07-02": {
+    "category": "Intersections",
+    "subcategory": "Recognize pedestrian priority while clearing crossing after indication changes",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/pedestrian-signals",
+    "reference": "Pedestrian signals"
+  },
+  "gap-s07-03": {
+    "category": "Signals & markings",
+    "subcategory": "Identify intersection pedestrian signal and side-street controls",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/pedestrian-signals",
+    "reference": "Intersection pedestrian signals"
+  },
+  "give-way": {
+    "category": "Road signs",
+    "subcategory": "Yield signs",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Signs"
+  },
+  "hazards": {
+    "category": "Road signs",
+    "subcategory": "Warning signs",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Warning signs"
+  },
+  "hill": {
+    "category": "Parking",
+    "subcategory": "Hill parking",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/parking-along-roadways",
+    "reference": "Parking on a hill"
+  },
+  "lines": {
+    "category": "Lanes & passing",
+    "subcategory": "Passing lines",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/pavement-markings",
+    "reference": "Solid and broken lines"
+  },
+  "mentor": {
+    "category": "G1 licensing",
+    "subcategory": "Accompanying drivers",
+    "source": "https://www.ontario.ca/page/get-g-drivers-licence-new-drivers",
+    "reference": "G1 licence"
+  },
+  "on-accessible-parking": {
+    "category": "Parking",
+    "subcategory": "Accessible parking",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/parking-along-roadways",
+    "reference": "Parking for people with disabilities"
+  },
+  "on-alcohol-conditions": {
+    "category": "G1 licensing",
+    "subcategory": "Alcohol conditions",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/getting-your-drivers-licence",
+    "reference": "Graduated licensing"
+  },
+  "on-all-way-stops": {
+    "category": "Intersections",
+    "subcategory": "All-way stops",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-through-intersections",
+    "reference": "Yielding the right-of-way"
+  },
+  "on-anti-lock-braking": {
+    "category": "Defensive driving",
+    "subcategory": "Anti-lock braking",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-night-and-bad-weather",
+    "reference": "Anti-lock braking systems (ABS)"
+  },
+  "on-approaching-a-signal": {
+    "category": "Intersections",
+    "subcategory": "Approaching a signal",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-through-intersections",
+    "reference": "Controlled intersections"
+  },
+  "on-approaching-emergency-vehicles": {
+    "category": "Sharing the road",
+    "subcategory": "Approaching emergency vehicles",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/dealing-particular-situations",
+    "reference": "Reacting to an approaching emergency vehicle"
+  },
+  "on-being-overtaken": {
+    "category": "Lanes & passing",
+    "subcategory": "Being overtaken",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-positions",
+    "reference": "Passing"
+  },
+  "on-blocked-junctions": {
+    "category": "Intersections",
+    "subcategory": "Blocked junctions",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-through-intersections",
+    "reference": "Controlled intersections"
+  },
+  "on-blowing-snow": {
+    "category": "Defensive driving",
+    "subcategory": "Blowing snow",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-night-and-bad-weather",
+    "reference": "Whiteouts"
+  },
+  "on-brake-and-accelerator-failures": {
+    "category": "Defensive driving",
+    "subcategory": "Brake and accelerator failures",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/dealing-emergencies",
+    "reference": "Dealing with emergencies"
+  },
+  "on-breakdowns": {
+    "category": "Defensive driving",
+    "subcategory": "Breakdowns",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/dealing-emergencies",
+    "reference": "Dealing with emergencies"
+  },
+  "on-child-seat-installation": {
+    "category": "Defensive driving",
+    "subcategory": "Child seat installation",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/getting-ready-drive",
+    "reference": "Child safety"
+  },
+  "on-child-seat-selection": {
+    "category": "Defensive driving",
+    "subcategory": "Child seat selection",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/getting-ready-drive",
+    "reference": "Child safety"
+  },
+  "on-choosing-a-space": {
+    "category": "Parking",
+    "subcategory": "Choosing a space",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/parking-along-roadways",
+    "reference": "Parking along roadways"
+  },
+  "on-climbing-lanes": {
+    "category": "Lanes & passing",
+    "subcategory": "Climbing lanes",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-positions",
+    "reference": "Passing and climbing lanes"
+  },
+  "on-collision-response": {
+    "category": "Defensive driving",
+    "subcategory": "Collision response",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/dealing-emergencies",
+    "reference": "In a collision where someone is injured"
+  },
+  "on-communicating-intentions": {
+    "category": "Signals & markings",
+    "subcategory": "Communicating intentions",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-along",
+    "reference": "Use of turn signals and brake lights"
+  },
+  "on-controlled-stopping": {
+    "category": "Defensive driving",
+    "subcategory": "Controlled stopping",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/stopping",
+    "reference": "Stopping"
+  },
+  "on-cyclist-clearance": {
+    "category": "Sharing the road",
+    "subcategory": "Cyclist clearance",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/sharing-road-other-road-users",
+    "reference": "Sharing the road with other road users"
+  },
+  "on-demerit-records": {
+    "category": "Penalties",
+    "subcategory": "Demerit records",
+    "source": "https://www.ontario.ca/page/understanding-demerit-points",
+    "reference": "How demerit points work"
+  },
+  "on-doors-and-departure": {
+    "category": "Parking",
+    "subcategory": "Doors and departure",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/parking-along-roadways",
+    "reference": "Parking along roadways"
+  },
+  "on-driver-positioning": {
+    "category": "Defensive driving",
+    "subcategory": "Driver positioning",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/getting-ready-drive",
+    "reference": "Get into position"
+  },
+  "on-emergency-response-technique": {
+    "category": "Sharing the road",
+    "subcategory": "Emergency response technique",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/dealing-particular-situations",
+    "reference": "Reacting to an approaching emergency vehicle"
+  },
+  "on-entering-from-private-property": {
+    "category": "Intersections",
+    "subcategory": "Entering from private property",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-through-intersections",
+    "reference": "Yielding the right-of-way"
+  },
+  "on-escalating-novice-penalties": {
+    "category": "Penalties",
+    "subcategory": "Escalating novice penalties",
+    "source": "https://www.ontario.ca/page/understanding-demerit-points",
+    "reference": "Escalating Penalties"
+  },
+  "on-escalation-triggers": {
+    "category": "Penalties",
+    "subcategory": "Escalation triggers",
+    "source": "https://www.ontario.ca/page/understanding-demerit-points",
+    "reference": "Escalating Penalties"
+  },
+  "on-fatigue-and-aggression": {
+    "category": "Defensive driving",
+    "subcategory": "Fatigue and aggression",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/dealing-particular-situations",
+    "reference": "Dealing with particular situations"
+  },
+  "on-first-licence": {
+    "category": "G1 licensing",
+    "subcategory": "First licence",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/getting-your-drivers-licence",
+    "reference": "Graduated licensing"
+  },
+  "on-flashing-signals": {
+    "category": "Signals & markings",
+    "subcategory": "Flashing signals",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights",
+    "reference": "Traffic lights"
+  },
+  "on-following-time": {
+    "category": "Defensive driving",
+    "subcategory": "Following time",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-along",
+    "reference": "Maintaining space"
+  },
+  "on-freeway-entry": {
+    "category": "Lanes & passing",
+    "subcategory": "Freeway entry",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/freeway-driving",
+    "reference": "Freeway driving"
+  },
+  "on-freeway-exits": {
+    "category": "Lanes & passing",
+    "subcategory": "Freeway exits",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/freeway-driving",
+    "reference": "Leaving a freeway"
+  },
+  "on-freeway-lane-discipline": {
+    "category": "Lanes & passing",
+    "subcategory": "Freeway lane discipline",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/freeway-driving",
+    "reference": "Driving along a freeway"
+  },
+  "on-freeway-observation": {
+    "category": "Lanes & passing",
+    "subcategory": "Freeway observation",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/freeway-driving",
+    "reference": "Driving along a freeway"
+  },
+  "on-full-licence-point-totals": {
+    "category": "Penalties",
+    "subcategory": "Full licence point totals",
+    "source": "https://www.ontario.ca/page/understanding-demerit-points",
+    "reference": "Penalties for demerit points"
+  },
+  "on-g1-road-restrictions": {
+    "category": "G1 licensing",
+    "subcategory": "G1 road restrictions",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/getting-your-drivers-licence",
+    "reference": "Level One (Class G1)"
+  },
+  "on-g2-exemptions": {
+    "category": "G1 licensing",
+    "subcategory": "G2 exemptions",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/getting-your-drivers-licence",
+    "reference": "Level Two (Class G2)"
+  },
+  "on-graduated-licensing-timeline": {
+    "category": "G1 licensing",
+    "subcategory": "Graduated licensing timeline",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/getting-your-drivers-licence",
+    "reference": "Graduated licensing"
+  },
+  "on-hand-signals": {
+    "category": "Signals & markings",
+    "subcategory": "Hand signals",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-along",
+    "reference": "Use of turn signals and brake lights"
+  },
+  "on-high-and-low-beams": {
+    "category": "Defensive driving",
+    "subcategory": "High and low beams",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/getting-ready-drive",
+    "reference": "Turn on headlights at night and in poor conditions"
+  },
+  "on-high-point-offences": {
+    "category": "Penalties",
+    "subcategory": "High-point offences",
+    "source": "https://www.ontario.ca/page/understanding-demerit-points",
+    "reference": "How demerit points are applied"
+  },
+  "on-hill-parking": {
+    "category": "Parking",
+    "subcategory": "Hill parking",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/parking-along-roadways",
+    "reference": "Parking on a hill"
+  },
+  "on-hov-access": {
+    "category": "Lanes & passing",
+    "subcategory": "HOV access",
+    "source": "https://www.ontario.ca/page/high-occupancy-vehicle-hov-lanes",
+    "reference": "Entering and exiting HOV lanes"
+  },
+  "on-hov-eligibility": {
+    "category": "Lanes & passing",
+    "subcategory": "HOV eligibility",
+    "source": "https://www.ontario.ca/page/high-occupancy-vehicle-hov-lanes",
+    "reference": "Who can use HOV lanes"
+  },
+  "on-hov-special-vehicles": {
+    "category": "Lanes & passing",
+    "subcategory": "HOV special vehicles",
+    "source": "https://www.ontario.ca/page/high-occupancy-vehicle-hov-lanes",
+    "reference": "Who can use HOV lanes"
+  },
+  "on-ice-and-snow": {
+    "category": "Defensive driving",
+    "subcategory": "Ice and snow",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-night-and-bad-weather",
+    "reference": "Driving at night and in bad weather"
+  },
+  "on-lane-change-decisions": {
+    "category": "Lanes & passing",
+    "subcategory": "Lane change decisions",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-positions",
+    "reference": "Changing lanes"
+  },
+  "on-lane-change-observations": {
+    "category": "Lanes & passing",
+    "subcategory": "Lane change observations",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-positions",
+    "reference": "Changing lanes"
+  },
+  "on-lane-dividers": {
+    "category": "Signals & markings",
+    "subcategory": "Lane dividers",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/pavement-markings",
+    "reference": "Pavement markings"
+  },
+  "on-left-turn-phases": {
+    "category": "Signals & markings",
+    "subcategory": "Left-turn phases",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights",
+    "reference": "Traffic lights"
+  },
+  "on-light-rail-transit": {
+    "category": "Sharing the road",
+    "subcategory": "Light rail transit",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/stopping",
+    "reference": "Light rail transit (LRT)"
+  },
+  "on-lighting-hours": {
+    "category": "Defensive driving",
+    "subcategory": "Lighting hours",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/getting-ready-drive",
+    "reference": "Turn on headlights at night and in poor conditions"
+  },
+  "on-lower-point-offences": {
+    "category": "Penalties",
+    "subcategory": "Lower-point offences",
+    "source": "https://www.ontario.ca/page/understanding-demerit-points",
+    "reference": "How demerit points are applied"
+  },
+  "on-merging-safely": {
+    "category": "Lanes & passing",
+    "subcategory": "Merging safely",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/freeway-driving",
+    "reference": "Entering a freeway"
+  },
+  "on-mirrors-and-blind-spots": {
+    "category": "Defensive driving",
+    "subcategory": "Mirrors and blind spots",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/getting-ready-drive",
+    "reference": "Find your blind spots"
+  },
+  "on-move-over-duties": {
+    "category": "Sharing the road",
+    "subcategory": "Move-over duties",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/dealing-particular-situations",
+    "reference": "Reacting to a stopped emergency vehicle or tow truck"
+  },
+  "on-moving-violations": {
+    "category": "Penalties",
+    "subcategory": "Moving violations",
+    "source": "https://www.ontario.ca/page/understanding-demerit-points",
+    "reference": "How demerit points are applied"
+  },
+  "on-multiple-tracks-and-special-vehicles": {
+    "category": "Sharing the road",
+    "subcategory": "Multiple tracks and special vehicles",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/stopping",
+    "reference": "Stopping at railway crossings"
+  },
+  "on-night-restrictions": {
+    "category": "G1 licensing",
+    "subcategory": "Night restrictions",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/getting-your-drivers-licence",
+    "reference": "Level One (Class G1)"
+  },
+  "on-novice-point-totals": {
+    "category": "Penalties",
+    "subcategory": "Novice point totals",
+    "source": "https://www.ontario.ca/page/understanding-demerit-points",
+    "reference": "Penalties for demerit points: new drivers"
+  },
+  "on-occupant-protection": {
+    "category": "Defensive driving",
+    "subcategory": "Occupant protection",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/getting-ready-drive",
+    "reference": "Fasten your seatbelt"
+  },
+  "on-out-of-province-and-suspension-rules": {
+    "category": "Penalties",
+    "subcategory": "Out-of-province and suspension rules",
+    "source": "https://www.ontario.ca/page/understanding-demerit-points",
+    "reference": "Understanding demerit points"
+  },
+  "on-overtaking-sequence": {
+    "category": "Lanes & passing",
+    "subcategory": "Overtaking sequence",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-positions",
+    "reference": "Passing"
+  },
+  "on-parallel-parking-sequence": {
+    "category": "Parking",
+    "subcategory": "Parallel parking sequence",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/parking-along-roadways",
+    "reference": "Parallel parking"
+  },
+  "on-parallel-parking-setup": {
+    "category": "Parking",
+    "subcategory": "Parallel parking setup",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/parking-along-roadways",
+    "reference": "Parallel parking"
+  },
+  "on-parking-clearances": {
+    "category": "Parking",
+    "subcategory": "Parking clearances",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/parking-along-roadways",
+    "reference": "Parking along roadways"
+  },
+  "on-passenger-arrangements": {
+    "category": "G1 licensing",
+    "subcategory": "Passenger arrangements",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/getting-your-drivers-licence",
+    "reference": "Level One (Class G1)"
+  },
+  "on-passing-lines": {
+    "category": "Signals & markings",
+    "subcategory": "Passing lines",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/pavement-markings",
+    "reference": "Pavement markings"
+  },
+  "on-passing-on-the-right": {
+    "category": "Lanes & passing",
+    "subcategory": "Passing on the right",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-positions",
+    "reference": "Passing on the right"
+  },
+  "on-pedestrian-crossovers": {
+    "category": "Sharing the road",
+    "subcategory": "Pedestrian crossovers",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-through-intersections",
+    "reference": "Yielding the right-of-way"
+  },
+  "on-police-directions": {
+    "category": "Signals & markings",
+    "subcategory": "Police directions",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-along",
+    "reference": "Obey police"
+  },
+  "on-railway-approach": {
+    "category": "Sharing the road",
+    "subcategory": "Railway approach",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/stopping",
+    "reference": "Stopping at railway crossings"
+  },
+  "on-railway-emergencies": {
+    "category": "Sharing the road",
+    "subcategory": "Railway emergencies",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/stopping",
+    "reference": "Stopping at railway crossings"
+  },
+  "on-railway-gates": {
+    "category": "Sharing the road",
+    "subcategory": "Railway gates",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/stopping",
+    "reference": "Stopping at railway crossings"
+  },
+  "on-rain-and-hydroplaning": {
+    "category": "Defensive driving",
+    "subcategory": "Rain and hydroplaning",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-night-and-bad-weather",
+    "reference": "Rain"
+  },
+  "on-reading-the-pavement": {
+    "category": "Signals & markings",
+    "subcategory": "Reading the pavement",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/pavement-markings",
+    "reference": "Pavement markings"
+  },
+  "on-restricted-passing": {
+    "category": "Lanes & passing",
+    "subcategory": "Restricted passing",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-positions",
+    "reference": "Passing"
+  },
+  "on-road-test-progression": {
+    "category": "G1 licensing",
+    "subcategory": "Road test progression",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/getting-your-drivers-licence",
+    "reference": "Graduated licensing"
+  },
+  "on-roadside-distances": {
+    "category": "Parking",
+    "subcategory": "Roadside distances",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/parking-along-roadways",
+    "reference": "Parking along roadways"
+  },
+  "on-roadside-stops": {
+    "category": "Parking",
+    "subcategory": "Roadside stops",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/parking-along-roadways",
+    "reference": "Roadside stop"
+  },
+  "on-scanning-for-hazards": {
+    "category": "Intersections",
+    "subcategory": "Scanning for hazards",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-through-intersections",
+    "reference": "Driving through intersections"
+  },
+  "on-school-bus-approaches": {
+    "category": "Sharing the road",
+    "subcategory": "School bus approaches",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/stopping",
+    "reference": "Stopping for school buses"
+  },
+  "on-school-bus-signals": {
+    "category": "Sharing the road",
+    "subcategory": "School bus signals",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/stopping",
+    "reference": "Stopping for school buses"
+  },
+  "on-school-crossing-guards": {
+    "category": "Sharing the road",
+    "subcategory": "School crossing guards",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/stopping",
+    "reference": "Stopping at school crossings"
+  },
+  "on-seatbelt-fit": {
+    "category": "Defensive driving",
+    "subcategory": "Seatbelt fit",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/getting-ready-drive",
+    "reference": "Fasten your seatbelt"
+  },
+  "on-securing-a-vehicle": {
+    "category": "Parking",
+    "subcategory": "Securing a vehicle",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/parking-along-roadways",
+    "reference": "Parking along roadways"
+  },
+  "on-shoulder-use": {
+    "category": "Lanes & passing",
+    "subcategory": "Shoulder use",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-positions",
+    "reference": "Passing on the shoulder"
+  },
+  "on-signal-identification": {
+    "category": "Signals & markings",
+    "subcategory": "Signal identification",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights",
+    "reference": "Traffic lights"
+  },
+  "on-skid-control": {
+    "category": "Defensive driving",
+    "subcategory": "Skid control",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-night-and-bad-weather",
+    "reference": "Skids"
+  },
+  "on-small-vehicles": {
+    "category": "Sharing the road",
+    "subcategory": "Small vehicles",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-positions",
+    "reference": "Passing"
+  },
+  "on-snow-removal-vehicles": {
+    "category": "Sharing the road",
+    "subcategory": "Snow-removal vehicles",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-night-and-bad-weather",
+    "reference": "Snow plows"
+  },
+  "on-space-management": {
+    "category": "Defensive driving",
+    "subcategory": "Space management",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-along",
+    "reference": "Maintaining space"
+  },
+  "on-speed-choices": {
+    "category": "Defensive driving",
+    "subcategory": "Speed choices",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-along",
+    "reference": "Obey speed limits"
+  },
+  "on-speeding-brackets": {
+    "category": "Penalties",
+    "subcategory": "Speeding brackets",
+    "source": "https://www.ontario.ca/page/understanding-demerit-points",
+    "reference": "How demerit points are applied"
+  },
+  "on-steady-lights": {
+    "category": "Signals & markings",
+    "subcategory": "Steady lights",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights",
+    "reference": "Traffic lights"
+  },
+  "on-stopping-position": {
+    "category": "Signals & markings",
+    "subcategory": "Stopping position",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/pavement-markings",
+    "reference": "Pavement markings"
+  },
+  "on-streetcars": {
+    "category": "Sharing the road",
+    "subcategory": "Streetcars",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-positions",
+    "reference": "Passing streetcars"
+  },
+  "on-supervising-driver": {
+    "category": "G1 licensing",
+    "subcategory": "Supervising driver",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/getting-your-drivers-licence",
+    "reference": "Level One (Class G1)"
+  },
+  "on-threshold-braking": {
+    "category": "Defensive driving",
+    "subcategory": "Threshold braking",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-night-and-bad-weather",
+    "reference": "Threshold braking"
+  },
+  "on-tire-and-pavement-emergencies": {
+    "category": "Defensive driving",
+    "subcategory": "Tire and pavement emergencies",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/dealing-emergencies",
+    "reference": "Dealing with emergencies"
+  },
+  "on-turn-arrows": {
+    "category": "Signals & markings",
+    "subcategory": "Turn arrows",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights",
+    "reference": "Traffic lights"
+  },
+  "on-turning-conflicts": {
+    "category": "Intersections",
+    "subcategory": "Turning conflicts",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-through-intersections",
+    "reference": "Yielding the right-of-way"
+  },
+  "on-turns-on-red": {
+    "category": "Signals & markings",
+    "subcategory": "Turns on red",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights",
+    "reference": "Traffic lights"
+  },
+  "on-uncontrolled-intersections": {
+    "category": "Intersections",
+    "subcategory": "Uncontrolled intersections",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-through-intersections",
+    "reference": "Yielding the right-of-way"
+  },
+  "on-vehicle-controls": {
+    "category": "Defensive driving",
+    "subcategory": "Vehicle controls",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/getting-ready-drive",
+    "reference": "Getting ready to drive"
+  },
+  "on-visual-scanning": {
+    "category": "Defensive driving",
+    "subcategory": "Visual scanning",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-along",
+    "reference": "Driving along"
+  },
+  "on-water-hazards": {
+    "category": "Defensive driving",
+    "subcategory": "Water hazards",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-night-and-bad-weather",
+    "reference": "Driving at night and in bad weather"
+  },
+  "on-work-zones": {
+    "category": "Sharing the road",
+    "subcategory": "Work zones",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/dealing-particular-situations",
+    "reference": "Workers on the road"
+  },
+  "on-yield-control": {
+    "category": "Intersections",
+    "subcategory": "Yield control",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-through-intersections",
+    "reference": "Yielding the right-of-way"
+  },
+  "on-young-g2-passengers": {
+    "category": "G1 licensing",
+    "subcategory": "Young G2 passengers",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/getting-your-drivers-licence",
+    "reference": "Level Two (Class G2)"
+  },
+  "phone": {
+    "category": "Penalties",
+    "subcategory": "Distracted driving",
+    "source": "https://www.ontario.ca/page/distracted-driving",
+    "reference": "Novice drivers"
+  },
+  "priority": {
+    "category": "Intersections",
+    "subcategory": "Arrival order",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-through-intersections",
+    "reference": "Yielding the right-of-way"
+  },
+  "rail": {
+    "category": "Road signs",
+    "subcategory": "Railway signs",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Signs"
+  },
+  "regulatory": {
+    "category": "Road signs",
+    "subcategory": "Regulatory symbols",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "school": {
+    "category": "Road signs",
+    "subcategory": "School zones",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Signs"
+  },
+  "sign-a-bicycle-inside-a-red-prohibition-circle": {
+    "category": "Road signs",
+    "subcategory": "Special users",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "sign-a-bicycle-silhouette-on-a-yellow-crossing-warning": {
+    "category": "Road signs",
+    "subcategory": "Crossing paths",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Warning signs"
+  },
+  "sign-a-black-and-white-one-way-arrow-pointing-left": {
+    "category": "Road signs",
+    "subcategory": "Direction and lane use",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "sign-a-bridge-opening-upwards-over-water": {
+    "category": "Road signs",
+    "subcategory": "Roadside hazards",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Warning signs"
+  },
+  "sign-a-bus-entrance-warning": {
+    "category": "Road signs",
+    "subcategory": "Traffic entering",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Warning signs"
+  },
+  "sign-a-car-with-winding-skid-marks-on-yellow": {
+    "category": "Road signs",
+    "subcategory": "Traction and visibility",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Warning signs"
+  },
+  "sign-a-changeable-overhead-message-giving-travel-delays": {
+    "category": "Road signs",
+    "subcategory": "Route planning",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Information and direction signs"
+  },
+  "sign-a-clearance-measurement-between-vertical-arrows": {
+    "category": "Road signs",
+    "subcategory": "Roadside hazards",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Warning signs"
+  },
+  "sign-a-combined-straight-and-right-arrow-on-a-lane-use-sign": {
+    "category": "Road signs",
+    "subcategory": "Lane restrictions",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "sign-a-community-safety-zone-sign": {
+    "category": "Road signs",
+    "subcategory": "Special zones",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "sign-a-construction-speeding-fines-doubled-sign-with-worker": {
+    "category": "Road signs",
+    "subcategory": "Temporary routing",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Temporary condition signs"
   },
   "sign-a-crossed-out-arrow-pointing-straight-ahead": {
     "category": "Road signs",
@@ -155,9 +1073,9 @@
     "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
     "reference": "Regulatory signs"
   },
-  "sign-a-red-slash-through-an-arrow-curving-back-on-itself": {
+  "sign-a-crossed-out-p": {
     "category": "Road signs",
-    "subcategory": "Restricted movements",
+    "subcategory": "Curb use",
     "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
     "reference": "Regulatory signs"
   },
@@ -167,17 +1085,65 @@
     "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
     "reference": "Regulatory signs"
   },
-  "sign-a-red-disc-with-a-white-horizontal-bar": {
+  "sign-a-destination-followed-by-via-and-a-highway-number": {
     "category": "Road signs",
-    "subcategory": "Direction and lane use",
+    "subcategory": "Route planning",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Information and direction signs"
+  },
+  "sign-a-diagram-showing-an-obstructed-view-from-a-side-road": {
+    "category": "Road signs",
+    "subcategory": "Traffic entering",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Warning signs"
+  },
+  "sign-a-do-not-pass-sign": {
+    "category": "Road signs",
+    "subcategory": "Speed and passing controls",
     "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
     "reference": "Regulatory signs"
   },
-  "sign-a-black-and-white-one-way-arrow-pointing-left": {
+  "sign-a-do-not-pass-sign-on-a-pilot-vehicle": {
     "category": "Road signs",
-    "subcategory": "Direction and lane use",
+    "subcategory": "Work crews and equipment",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Temporary condition signs"
+  },
+  "sign-a-fire-engine-access-warning": {
+    "category": "Road signs",
+    "subcategory": "Traffic entering",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Warning signs"
+  },
+  "sign-a-flashing-arrow-board-pointing-left-at-a-closed-lane": {
+    "category": "Road signs",
+    "subcategory": "Temporary routing",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Temporary condition signs"
+  },
+  "sign-a-fluorescent-yellow-green-pentagon-with-children": {
+    "category": "Road signs",
+    "subcategory": "Control signs",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Signs"
+  },
+  "sign-a-green-circled-p-with-hours-below": {
+    "category": "Road signs",
+    "subcategory": "Curb use",
     "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
     "reference": "Regulatory signs"
+  },
+  "sign-a-green-circled-snowmobile": {
+    "category": "Road signs",
+    "subcategory": "Special users",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "sign-a-hidden-school-bus-stop-warning": {
+    "category": "Road signs",
+    "subcategory": "Traction and visibility",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Warning signs"
   },
   "sign-a-keep-right-arrow-angled-past-an-island-symbol": {
     "category": "Road signs",
@@ -185,17 +1151,29 @@
     "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
     "reference": "Regulatory signs"
   },
-  "sign-two-opposing-left-turn-arrows-over-a-centre-lane": {
+  "sign-a-lane-sign-with-a-diamond-and-bus-symbol-only": {
     "category": "Road signs",
-    "subcategory": "Direction and lane use",
+    "subcategory": "Lane restrictions",
     "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
     "reference": "Regulatory signs"
   },
-  "sign-a-crossed-out-p": {
+  "sign-a-leaping-deer-in-a-yellow-diamond": {
     "category": "Road signs",
-    "subcategory": "Curb use",
+    "subcategory": "Crossing paths",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Warning signs"
+  },
+  "sign-a-left-arrow-crossed-by-a-red-slash": {
+    "category": "Road signs",
+    "subcategory": "Restricted movements",
     "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
     "reference": "Regulatory signs"
+  },
+  "sign-a-list-of-town-names-each-followed-by-a-distance": {
+    "category": "Road signs",
+    "subcategory": "Route planning",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Information and direction signs"
   },
   "sign-a-no-standing-sign": {
     "category": "Road signs",
@@ -209,51 +1187,63 @@
     "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
     "reference": "Regulatory signs"
   },
-  "sign-a-green-circled-p-with-hours-below": {
-    "category": "Road signs",
-    "subcategory": "Curb use",
-    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "reference": "Regulatory signs"
-  },
-  "sign-a-bicycle-inside-a-red-prohibition-circle": {
-    "category": "Road signs",
-    "subcategory": "Special users",
-    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "reference": "Regulatory signs"
-  },
-  "sign-a-walking-figure-under-a-red-slash": {
-    "category": "Road signs",
-    "subcategory": "Special users",
-    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "reference": "Regulatory signs"
-  },
-  "sign-a-green-circled-snowmobile": {
-    "category": "Road signs",
-    "subcategory": "Special users",
-    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "reference": "Regulatory signs"
-  },
-  "sign-an-accessible-parking-permit-sign-over-a-marked-space": {
-    "category": "Road signs",
-    "subcategory": "Special users",
-    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "reference": "Regulatory signs"
-  },
-  "sign-a-slower-traffic-keep-right-sign": {
-    "category": "Road signs",
-    "subcategory": "Speed and passing controls",
-    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "reference": "Regulatory signs"
-  },
-  "sign-a-do-not-pass-sign": {
-    "category": "Road signs",
-    "subcategory": "Speed and passing controls",
-    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "reference": "Regulatory signs"
-  },
   "sign-a-notice-of-a-new-maximum-speed-ahead": {
     "category": "Road signs",
     "subcategory": "Speed and passing controls",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "sign-a-numbered-interchange-marker": {
+    "category": "Road signs",
+    "subcategory": "Freeway and service signs",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Information and direction signs"
+  },
+  "sign-a-passenger-train-symbol-on-a-direction-board": {
+    "category": "Road signs",
+    "subcategory": "Freeway and service signs",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Information and direction signs"
+  },
+  "sign-a-pavement-ends-warning": {
+    "category": "Road signs",
+    "subcategory": "Road width and surface",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Warning signs"
+  },
+  "sign-a-pedestrian-crossover-sign": {
+    "category": "Road signs",
+    "subcategory": "Special zones",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "sign-a-red-disc-with-a-white-horizontal-bar": {
+    "category": "Road signs",
+    "subcategory": "Direction and lane use",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "sign-a-red-octagon": {
+    "category": "Road signs",
+    "subcategory": "Control signs",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Signs"
+  },
+  "sign-a-red-slash-through-an-arrow-curving-back-on-itself": {
+    "category": "Road signs",
+    "subcategory": "Restricted movements",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "sign-a-row-of-black-chevrons-on-yellow-boards": {
+    "category": "Road signs",
+    "subcategory": "Curves and turns",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Warning signs"
+  },
+  "sign-a-school-bus-loading-zone-sign": {
+    "category": "Road signs",
+    "subcategory": "Special zones",
     "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
     "reference": "Regulatory signs"
   },
@@ -263,77 +1253,11 @@
     "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
     "reference": "Regulatory signs"
   },
-  "sign-a-single-left-turn-arrow-above-your-lane-on-a-mandator": {
-    "category": "Road signs",
-    "subcategory": "Lane restrictions",
-    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "reference": "Regulatory signs"
-  },
-  "sign-a-combined-straight-and-right-arrow-on-a-lane-use-sign": {
-    "category": "Road signs",
-    "subcategory": "Lane restrictions",
-    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "reference": "Regulatory signs"
-  },
-  "sign-a-lane-sign-with-a-diamond-and-bus-symbol-only": {
-    "category": "Road signs",
-    "subcategory": "Lane restrictions",
-    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "reference": "Regulatory signs"
-  },
   "sign-a-sign-with-a-diamond-and-a-car-marked-3": {
     "category": "Road signs",
     "subcategory": "Lane restrictions",
     "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
     "reference": "Regulatory signs"
-  },
-  "sign-a-community-safety-zone-sign": {
-    "category": "Road signs",
-    "subcategory": "Special zones",
-    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "reference": "Regulatory signs"
-  },
-  "sign-a-school-bus-loading-zone-sign": {
-    "category": "Road signs",
-    "subcategory": "Special zones",
-    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "reference": "Regulatory signs"
-  },
-  "sign-a-yield-reminder-on-the-rear-of-a-transit-bus": {
-    "category": "Road signs",
-    "subcategory": "Special zones",
-    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "reference": "Regulatory signs"
-  },
-  "sign-a-pedestrian-crossover-sign": {
-    "category": "Road signs",
-    "subcategory": "Special zones",
-    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "reference": "Regulatory signs"
-  },
-  "sign-a-yellow-diamond-depicting-a-narrow-bridge": {
-    "category": "Road signs",
-    "subcategory": "Road width and surface",
-    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "reference": "Warning signs"
-  },
-  "sign-a-yellow-warning-with-both-road-edges-converging": {
-    "category": "Road signs",
-    "subcategory": "Road width and surface",
-    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "reference": "Warning signs"
-  },
-  "sign-a-pavement-ends-warning": {
-    "category": "Road signs",
-    "subcategory": "Road width and surface",
-    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "reference": "Warning signs"
-  },
-  "sign-a-yellow-diamond-with-a-raised-hump": {
-    "category": "Road signs",
-    "subcategory": "Road width and surface",
-    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "reference": "Warning signs"
   },
   "sign-a-single-gently-curving-arrow-on-yellow": {
     "category": "Road signs",
@@ -341,11 +1265,59 @@
     "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
     "reference": "Warning signs"
   },
+  "sign-a-single-left-turn-arrow-above-your-lane-on-a-mandator": {
+    "category": "Road signs",
+    "subcategory": "Lane restrictions",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
   "sign-a-single-sharply-bent-arrow-on-yellow": {
     "category": "Road signs",
     "subcategory": "Curves and turns",
     "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
     "reference": "Warning signs"
+  },
+  "sign-a-slower-traffic-keep-right-sign": {
+    "category": "Road signs",
+    "subcategory": "Speed and passing controls",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "sign-a-snowmobile-crossing-symbol-on-yellow": {
+    "category": "Road signs",
+    "subcategory": "Crossing paths",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Warning signs"
+  },
+  "sign-a-truck-descending-a-steep-slope-in-a-diamond": {
+    "category": "Road signs",
+    "subcategory": "Roadside hazards",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Warning signs"
+  },
+  "sign-a-walking-figure-under-a-red-slash": {
+    "category": "Road signs",
+    "subcategory": "Special users",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Regulatory signs"
+  },
+  "sign-a-warning-diagram-showing-a-truck-on-the-right": {
+    "category": "Road signs",
+    "subcategory": "Traffic entering",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Warning signs"
+  },
+  "sign-a-water-over-road-warning": {
+    "category": "Road signs",
+    "subcategory": "Traction and visibility",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Warning signs"
+  },
+  "sign-a-white-x-outlined-in-red": {
+    "category": "Road signs",
+    "subcategory": "Control signs",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Signs"
   },
   "sign-a-winding-arrow-bending-repeatedly": {
     "category": "Road signs",
@@ -353,9 +1325,9 @@
     "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
     "reference": "Warning signs"
   },
-  "sign-a-row-of-black-chevrons-on-yellow-boards": {
+  "sign-a-yellow-diamond-depicting-a-narrow-bridge": {
     "category": "Road signs",
-    "subcategory": "Curves and turns",
+    "subcategory": "Road width and surface",
     "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
     "reference": "Warning signs"
   },
@@ -371,9 +1343,9 @@
     "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
     "reference": "Warning signs"
   },
-  "sign-three-curved-arrows-circulating-counter-clockwise-in-a": {
+  "sign-a-yellow-diamond-with-a-raised-hump": {
     "category": "Road signs",
-    "subcategory": "Traffic controls ahead",
+    "subcategory": "Road width and surface",
     "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
     "reference": "Warning signs"
   },
@@ -383,71 +1355,35 @@
     "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
     "reference": "Warning signs"
   },
-  "sign-opposing-arrows-separating-around-the-start-of-a-divid": {
+  "sign-a-yellow-warning-with-both-road-edges-converging": {
     "category": "Road signs",
-    "subcategory": "Changes in traffic flow",
+    "subcategory": "Road width and surface",
     "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
     "reference": "Warning signs"
   },
-  "sign-opposing-arrows-coming-together-beyond-the-end-of-a-di": {
+  "sign-a-yield-reminder-on-the-rear-of-a-transit-bus": {
     "category": "Road signs",
-    "subcategory": "Changes in traffic flow",
+    "subcategory": "Special zones",
     "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "reference": "Warning signs"
+    "reference": "Regulatory signs"
   },
-  "sign-two-arrows-pointing-opposite-ways-side-by-side-on-yell": {
+  "sign-an-accessible-parking-permit-sign-over-a-marked-space": {
     "category": "Road signs",
-    "subcategory": "Changes in traffic flow",
+    "subcategory": "Special users",
     "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "reference": "Warning signs"
+    "reference": "Regulatory signs"
   },
-  "sign-two-same-direction-paths-joining-in-a-single-arrow": {
+  "sign-an-advance-roundabout-map-with-labelled-exits": {
     "category": "Road signs",
-    "subcategory": "Changes in traffic flow",
+    "subcategory": "Route planning",
     "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "reference": "Warning signs"
+    "reference": "Information and direction signs"
   },
-  "sign-a-truck-descending-a-steep-slope-in-a-diamond": {
+  "sign-an-aircraft-symbol-on-a-service-direction-sign": {
     "category": "Road signs",
-    "subcategory": "Roadside hazards",
+    "subcategory": "Freeway and service signs",
     "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "reference": "Warning signs"
-  },
-  "sign-a-clearance-measurement-between-vertical-arrows": {
-    "category": "Road signs",
-    "subcategory": "Roadside hazards",
-    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "reference": "Warning signs"
-  },
-  "sign-a-bridge-opening-upwards-over-water": {
-    "category": "Road signs",
-    "subcategory": "Roadside hazards",
-    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "reference": "Warning signs"
-  },
-  "sign-black-and-yellow-stripes-sloping-down-to-the-left": {
-    "category": "Road signs",
-    "subcategory": "Roadside hazards",
-    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "reference": "Warning signs"
-  },
-  "sign-a-bicycle-silhouette-on-a-yellow-crossing-warning": {
-    "category": "Road signs",
-    "subcategory": "Crossing paths",
-    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "reference": "Warning signs"
-  },
-  "sign-a-leaping-deer-in-a-yellow-diamond": {
-    "category": "Road signs",
-    "subcategory": "Crossing paths",
-    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "reference": "Warning signs"
-  },
-  "sign-a-snowmobile-crossing-symbol-on-yellow": {
-    "category": "Road signs",
-    "subcategory": "Crossing paths",
-    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "reference": "Warning signs"
+    "reference": "Information and direction signs"
   },
   "sign-an-angled-rail-track-symbol-on-a-yellow-diamond": {
     "category": "Road signs",
@@ -455,83 +1391,11 @@
     "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
     "reference": "Warning signs"
   },
-  "sign-a-car-with-winding-skid-marks-on-yellow": {
+  "sign-an-inverted-white-triangle-edged-in-red": {
     "category": "Road signs",
-    "subcategory": "Traction and visibility",
+    "subcategory": "Control signs",
     "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "reference": "Warning signs"
-  },
-  "sign-rocks-tumbling-down-a-slope-in-a-diamond": {
-    "category": "Road signs",
-    "subcategory": "Traction and visibility",
-    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "reference": "Warning signs"
-  },
-  "sign-a-water-over-road-warning": {
-    "category": "Road signs",
-    "subcategory": "Traction and visibility",
-    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "reference": "Warning signs"
-  },
-  "sign-a-hidden-school-bus-stop-warning": {
-    "category": "Road signs",
-    "subcategory": "Traction and visibility",
-    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "reference": "Warning signs"
-  },
-  "sign-a-warning-diagram-showing-a-truck-on-the-right": {
-    "category": "Road signs",
-    "subcategory": "Traffic entering",
-    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "reference": "Warning signs"
-  },
-  "sign-a-fire-engine-access-warning": {
-    "category": "Road signs",
-    "subcategory": "Traffic entering",
-    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "reference": "Warning signs"
-  },
-  "sign-a-bus-entrance-warning": {
-    "category": "Road signs",
-    "subcategory": "Traffic entering",
-    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "reference": "Warning signs"
-  },
-  "sign-a-diagram-showing-an-obstructed-view-from-a-side-road": {
-    "category": "Road signs",
-    "subcategory": "Traffic entering",
-    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "reference": "Warning signs"
-  },
-  "sign-an-orange-survey-crew-sign": {
-    "category": "Road signs",
-    "subcategory": "Work crews and equipment",
-    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "reference": "Temporary condition signs"
-  },
-  "sign-an-orange-sign-showing-a-flagging-person": {
-    "category": "Road signs",
-    "subcategory": "Work crews and equipment",
-    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "reference": "Temporary condition signs"
-  },
-  "sign-a-do-not-pass-sign-on-a-pilot-vehicle": {
-    "category": "Road signs",
-    "subcategory": "Work crews and equipment",
-    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "reference": "Temporary condition signs"
-  },
-  "sign-an-orange-roadwork-notice-marked-1-km": {
-    "category": "Road signs",
-    "subcategory": "Work crews and equipment",
-    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "reference": "Temporary condition signs"
-  },
-  "sign-a-flashing-arrow-board-pointing-left-at-a-closed-lane": {
-    "category": "Road signs",
-    "subcategory": "Temporary routing",
-    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "reference": "Temporary condition signs"
+    "reference": "Signs"
   },
   "sign-an-orange-detour-route-marker": {
     "category": "Road signs",
@@ -545,35 +1409,59 @@
     "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
     "reference": "Temporary condition signs"
   },
-  "sign-a-construction-speeding-fines-doubled-sign-with-worker": {
+  "sign-an-orange-roadwork-notice-marked-1-km": {
     "category": "Road signs",
-    "subcategory": "Temporary routing",
+    "subcategory": "Work crews and equipment",
     "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
     "reference": "Temporary condition signs"
   },
-  "sign-a-list-of-town-names-each-followed-by-a-distance": {
+  "sign-an-orange-sign-showing-a-flagging-person": {
     "category": "Road signs",
-    "subcategory": "Route planning",
+    "subcategory": "Work crews and equipment",
     "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "reference": "Information and direction signs"
+    "reference": "Temporary condition signs"
   },
-  "sign-a-destination-followed-by-via-and-a-highway-number": {
+  "sign-an-orange-survey-crew-sign": {
     "category": "Road signs",
-    "subcategory": "Route planning",
+    "subcategory": "Work crews and equipment",
     "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "reference": "Information and direction signs"
+    "reference": "Temporary condition signs"
   },
-  "sign-an-advance-roundabout-map-with-labelled-exits": {
+  "sign-black-and-yellow-stripes-sloping-down-to-the-left": {
     "category": "Road signs",
-    "subcategory": "Route planning",
+    "subcategory": "Roadside hazards",
     "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "reference": "Information and direction signs"
+    "reference": "Warning signs"
   },
-  "sign-a-changeable-overhead-message-giving-travel-delays": {
+  "sign-opposing-arrows-coming-together-beyond-the-end-of-a-di": {
     "category": "Road signs",
-    "subcategory": "Route planning",
+    "subcategory": "Changes in traffic flow",
     "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "reference": "Information and direction signs"
+    "reference": "Warning signs"
+  },
+  "sign-opposing-arrows-separating-around-the-start-of-a-divid": {
+    "category": "Road signs",
+    "subcategory": "Changes in traffic flow",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Warning signs"
+  },
+  "sign-rocks-tumbling-down-a-slope-in-a-diamond": {
+    "category": "Road signs",
+    "subcategory": "Traction and visibility",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Warning signs"
+  },
+  "sign-three-curved-arrows-circulating-counter-clockwise-in-a": {
+    "category": "Road signs",
+    "subcategory": "Traffic controls ahead",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Warning signs"
+  },
+  "sign-two-arrows-pointing-opposite-ways-side-by-side-on-yell": {
+    "category": "Road signs",
+    "subcategory": "Changes in traffic flow",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+    "reference": "Warning signs"
   },
   "sign-two-lane-arrows-grouped-in-a-yellow-exit-panel": {
     "category": "Road signs",
@@ -581,82 +1469,34 @@
     "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
     "reference": "Information and direction signs"
   },
-  "sign-a-numbered-interchange-marker": {
+  "sign-two-opposing-left-turn-arrows-over-a-centre-lane": {
     "category": "Road signs",
-    "subcategory": "Freeway and service signs",
+    "subcategory": "Direction and lane use",
     "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "reference": "Information and direction signs"
+    "reference": "Regulatory signs"
   },
-  "sign-a-passenger-train-symbol-on-a-direction-board": {
+  "sign-two-same-direction-paths-joining-in-a-single-arrow": {
     "category": "Road signs",
-    "subcategory": "Freeway and service signs",
+    "subcategory": "Changes in traffic flow",
     "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "reference": "Information and direction signs"
+    "reference": "Warning signs"
   },
-  "sign-an-aircraft-symbol-on-a-service-direction-sign": {
+  "space": {
+    "category": "Defensive driving",
+    "subcategory": "Following distance",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-along",
+    "reference": "Keep a safe following distance"
+  },
+  "turns": {
+    "category": "Intersections",
+    "subcategory": "Turning conflicts",
+    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-through-intersections",
+    "reference": "Yielding the right-of-way"
+  },
+  "work": {
     "category": "Road signs",
-    "subcategory": "Freeway and service signs",
+    "subcategory": "Temporary conditions",
     "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
-    "reference": "Information and direction signs"
-  },
-  "on-steady-lights": {
-    "category": "Signals & markings",
-    "subcategory": "Steady lights",
-    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights",
-    "reference": "Traffic lights"
-  },
-  "on-turns-on-red": {
-    "category": "Signals & markings",
-    "subcategory": "Turns on red",
-    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights",
-    "reference": "Traffic lights"
-  },
-  "on-flashing-signals": {
-    "category": "Signals & markings",
-    "subcategory": "Flashing signals",
-    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights",
-    "reference": "Traffic lights"
-  },
-  "on-turn-arrows": {
-    "category": "Signals & markings",
-    "subcategory": "Turn arrows",
-    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights",
-    "reference": "Traffic lights"
-  },
-  "on-left-turn-phases": {
-    "category": "Signals & markings",
-    "subcategory": "Left-turn phases",
-    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights",
-    "reference": "Traffic lights"
-  },
-  "on-stopping-position": {
-    "category": "Signals & markings",
-    "subcategory": "Stopping position",
-    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/pavement-markings",
-    "reference": "Pavement markings"
-  },
-  "on-lane-dividers": {
-    "category": "Signals & markings",
-    "subcategory": "Lane dividers",
-    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/pavement-markings",
-    "reference": "Pavement markings"
-  },
-  "on-passing-lines": {
-    "category": "Signals & markings",
-    "subcategory": "Passing lines",
-    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/pavement-markings",
-    "reference": "Pavement markings"
-  },
-  "on-reading-the-pavement": {
-    "category": "Signals & markings",
-    "subcategory": "Reading the pavement",
-    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/pavement-markings",
-    "reference": "Pavement markings"
-  },
-  "on-signal-identification": {
-    "category": "Signals & markings",
-    "subcategory": "Signal identification",
-    "source": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights",
-    "reference": "Traffic lights"
+    "reference": "Temporary condition signs"
   }
 }

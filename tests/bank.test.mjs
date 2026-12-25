@@ -103,14 +103,14 @@ test('metadata and version integrity', () => {
   )
   assert.match(
     issues(([q]) => (q.reference = 'different')),
-    /reference disagrees/,
+    /metadata override/,
   )
   assert.match(
     issues((rows, b) => delete b.sources.s),
     /invalid category, topic, reference or source/,
   )
   assert.match(
-    issues(([q]) => (q.correct = 'b')),
+    issues(([q]) => (q.correct = q.correct === 'b' ? 'c' : 'b')),
     /recorded question changed/,
   )
   assert.match(
@@ -149,7 +149,9 @@ test('draft does not replace live data or count toward release coverage', (t) =>
   const dir = temp(t)
   const q = {
     ...fixture.questions[0],
+    ...fixture.concepts[fixture.questions[0].concept],
     id: 'on-99001',
+    version: 1,
     prompt: 'Synthetic draft for testing the file reader only?',
     status: 'pending',
     verified: null,
@@ -175,7 +177,12 @@ test('approved revision is staged separately and retains immutable originals', (
     out = path.join(dir, 'candidate')
   const q = fixture.questions[0]
   save(dir, 'questions', [
-    { ...q, version: q.version + 1, explanation: q.explanation + ' (fixture)' },
+    {
+      ...q,
+      ...fixture.concepts[q.concept],
+      version: q.version + 1,
+      explanation: q.explanation + ' (fixture)',
+    },
   ])
   const run = spawnSync(process.execPath, ['scripts/stage.mjs', dir, out])
   assert.equal(run.status, 0, run.stderr.toString())

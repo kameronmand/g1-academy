@@ -18,7 +18,7 @@ try {
   console.log(JSON.stringify(coverage, null, 2))
   if (advisories.length)
     console.log(
-      'Draft coverage gaps (only verified items count):\n' +
+      'Coverage advisories (only verified items count):\n' +
         advisories.join('\n'),
     )
   if (errors.length) throw Error(errors.join('\n'))

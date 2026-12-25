@@ -34,9 +34,14 @@ for (const name of [
   'sources',
   'alt',
   'versions',
+  'metadata-overrides-by-version',
 ]) {
   const value =
-    name === 'versions' ? { ...base.versions, ...result.hashes } : next[name]
+    name === 'versions'
+      ? { ...base.versions, ...result.hashes }
+      : name === 'metadata-overrides-by-version'
+        ? next.overrides
+        : next[name]
   fs.writeFileSync(
     path.join(out, 'content', name + '.json'),
     JSON.stringify(value, null, 2) + '\n',

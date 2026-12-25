@@ -16,7 +16,7 @@ begin
  begin perform 1 from academy.sessions; raise exception 'Direct read'; exception when insufficient_privilege then null; end;
  begin update academy.members set supervisor=true; raise exception 'Escalation'; exception when insufficient_privilege then null; end;
  begin perform public.g1(jsonb_build_object('action','load','student',b)); raise exception 'Cross read'; exception when raise_exception then if sqlerrm<>'Access denied' then raise; end if; end;
- s:=public.g1(jsonb_build_object('action','start','mode','Mock','id',gen_random_uuid()))->'sessions'->0;
+ s:=public.g1(jsonb_build_object('action','start','release','reviewed-2026-12-24','mode','Mock','id',gen_random_uuid()))->'sessions'->0;
  if jsonb_array_length(s->'ids')<>40 then raise exception 'Size'; end if;
  for i in 0..39 loop
    k:=s->'ids'->>i;

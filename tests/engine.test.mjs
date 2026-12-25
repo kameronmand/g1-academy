@@ -94,6 +94,7 @@ test('distinguish guesses, repetition, novel retrieval and overdue concepts', ()
 })
 test('weak pool favours alternatives, incomplete bank cannot certify readiness', () => {
   const s = score(20, 20)
+  s.mode = 'Practice'
   const k = s.ids[0]
   s.answers[k].ok = false
   for (const a of Object.values(s.answers)) a.at = time

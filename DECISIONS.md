@@ -27,3 +27,10 @@ ChatGPT owns original content and independent review. Codex owns import validati
 
 ### Pausing membership
 Suspension preserves records. The enabled flag is checked when loading the current identity, listing learners, selecting an individual learner and applying read policies. A paused supervisor loses all Academy access even with a valid Supabase token. Keep the test identities suspended. Their old work must remain hidden from the family. Never recycle a synthetic identity as a learner.
+
+## Final handoff staging · 25 December 2026
+
+- Keep the 246 published revision hashes and old SVG/alt pairs. Import the reconciled approved candidate on the staging branch. Retire withdrawn revisions from issuance while retaining their records. Require an exact revision digest and examiner crosswalk before accepting source or reference exceptions. The reviewed similarity exception covers exactly the audited pair.
+- Decide variant eligibility after legal holds, across the whole verified catalog before filtering. Ordinary session starts require the current release, which prevents a stale client from accidentally drawing an unsupported mock. Legacy in-progress sessions keep pinned keys and scoring.
+- Standard uses the most recent server-confirmed Learn response and a fixed 72-hour concept review. Targeted uses the reviewed engine on the authenticated server and issues the next item after replay against the committed history. Mock uses a separate seeded random selection, 20 per section, and no ability or weakness input. Practice feedback and results share the original history.
+- Reserve confidential forms in a non-exposed schema. Browser delivery is restricted to the authenticated current item and its opaque presentation tokens, with no-store responses. Persist exposure, choices, response revisions and the final score under a learner lock. Supervisors receive aggregate results. Three distinct valid high-target forms are required.

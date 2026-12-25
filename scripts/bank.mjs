@@ -4,6 +4,7 @@ import { createHash } from 'node:crypto'
 import { visit } from 'jsonc-parser'
 import { SaxesParser } from 'saxes'
 import Ajv from 'ajv'
+import { knownSingletons, reviewedPair } from './release-rules.mjs'
 
 const nonempty = (v) => typeof v === 'string' && v.trim().length > 0
 const record = (v) => v !== null && typeof v === 'object' && !Array.isArray(v)
@@ -46,7 +47,7 @@ export function readJSON(file) {
   }
 }
 
-function verifySvg(file) {
+export function verifySvg(file) {
   const st = fs.lstatSync(file)
   if (!st.isFile() || !st.size) fail('expected a nonempty SVG file')
   const xml = new SaxesParser({ xmlns: true })
@@ -106,6 +107,14 @@ export function readBank(root = '.') {
     questions: get('questions'),
     archive: get('archive'),
     versions: get('versions'),
+    crosswalk: fs.existsSync(path.join(root, 'content/version-crosswalk.json'))
+      ? get('version-crosswalk')
+      : [],
+    overrides: fs.existsSync(
+      path.join(root, 'content/metadata-overrides-by-version.json'),
+    )
+      ? get('metadata-overrides-by-version')
+      : {},
     concepts: get('concepts'),
     sources: get('sources'),
     alt: get('alt'),
@@ -137,6 +146,11 @@ export function combine(base, dir) {
     merged[field] = { ...base[field], ...extra }
   }
   const ids = new Set(items.map((q) => q?.id))
+  merged.overrides = Object.fromEntries(
+    Object.entries(base.overrides ?? {}).filter(
+      ([key]) => !ids.has(key.split('@')[0]),
+    ),
+  )
   for (const current of base.questions)
     if (ids.has(current.id)) merged.archive.push(current)
   merged.questions = [...base.questions.filter((q) => !ids.has(q.id)), ...items]
@@ -150,6 +164,8 @@ export function audit(input, { recordVersions = false } = {}) {
     questions,
     archive,
     versions,
+    overrides = {},
+    crosswalk = [],
     concepts,
     sources,
     alt,
@@ -157,11 +173,18 @@ export function audit(input, { recordVersions = false } = {}) {
     extraArt,
     batch,
   } = input
+  const examiner = new Map(
+    crosswalk
+      .filter((row) => row.published_key)
+      .map((row) => [row.published_key, row]),
+  )
   const errors = [],
     hashes = {},
     seen = new Map(),
+    appliedOverrides = new Set(),
     byId = new Map(),
-    images = new Set()
+    images = new Set(),
+    imageDigests = new Map()
   const problem = (id, msg) => errors.push(id + ': ' + msg)
   const validate = new Ajv({ allErrors: true }).compile(schema)
   for (const [name, obj] of Object.entries({
@@ -224,7 +247,12 @@ export function audit(input, { recordVersions = false } = {}) {
     if (hasIncoming && fs.existsSync(original))
       problem(id, 'asset already exists, use a new filename: ' + file)
     try {
-      verifySvg(hasIncoming ? incoming : original)
+      const file = hasIncoming ? incoming : original
+      verifySvg(file)
+      imageDigests.set(
+        name,
+        createHash('sha256').update(fs.readFileSync(file)).digest('hex'),
+      )
     } catch (e) {
       problem(id, 'broken image ' + file + ' — ' + e.message)
     }
@@ -273,10 +301,36 @@ export function audit(input, { recordVersions = false } = {}) {
       const c = concepts[q.concept]
       if (!Object.hasOwn(concepts, q.concept) || !record(c))
         problem(id, 'unknown concept ' + q.concept)
-      else
-        for (const field of ['category', 'subcategory', 'source', 'reference'])
-          if (q[field] !== c[field])
-            problem(id, field + ' disagrees with ' + q.concept)
+      else {
+        const differences = Object.fromEntries(
+          ['category', 'subcategory', 'source', 'reference']
+            .filter((field) => q[field] !== c[field])
+            .map((field) => [field, q[field]]),
+        )
+        const entry = Object.hasOwn(overrides, id) && overrides[id]
+        if (Object.keys(differences).length || entry) {
+          if (
+            !entry ||
+            !record(entry.override) ||
+            Object.keys(entry).length !== 3 ||
+            entry.reviewed_key !== examiner.get(id)?.examiner_key ||
+            examiner.get(id)?.published_sha256 !== hashes[id] ||
+            entry.published_sha256 !== hashes[id] ||
+            !Object.keys(differences).length ||
+            Object.keys(entry.override).length !==
+              Object.keys(differences).length ||
+            !Object.entries(differences).every(
+              ([field, value]) =>
+                (field === 'reference' || field === 'source') &&
+                Object.hasOwn(entry.override, field) &&
+                entry.override[field] === value,
+            ) ||
+            !Object.values(sources).includes(q.source)
+          ) {
+            problem(id, 'invalid or missing version-bound metadata override')
+          } else appliedOverrides.add(id)
+        }
+      }
       const prompt = normalize(q.prompt)
       if (!prompt) problem(id, 'empty prompt')
       const tokens = new Set(prompt.split(' '))
@@ -287,10 +341,20 @@ export function audit(input, { recordVersions = false } = {}) {
         }
         let intersection = 0
         for (const t of tokens) if (v.tokens.has(t)) intersection++
-        if (intersection / (tokens.size + v.tokens.size - intersection) >= 0.82)
+        if (
+          intersection / (tokens.size + v.tokens.size - intersection) >= 0.82 &&
+          !reviewedPair(
+            id,
+            hashes[id],
+            imageDigests.get(q.asset),
+            other,
+            hashes[other],
+            v.art,
+          )
+        )
           problem(id, 'near-duplicate prompt of ' + other)
       }
-      seen.set(id, { tokens, prompt })
+      seen.set(id, { tokens, prompt, art: imageDigests.get(q.asset) })
       if (q.status === 'verified') {
         counts.set(q.category, (counts.get(q.category) ?? 0) + 1)
         sections[q.section]++
@@ -299,6 +363,8 @@ export function audit(input, { recordVersions = false } = {}) {
       }
     }
   }
+  for (const id of Object.keys(overrides))
+    if (!appliedOverrides.has(id)) problem(id, 'unused metadata override')
   for (const [id, { current, old }] of byId) {
     const revisions = old.sort((a, b) => a - b)
     if (
@@ -333,10 +399,14 @@ export function audit(input, { recordVersions = false } = {}) {
       if (!file.endsWith('.svg') || !images.has(file.slice(0, -4)))
         problem(file, 'unexpected or unreferenced artwork')
     }
-  const coverageErrors = []
+  const coverageErrors = [],
+    coverageWarnings = []
   for (const [k, n] of variants)
     if (n < 2)
-      coverageErrors.push(k + ' needs two verified variants (has ' + n + ')')
+      (n === 1 && knownSingletons.has(k)
+        ? coverageWarnings
+        : coverageErrors
+      ).push(k + ' needs two verified variants (has ' + n + ')')
   for (const [k, n] of counts)
     if (!n) coverageErrors.push(k + ' has no verified questions')
   for (const [k, n] of Object.entries(sections))
@@ -353,5 +423,10 @@ export function audit(input, { recordVersions = false } = {}) {
     ),
     concepts: Object.fromEntries(variants),
   }
-  return { errors, coverage, hashes, advisories: draft ? coverageErrors : [] }
+  return {
+    errors,
+    coverage,
+    hashes,
+    advisories: [...coverageWarnings, ...(draft ? coverageErrors : [])],
+  }
 }

@@ -1,3 +1,4 @@
+import { Readiness, ReadinessSummary } from './Readiness.tsx'
 import { FamilyLogin } from './FamilyLogin.tsx'
 import descriptions from '../content/alt.json'
 import React, { useEffect, useRef, useState } from 'react'
@@ -41,6 +42,8 @@ import {
   lookup,
   percent,
   pool,
+  practiceRelease,
+  separateReviewedPair,
   ratio,
   shuffle,
   type Answer,
@@ -180,9 +183,14 @@ function App() {
     try {
       let next: State
       if (uid && api) {
-        const { data, error } = await api
-          .rpc('g1', { p })
-          .abortSignal(AbortSignal.timeout(15000))
+        const packet =
+          p.action === 'start' ? { ...p, release: practiceRelease } : p
+        const { data, error } =
+          p.policy === 'targeted-1' && ['start', 'extend'].includes(p.action)
+            ? await api.functions.invoke('g1-targeted', { body: packet })
+            : await api
+                .rpc('g1', { p: packet })
+                .abortSignal(AbortSignal.timeout(15000))
         if (error) throw error
         next = data
       } else {
@@ -255,12 +263,8 @@ function App() {
   }
   function quick() {
     const weak = stats.focus.length > 0
-    const ids = pool(
-      state,
-      weak ? 'Weak & due' : 'Mixed',
-      '',
-      '',
-      Date.now() + offset,
+    const ids = separateReviewedPair(
+      pool(state, weak ? 'Weak & due' : 'Mixed', '', '', Date.now() + offset),
     ).slice(0, 5)
     send({
       action: 'start',
@@ -269,6 +273,7 @@ function App() {
       clock: 'Off',
       seconds: 0,
       ids,
+      ...(weak ? {} : { goal: 5, policy: 'standard-1' as const }),
       id: crypto.randomUUID(),
     })
   }
@@ -338,7 +343,7 @@ function App() {
               {dark ? <Sun /> : <Moon />}
             </button>
             {demo ? (
-              <span className="demo-badge">Prototype</span>
+              <span className="demo-badge">{bank.length} sample questions</span>
             ) : uid ? (
               <button
                 className="outline"
@@ -462,6 +467,14 @@ function App() {
                     </button>
                   ))}
                 </section>
+                {api && uid && (
+                  <section className="panel">
+                    <h2>Readiness assessment</h2>
+                    <button onClick={() => go('Readiness')}>
+                      Open readiness assessments
+                    </button>
+                  </section>
+                )}
                 <div className="between title">
                   <h2>Your progress</h2>
                   <button className="link" onClick={() => go('Progress')}>
@@ -470,6 +483,16 @@ function App() {
                 </div>
                 <Summary state={state} />
               </>
+            )}
+            {at === 'Readiness' && api && uid && (
+              <Readiness key={uid} api={api} home={() => go('Overview')} />
+            )}
+            {at === 'Progress' && state.supervisor && state.student && api && (
+              <ReadinessSummary
+                key={state.student}
+                api={api}
+                learner={state.student}
+              />
             )}
             {at === 'Practice' && (
               <Setup
@@ -654,17 +677,15 @@ function Setup({
     [f, select] = useState(filter),
     [count, num] = useState(10),
     [each, per] = useState(false),
-    [limit, time] = useState(10)
-  const options = pool(
-      state,
-      f,
-      category,
-      topic,
-      state.student ? state.now : Date.now(),
+    [limit, time] = useState(10),
+    [targeted, target] = useState(false),
+    [mockClock, useMockClock] = useState(false)
+  const options = separateReviewedPair(
+      pool(state, f, category, topic, state.student ? state.now : Date.now()),
     ),
     n = Math.min(count, options.length),
     mock = mode === 'Mock',
-    timed = mode === 'Timed'
+    timed = mode === 'Timed' || (mock && mockClock)
   return (
     <section className="narrow">
       <h1>Practice</h1>
@@ -689,6 +710,11 @@ function Setup({
             id: crypto.randomUUID(),
             mode,
             ids: mock ? [] : options.slice(0, n),
+            goal: mock ? 40 : n,
+            filters: { pool: f, category, concept: topic },
+            ...(mode === 'Learn'
+              ? ({ policy: targeted ? 'targeted-1' : 'standard-1' } as const)
+              : {}),
             clock: timed ? (each ? 'Each' : 'Total') : 'Off',
             seconds: timed ? limit * (each ? 1 : 60) : 0,
             settings: [f, category, topic].filter(Boolean).join(' · '),
@@ -698,7 +724,7 @@ function Setup({
         <h2>{label(mode)}</h2>
         <p>
           {mock
-            ? '20 road signs and 20 road rules, untimed. Our training rule requires at least 16 correct in each section.' +
+            ? '20 road signs and 20 road rules, untimed by default. Our training rule requires at least 16 correct in each section.' +
               (sectionSizes.signs === 20
                 ? ' Each mock includes all 20 available sign questions.'
                 : '')
@@ -706,6 +732,38 @@ function Setup({
               ? 'Check each answer as you go. Your first choice is final.'
               : 'Review answers and explanations after submission.'}
         </p>
+        {mode === 'Learn' && !!state.student && (
+          <label>
+            Learning policy
+            <select
+              value={targeted ? 'targeted' : 'standard'}
+              onChange={(e) => target(e.target.value === 'targeted')}
+            >
+              <option value="standard">Standard learning</option>
+              <option value="targeted">Targeted practice</option>
+            </select>
+            <small>
+              {targeted
+                ? 'Focus on due reviews, gaps and previous mistakes.'
+                : 'Review concepts on a fixed three-day schedule.'}
+            </small>
+          </label>
+        )}
+        {mock && Math.min(sectionSizes.signs, sectionSizes.rules) < 20 && (
+          <p>This sample does not contain enough questions for a full mock.</p>
+        )}
+        {mock && (
+          <label>
+            Mock timing
+            <select
+              value={mockClock ? 'training' : 'off'}
+              onChange={(e) => useMockClock(e.target.value === 'training')}
+            >
+              <option value="off">Untimed</option>
+              <option value="training">Optional training clock</option>
+            </select>
+          </label>
+        )}
         {!mock && (
           <>
             <div className="split">
@@ -786,45 +844,51 @@ function Setup({
                   : 'No matches. Try a different topic or pool.'}
               </p>
             )}
-            {timed && (
-              <>
-                <div className="split">
-                  <label>
-                    Training clock
-                    <select
-                      value={each ? 'Each' : 'Total'}
-                      onChange={(e) => {
-                        per(e.target.value === 'Each')
-                        time(e.target.value === 'Each' ? 30 : 10)
-                      }}
-                    >
-                      <option value="Total">Whole test</option>
-                      <option value="Each">Per question</option>
-                    </select>
-                  </label>
-                  <label>
-                    {each ? 'Seconds per question' : 'Minutes'}
-                    <input
-                      type="number"
-                      min="1"
-                      max={each ? 600 : 180}
-                      required
-                      value={limit || ''}
-                      onChange={(e) => time(+e.target.value)}
-                    />
-                  </label>
-                </div>
-                <p>
-                  {each
-                    ? 'Each fixed slot advances automatically. No backtracking.'
-                    : 'Return to flagged questions before time runs out.'}{' '}
-                  The timer keeps running if you leave.
-                </p>
-              </>
-            )}
           </>
         )}
-        <button className="primary" disabled={disabled || (!mock && !n)}>
+        {timed && (
+          <>
+            <div className="split">
+              <label>
+                Training clock
+                <select
+                  value={each ? 'Each' : 'Total'}
+                  onChange={(e) => {
+                    per(e.target.value === 'Each')
+                    time(e.target.value === 'Each' ? 30 : 10)
+                  }}
+                >
+                  <option value="Total">Whole test</option>
+                  <option value="Each">Per question</option>
+                </select>
+              </label>
+              <label>
+                {each ? 'Seconds per question' : 'Minutes'}
+                <input
+                  type="number"
+                  min="1"
+                  max={each ? 600 : 180}
+                  required
+                  value={limit || ''}
+                  onChange={(e) => time(+e.target.value)}
+                />
+              </label>
+            </div>
+            <p>
+              {each
+                ? 'Each fixed slot advances automatically. No backtracking.'
+                : 'Return to flagged questions before time runs out.'}{' '}
+              The timer keeps running if you leave.
+            </p>
+          </>
+        )}
+        <button
+          className="primary"
+          disabled={
+            disabled ||
+            (mock ? Math.min(sectionSizes.signs, sectionSizes.rules) < 20 : !n)
+          }
+        >
           Start {mock ? 'mock exam' : n + ' question' + (n === 1 ? '' : 's')}{' '}
           <ArrowRight size={19} />
         </button>
@@ -867,7 +931,19 @@ function Quiz({
     sessionStorage.setItem(id, order.join(''))
     return order
   })
-  const choices = order.map((_, i) => order[(i + s.idx) % 4])
+  const choices =
+    s.orders?.[k]?.split('') ?? order.map((_, i) => order[(i + s.idx) % 4])
+  const goal =
+    s.policy === 'targeted-1' ? (s.goal ?? s.ids.length) : s.ids.length
+  const canExtend =
+    s.policy === 'targeted-1' &&
+    s.idx === s.ids.length - 1 &&
+    s.ids.length < goal
+  const reason = s.reasons?.[k]
+  function nextQuestion() {
+    if (canExtend) save({ action: 'extend', policy: 'targeted-1' })
+    else save({ to: s.idx + 1 })
+  }
   const mark = state.bookmarks.includes(k)
   const missing = s.ids.filter((id) => !s.answers[id]?.choice).length
   function save(p: Partial<Packet> = {}) {
@@ -879,6 +955,9 @@ function Quiz({
       rev: s.rev,
       ms: active.current,
       ...p,
+      ...(p.choice && s.orders?.[k]
+        ? { position: choices.indexOf(p.choice) + 1 }
+        : {}),
     })
     active.current = 0
     last.current = Date.now()
@@ -918,8 +997,12 @@ function Quiz({
       if (e.altKey || e.metaKey || e.ctrlKey || confirm) return
       if (!locked && /^[1-4]$/.test(e.key))
         save({ choice: choices[+e.key - 1] })
-      if (!each && e.key === 'ArrowRight' && s.idx < s.ids.length - 1)
-        save({ to: s.idx + 1 })
+      if (
+        !each &&
+        e.key === 'ArrowRight' &&
+        (s.idx < s.ids.length - 1 || canExtend)
+      )
+        nextQuestion()
       if (!each && e.key === 'ArrowLeft' && s.idx > 0) save({ to: s.idx - 1 })
     }
     window.addEventListener('keydown', shortcut)
@@ -932,7 +1015,13 @@ function Quiz({
           <ChevronLeft size={18} />
           Home
         </button>
-        <b>{label(s.mode)}</b>
+        <b>
+          {s.policy === 'standard-1'
+            ? 'Standard learning'
+            : s.policy === 'targeted-1'
+              ? 'Targeted practice'
+              : label(s.mode)}
+        </b>
         {left !== null ? (
           <b className="timer">
             <Timer size={18} /> {Math.floor(left / 60)}:
@@ -942,11 +1031,11 @@ function Quiz({
           <span>{busy ? 'Saving…' : state.student ? 'Synced' : 'Guest'}</span>
         )}
       </div>
-      <progress value={s.idx + 1} max={s.ids.length} />
+      <progress value={s.idx + 1} max={goal} />
       <div className="panel quiz">
         <div className="between">
           <b>
-            Question {s.idx + 1} of {s.ids.length}
+            Question {s.idx + 1} of {goal}
           </b>
           <div className="row">
             <button
@@ -969,6 +1058,17 @@ function Quiz({
             )}
           </div>
         </div>
+        {s.policy === 'targeted-1' && reason && (
+          <p>
+            {reason === 'due'
+              ? 'Review due'
+              : reason === 'remediation'
+                ? 'Practise an area you missed'
+                : reason === 'coverage'
+                  ? 'New topic'
+                  : 'Build familiarity'}
+          </p>
+        )}
         {q.asset && (
           <img
             className="diagram"
@@ -1011,14 +1111,35 @@ function Quiz({
             {q.options[v as keyof typeof q.options]}
           </button>
         ))}
+        {learn && !locked && !a.revealed && (
+          <button
+            className="link"
+            disabled={busy}
+            onClick={() => save({ reveal: true })}
+          >
+            Show explanation
+          </button>
+        )}
+        {a.revealed && !locked && (
+          <p role="status">
+            {q.explanation}{' '}
+            <a href={q.source} target="_blank" rel="noreferrer">
+              {q.reference}
+            </a>
+          </p>
+        )}
         {locked && (
           <div
             className={'feedback ' + (a.ok ? 'right' : 'wrong')}
             role="status"
           >
-            <b>{a.ok ? 'Correct' : 'Review this one'}</b> · {q.explanation}{' '}
+            <b>
+              {a.ok ? 'Correct' : 'Review this one'}
+              {a.revealed ? ' (with help)' : ''}
+            </b>{' '}
+            · {q.explanation}{' '}
             <a href={q.source} target="_blank" rel="noreferrer">
-              Source
+              {q.reference}
             </a>
           </div>
         )}
@@ -1031,12 +1152,8 @@ function Quiz({
               Previous
             </button>
           )}
-          {!each && s.idx < s.ids.length - 1 ? (
-            <button
-              className="primary"
-              disabled={busy}
-              onClick={() => save({ to: s.idx + 1 })}
-            >
+          {!each && (s.idx < s.ids.length - 1 || canExtend) ? (
+            <button className="primary" disabled={busy} onClick={nextQuestion}>
               Next <ArrowRight size={18} />
             </button>
           ) : (
@@ -1074,7 +1191,7 @@ function Quiz({
           ))}
         </div>
       )}
-      {!confirm && !each && s.idx < s.ids.length - 1 && (
+      {!confirm && !each && (s.idx < s.ids.length - 1 || canExtend) && (
         <button className="link" onClick={() => review(true)}>
           Finish session
         </button>
@@ -1265,7 +1382,7 @@ function Progress({
               <p>
                 {checks.every((x) => x[1])
                   ? 'Training targets met.'
-                  : 'Keep practising. The starter bank covers only part of the curriculum.'}{' '}
+                  : 'Keep practising across signs and rules.'}{' '}
                 These targets cannot guarantee a pass.
               </p>
               {checks.map(([name, ok]) => (

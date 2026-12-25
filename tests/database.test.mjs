@@ -24,7 +24,7 @@ test('RLS, roles, marking, timers and atomic answer-key sync', async () => {
           'select count(*)::int as n from academy.bank where not current_version',
         )
       ).rows[0].n,
-      0,
+      231,
     )
   } finally {
     await db.close()

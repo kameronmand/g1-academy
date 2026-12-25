@@ -30,13 +30,13 @@ reference.write_text(snapshot, encoding='utf8')
 with ZipFile(out/'G1-content-kit.zip', 'w', ZIP_DEFLATED) as z:
     z.writestr('README.md', bundle['instructions'])
     z.writestr('coverage.json', stringify(coverage))
-    for name in ['schema','topics','concepts','sources','alt','questions','archive','versions']:
+    for name in ['schema','topics','concepts','sources','alt','questions','archive','versions','release','version-crosswalk','metadata-overrides-by-version','selector-metadata-by-version']:
         z.write(content/(name+'.json'), 'content/'+name+'.json')
     for name in ['AUDIT.md','HANDOFF.md']:
         z.write(content/name, 'content/'+name)
     for name in bundle['alt']:
         z.write(root/'public/art'/f'{name}.svg', 'public/art/'+name+'.svg')
-    for name in ['bank','validate','stage']:
+    for name in ['bank','validate','stage','release-rules']:
         z.write(root/'scripts'/f'{name}.mjs','scripts/'+name+'.mjs')
     for name in ['package.json','package-lock.json']:
         z.write(root/'scripts/kit'/name,name)
